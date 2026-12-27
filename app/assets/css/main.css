@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+
+  /* duin: zandkleurige ondergrond */
+  --color-duin-50: #fbf8f2;
+  --color-duin-100: #f4eee2;
+  --color-duin-200: #e8dcc4;
+  --color-duin-300: #d6c39f;
+  --color-duin-500: #a68c5f;
+  --color-duin-700: #6e5a3a;
+
+  /* den: dennengroen, de hoofdkleur */
+  --color-den-50: #eef5f1;
+  --color-den-100: #d6e8de;
+  --color-den-200: #aed1bd;
+  --color-den-500: #3b7a5c;
+  --color-den-600: #2f664c;
+  --color-den-700: #24503d;
+  --color-den-800: #1b3d2f;
+  --color-den-900: #132b21;
+
+  /* veen: donkerbruin voor tekst en paaltjes */
+  --color-veen-400: #9c7b5a;
+  --color-veen-600: #6b4d31;
+  --color-veen-800: #3a2a1c;
+  --color-veen-900: #231a11;
+
+  /* signaalkleuren */
+  --color-heide-100: #f1e6f4;
+  --color-heide-600: #7d4a8f;
+  --color-zee-100: #e2eef8;
+  --color-zee-600: #2c6aa0;
+  --color-modder-100: #f3e7d8;
+  --color-modder-600: #8a5a2b;
+  --color-let-100: #fdecd2;
+  --color-let-700: #9a5a00;
+  --color-nee-100: #fbe3e1;
+  --color-nee-700: #a8302a;
+}
+
+html, body { background: var(--color-duin-50); color: var(--color-veen-900); }
+body { -webkit-font-smoothing: antialiased; }
+
+.leaflet-container { font-family: var(--font-sans); background: var(--color-duin-100); }
+.kn-label {
+  background: #fff; border: 2px solid #c0392b; color: #1d1d1b; border-radius: 9999px;
+  font: 700 11px/16px var(--font-sans); min-width: 22px; height: 20px; text-align: center; padding: 0 4px;
+  box-shadow: 0 1px 2px rgba(0,0,0,.25);
+}
+.poi-pin {
+  border-radius: 9999px; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35);
+  display: flex; align-items: center; justify-content: center; font: 700 11px/1 var(--font-sans); color: #fff;
+}

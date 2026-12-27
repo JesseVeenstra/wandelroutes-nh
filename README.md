@@ -1,0 +1,60 @@
+# Wandelroutes Noord-Holland
+
+Persoonlijke webapp met wandelroutes in Noord-Holland. Per route staat alles bij elkaar: de lijn op de kaart en een GPX-download, de markering als getekend paaltje (kleur én vorm), en de praktische dingen: toegangskaart, hond, modder, drukte, horeca, parkeren, OV en knooppunten. Daarbij houd je je eigen ervaringen en tags bij.
+
+Nuxt 4 (SPA), Leaflet en Tailwind 4. Geen backend: de routedata staat als statische JSON in `public/data`, je eigen gegevens staan in `localStorage`. Daardoor kan dezelfde build later in Capacitor.
+
+## Starten
+
+```bash
+npm install
+npm run dev          # http://localhost:3000
+```
+
+De routedata zit in de repo, dus de app werkt direct.
+
+## Data verversen
+
+```bash
+npm run data                       # Overpass ophalen (data/raw, niet in git) + public/data bouwen
+node scripts/fetch-history.mjs     # OSM-geschiedenis van osmc:symbol voor nieuwe routes (data/osmc-geschiedenis.json)
+npm run data:build                 # alleen opnieuw bouwen vanuit data/raw
+```
+
+- `scripts/fetch-osm.mjs`: vier Overpass-queries (routes met wegen en ondergrond, POI's, knooppunten, gebiedsgrenzen).
+- `scripts/build-data.mjs`: rijgt de wegen aaneen tot lijnen en koppelt per route horeca, toiletten, parkeren, haltes, stations, knooppunten en gebieden. Schat de modderkans uit `surface` en schrijft `public/data/*`.
+- `data/gebieden.json`: toegangs- en hondenregels per natuurgebied, met bron. Met de hand bijgehouden.
+
+## Waar staat wat
+
+| Pad | Inhoud |
+| --- | --- |
+| `shared/markering.ts` | osmc:symbol ontleden en omzetten naar een Nederlandse zin; herkent het bulkpatroon |
+| `shared/geo.ts` | afstand, vereenvoudigen, bemonsteren, punt-in-polygoon (gedeeld door script en app) |
+| `app/components/Paaltje.vue`, `MarkeringSymbool.vue` | het getekende paaltje en het markeringsplaatje |
+| `app/pages/index.vue` | lijst, filters en overzichtskaart |
+| `app/pages/route/[id].vue` | routepagina |
+| `app/pages/toevoegen.vue` | eigen route uit een GPX, met markering kiezen |
+| `app/composables/useMijnData.ts` | ervaringen, tags, correcties en eigen routes (localStorage, met export en import) |
+
+## Hoe compleet is osmc:symbol? (stand 27 december 2026)
+
+- **708 wandelroutes** met minstens één stuk in Noord-Holland: 568 lokaal, 43 streekpadtrajecten, 89 LAW-etappes, 6 NS-wandelingen.
+- **93% heeft een osmc:symbol**, maar 516 daarvan (73% van alle routes) hebben exact hetzelfde patroon `kleur:white_round:kleur_arrow`. De OSM-geschiedenis laat zien dat dit in 2024–2025 per gemeente in bulk is ingevoerd, als "WNW … gekleurde routes inleggen" met bron Wandelnet. Het past bij de gekleurde routes van Wandelnetwerk Noord-Holland (gekleurde pijl op de knooppuntpaaltjes), maar is niet ter plekke gecontroleerd. Bij 51 routes stond eerder iets anders. Een paar waren echt specifieker, zoals een rode pijlpunt met "HH" of een blauwe balk op een bruin paaltje. De routepagina toont dan "eerder in OSM".
+- **Specifiek en betrouwbaar**: LAW (wit-rood) en streekpaden (geel-rood). 76 routes hebben een `survey:date`, vooral LAW.
+- **Echte balken, stippen of driehoeken** komen bijna niet voor (stip 19×, balk 2×, driehoek 0×).
+- **Gaten**: de bekende paaltjesroutes van de terreinbeheerders ontbreken vaak. Lokale routes per gebied: Schoorlse Duinen 1, Ilperveld 1, Naardermeer 2, Zwanenwater 3, AWD 6, NHD 8, Zuid-Kennemerland 9. Ook het Amsterdamse Bos, Bergen en Castricum hebben bijna niets. Daarvoor is "Route toevoegen" (GPX + markering kiezen).
+- **Knooppunten**: 2905 wandelknooppunten (`rwn_ref`) staan goed in OSM en worden per route als reeks getoond.
+
+## Bronnen en licenties
+
+- Routes, ondergrond en POI's: © OpenStreetMap-bijdragers, ODbL. Kaarttegels: OpenStreetMap, OpenTopoMap en Waymarked Trails (overlay).
+- Wandelnet heeft geen open API. De LAW-, streekpad- en NS-routes komen via OSM, met een link naar Wandelnet in de website-tag.
+- Komoot en Google: er wordt niets opgeslagen. De routepagina linkt naar Google Maps voor reviews en foto's.
+- Live POI's voor eigen routes worden in de browser bij Overpass opgehaald.
+
+## Volgende stappen
+
+- PWA/offline of Capacitor, zodat je ervaringen onderweg kunt invullen.
+- Synchronisatie tussen apparaten (bijv. Firestore); nu export en import via "Mijn wandelingen".
+- Eigen correcties terugzetten in OpenStreetMap.

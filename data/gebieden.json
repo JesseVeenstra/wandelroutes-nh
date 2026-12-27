@@ -1,0 +1,175 @@
+[
+  {
+    "id": "awd",
+    "naam": "Amsterdamse Waterleidingduinen",
+    "beheerder": "Waternet",
+    "osm": {
+      "type": "way",
+      "id": 250868173
+    },
+    "toegang": {
+      "status": "kaart",
+      "tekst": "Toegangskaart verplicht vanaf 18 jaar. Online te koop of in de automaat bij de ingang."
+    },
+    "hond": {
+      "status": "nee",
+      "tekst": "Honden zijn niet toegestaan, behalve erkende hulphonden."
+    },
+    "zekerheid": "bron",
+    "bron": "https://awd.waternet.nl/bezoek/veelgestelde-vragen",
+    "kaartUrl": "https://awd.waternet.nl/bezoek"
+  },
+  {
+    "id": "nhd",
+    "naam": "Noordhollands Duinreservaat",
+    "beheerder": "PWN",
+    "osm": {
+      "type": "relation",
+      "id": 10334423
+    },
+    "toegang": {
+      "status": "kaart",
+      "tekst": "Duinkaart verplicht vanaf 18 jaar. Vooraf online of bij de automaten bij de ingangen."
+    },
+    "hond": {
+      "status": "aangelijnd",
+      "tekst": "Honden mogen mee op de paden, aangelijnd. In het broedseizoen (1 maart tot 1 juli) ook aanlijnen in de losloopgebieden."
+    },
+    "zekerheid": "indicatie",
+    "bron": "https://www.pwn.nl/duinkaartkopen",
+    "kaartUrl": "https://www.pwn.nl/duinkaartkopen"
+  },
+  {
+    "id": "npzk",
+    "naam": "Nationaal Park Zuid-Kennemerland",
+    "beheerder": "PWN, Staatsbosbeheer, Natuurmonumenten e.a.",
+    "osm": {
+      "type": "relation",
+      "id": 2746216
+    },
+    "toegang": {
+      "status": "gratis",
+      "tekst": "Open van zonsopgang tot zonsondergang. Bij enkele ingangen gelden eigen regels."
+    },
+    "hond": {
+      "status": "deels",
+      "tekst": "In grote delen niet toegestaan. Kijk op het bord bij de ingang waar je begint."
+    },
+    "zekerheid": "indicatie",
+    "bron": "https://np-zuidkennemerland.nl/24513/national-park-zuidkennemerland/rules-and-regulations"
+  },
+  {
+    "id": "schoorl",
+    "naam": "Schoorlse Duinen",
+    "beheerder": "Staatsbosbeheer",
+    "osm": {
+      "type": "relation",
+      "id": 10334424
+    },
+    "toegang": {
+      "status": "gratis",
+      "tekst": "Vrij toegankelijk."
+    },
+    "hond": {
+      "status": "deels",
+      "tekst": "Honden mogen mee. In het broedseizoen geldt in delen een aanlijnplicht."
+    },
+    "zekerheid": "indicatie",
+    "bron": "https://www.nhnieuws.nl/nieuws/364866/schoorlse-duinen-toch-niet-volledig-op-slot-voor-loslopende-honden"
+  },
+  {
+    "id": "zwanenwater",
+    "naam": "Zwanenwater & Pettemerduinen",
+    "beheerder": "Natuurmonumenten e.a.",
+    "osm": {
+      "type": "relation",
+      "id": 10334155
+    },
+    "toegang": {
+      "status": "onbekend",
+      "tekst": "Controleer bij Natuurmonumenten. In het broedseizoen zijn delen gesloten."
+    },
+    "hond": {
+      "status": "onbekend",
+      "tekst": "Controleer bij Natuurmonumenten."
+    },
+    "zekerheid": "onbekend",
+    "bron": "https://www.natuurmonumenten.nl/natuurgebieden/zwanenwater"
+  },
+  {
+    "id": "naardermeer",
+    "naam": "Naardermeer",
+    "beheerder": "Natuurmonumenten",
+    "osm": {
+      "type": "relation",
+      "id": 10602966
+    },
+    "toegang": {
+      "status": "onbekend",
+      "tekst": "Controleer bij Natuurmonumenten."
+    },
+    "hond": {
+      "status": "onbekend",
+      "tekst": "Controleer bij Natuurmonumenten."
+    },
+    "zekerheid": "onbekend",
+    "bron": "https://www.natuurmonumenten.nl/natuurgebieden/naardermeer"
+  },
+  {
+    "id": "texel",
+    "naam": "Duinen van Texel",
+    "beheerder": "Staatsbosbeheer",
+    "osm": {
+      "type": "relation",
+      "id": 2746211
+    },
+    "toegang": {
+      "status": "gratis",
+      "tekst": "Vrij toegankelijk op de paden. In het broedseizoen zijn delen gesloten."
+    },
+    "hond": {
+      "status": "onbekend",
+      "tekst": "Controleer bij Staatsbosbeheer of op het bord bij de ingang."
+    },
+    "zekerheid": "onbekend",
+    "bron": "https://ecomare.nl/verdiep/leesvoer/waddengebied/nederlandse-wadden/texel/nationaal-park-duinen-texel"
+  },
+  {
+    "id": "ilperveld",
+    "naam": "Ilperveld",
+    "beheerder": "Landschap Noord-Holland",
+    "osm": {
+      "type": "relation",
+      "id": 10568101
+    },
+    "toegang": {
+      "status": "gratis",
+      "tekst": "Vrij toegankelijk op de paden."
+    },
+    "hond": {
+      "status": "onbekend",
+      "tekst": "Controleer bij Landschap Noord-Holland."
+    },
+    "zekerheid": "onbekend",
+    "bron": "https://www.landschapnoordholland.nl/natuurgebieden/ilperveld"
+  },
+  {
+    "id": "twiske",
+    "naam": "Twiske",
+    "beheerder": "Recreatieschap Twiske-Waterland",
+    "osm": {
+      "type": "relation",
+      "id": 10568103
+    },
+    "toegang": {
+      "status": "gratis",
+      "tekst": "Vrij toegankelijk."
+    },
+    "hond": {
+      "status": "aangelijnd",
+      "tekst": "Honden aangelijnd toegestaan, behalve in aangewezen deelgebieden (verbod of juist losloopgebied)."
+    },
+    "zekerheid": "indicatie",
+    "bron": "https://lokaleregelgeving.overheid.nl/CVDR638541"
+  }
+]
