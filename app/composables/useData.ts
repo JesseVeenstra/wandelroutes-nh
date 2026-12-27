@@ -45,6 +45,7 @@ export function metNotitie<T extends RouteSamenvatting>(r: T, n: RouteNotitie | 
     markering: n?.markering ? eigenMarkering(n.markering.kleur, n.markering.vorm, n.markering.achtergrond) : r.markering,
     hond: n?.hond ?? r.hond,
     toegang: n?.toegang ?? r.toegang,
+    bbox: r.zonderLijn && n?.lijn?.length ? (bboxVan(n.lijn.flat()).map(r5) as T['bbox']) : r.bbox,
   }
 }
 
@@ -147,7 +148,7 @@ export async function eigenDetail(r: EigenRoute): Promise<RouteDetail> {
 
 export const eigenSamenvatting = async (r: EigenRoute): Promise<RouteSamenvatting> => {
   const d = await eigenDetail(r)
-  const { tags, segmenten, zijsegmenten, eind, ondergrond, gebiedenDetail, horecaLijst, toilettenLijst, parkerenLijst, haltesLijst, veerLijst, stationsLijst, knooppuntenLijst, osmcGeschiedenis, poisLive, ...s } = d
+  const { tags, segmenten, zijsegmenten, eind, ondergrond, gebiedenDetail, horecaLijst, toilettenLijst, parkerenLijst, haltesLijst, veerLijst, stationsLijst, knooppuntenLijst, osmcGeschiedenis, poisLive, markeringOsm, wegwijzerInfo, lijnVanJou, ...s } = d
   return s
 }
 
@@ -156,9 +157,14 @@ export async function laadDetail(id: string): Promise<RouteDetail | null> {
     const r = useMijnData().eigenRoute(id)
     return r ? eigenDetail(r) : null
   }
+  let d: RouteDetail
   try {
-    return await json<RouteDetail>(`/data/route/${id}.json`)
+    d = await json<RouteDetail>(`/data/route/${id}.json`)
   } catch {
     return null
   }
+  // Route zonder lijn: gebruik de GPX die je er zelf bij hebt gezet.
+  const lijn = d.zonderLijn ? useMijnData().notitie(id).lijn : undefined
+  if (!lijn?.length) return d
+  return { ...d, segmenten: lijn, eind: lijn.at(-1)!.at(-1)!, bbox: bboxVan(lijn.flat()).map(r5) as RouteDetail['bbox'], lijnVanJou: true }
 }

@@ -14,7 +14,7 @@ const el = ref<HTMLElement>()
 let L: typeof Leaflet
 let map: Leaflet.Map
 let laag: Leaflet.LayerGroup
-const perRoute = new Map<string, Leaflet.Polyline[]>()
+const perRoute = new Map<string, Leaflet.Path[]>()
 
 onMounted(async () => {
   L = await leaflet()
@@ -35,11 +35,23 @@ function teken() {
   const renderer = L.canvas({ tolerance: 6 })
   for (const r of props.routes) {
     const segs = props.lijnen[r.id]
-    if (!segs) continue
     const kleur = lijnHex(r.markering)
+    const tip = `<strong>${esc(r.naam)}</strong><br>${kmGetal(r.km)} km · ${SOORT_KORT[r.soort]}`
+    if (!segs) {
+      // route zonder lijn: alleen het startpunt
+      if (!r.zonderLijn) continue
+      const stip = L.circleMarker(r.start, { radius: 6, color: '#ffffff', weight: 2, fillColor: kleur, fillOpacity: 1, renderer })
+      stip.bindTooltip(`${tip}<br><em>alleen startpunt bekend</em>`)
+      stip.on('click', () => emit('kies', r.id))
+      stip.on('mouseover', () => emit('hover', r.id))
+      stip.on('mouseout', () => emit('hover', null))
+      laag.addLayer(stip)
+      perRoute.set(r.id, [stip, stip])
+      continue
+    }
     const rand = L.polyline(segs, { color: '#ffffff', weight: 5.5, opacity: 0.9, renderer, interactive: false })
     const lijn = L.polyline(segs, { color: kleur, weight: 3, opacity: 0.95, renderer })
-    lijn.bindTooltip(`<strong>${esc(r.naam)}</strong><br>${kmGetal(r.km)} km · ${SOORT_KORT[r.soort]}`, { sticky: true })
+    lijn.bindTooltip(tip, { sticky: true })
     lijn.on('click', () => emit('kies', r.id))
     lijn.on('mouseover', () => emit('hover', r.id))
     lijn.on('mouseout', () => emit('hover', null))
@@ -49,9 +61,13 @@ function teken() {
 }
 
 watch(() => [props.routes, props.lijnen], teken)
+const dik = (p: Leaflet.Path | undefined, aan: boolean) => {
+  if (p instanceof L.CircleMarker) p.setRadius(aan ? 10 : 6)
+  else p?.setStyle({ weight: aan ? 7 : 3 })
+}
 watch(() => props.actief, (id, oud) => {
-  if (oud) perRoute.get(oud)?.[1]?.setStyle({ weight: 3 })
-  if (id) { const l = perRoute.get(id); l?.[1]?.setStyle({ weight: 7 }); l?.[0]?.bringToFront(); l?.[1]?.bringToFront() }
+  if (oud) dik(perRoute.get(oud)?.[1], false)
+  if (id) { const l = perRoute.get(id); dik(l?.[1], true); l?.[0]?.bringToFront(); l?.[1]?.bringToFront() }
 })
 
 defineExpose({ naar: (bbox: [number, number, number, number]) => map?.fitBounds([[bbox[0], bbox[1]], [bbox[2], bbox[3]]], { maxZoom: 14, padding: [30, 30] }) })

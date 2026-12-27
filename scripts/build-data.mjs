@@ -6,9 +6,11 @@
 //   knooppunten.json    wandelknooppunten
 //   stations.json       treinstations (voor eigen routes)
 //   dekking.json        hoe compleet osmc:symbol en de routes zijn
+// Routes van natuurwegwijzer.nl (data/natuurwegwijzer.json) verrijken de OSM-route met dezelfde naam,
+// of komen erbij als route zonder lijn (alleen startpunt) als OSM ze niet heeft.
 import { readFileSync } from 'node:fs'
 import { mkdir, writeFile, rm } from 'node:fs/promises'
-import { markeringUitTags, isStandaardpatroon } from '../shared/markering.ts'
+import { markeringUitTags, markeringUitTekst, isStandaardpatroon } from '../shared/markering.ts'
 import { afstand, lijnLengte, r5, vereenvoudig, bemonster, binnen, bboxVan } from '../shared/geo.ts'
 import { regioVanGemeente, REGIOS } from '../shared/regios.ts'
 import { existsSync } from 'node:fs'
@@ -23,6 +25,7 @@ const gemRaw = lees('data/raw/gemeenten.json').elements
 const plRaw = lees('data/raw/plaatsen.json').elements
 const gebiedRegels = lees('data/gebieden.json')
 const osmTijd = lees('data/raw/routes.json').osm3s?.timestamp_osm_base
+const wegwijzer = existsSync(new URL('data/natuurwegwijzer.json', root)) ? lees('data/natuurwegwijzer.json').routes : []
 const geschiedenis = existsSync(new URL('data/osmc-geschiedenis.json', root)) ? lees('data/osmc-geschiedenis.json') : {}
 
 // ---------- geometrie ----------
@@ -177,8 +180,8 @@ function gemeentenVan(samples, bbox) {
   }
   return [...tel.entries()].filter(([, n]) => n / totaal >= 0.1).sort((a, b) => b[1] - a[1]).map(([g]) => g)
 }
-function plaatsenBij(samples) {
-  return nabij(plIndex, samples, 1500)
+function plaatsenBij(samples, maxM = 1500) {
+  return nabij(plIndex, samples, maxM)
     .filter((p) => p.soort !== 'hamlet' || p.afstand < 400)
     .sort((a, b) => a.afstand - b.afstand)
     .slice(0, 4)
@@ -198,6 +201,60 @@ function ondergrond(t) {
     if (['residential', 'tertiary', 'secondary', 'unclassified', 'living_street', 'service', 'cycleway', 'primary'].includes(t.highway)) return 'verhard'
   }
   return 'onbekend'
+}
+
+// Strengste regel wint: één stuk zonder honden betekent "nee".
+function regelsVan(inGebied, t = {}) {
+  const regels = inGebied.map((x) => gebiedRegels.find((g) => g.id === x.id))
+  const toegang = regels.some((g) => g.toegang.status === 'kaart') ? 'kaart' : regels.some((g) => g.toegang.status === 'gratis') ? 'gratis' : 'onbekend'
+  let hond = 'onbekend'
+  for (const st of ['nee', 'deels', 'aangelijnd', 'ja']) if (regels.some((g) => g.hond.status === st)) { hond = st; break }
+  if (t.dog) hond = t.dog === 'no' ? 'nee' : t.dog === 'leashed' ? 'aangelijnd' : t.dog === 'yes' ? 'ja' : hond
+  return { toegang, hond }
+}
+
+// Treinstations binnen 5 km, dichtstbijzijnde eerst.
+function stationsBij(samples) {
+  const stap = Math.max(1, Math.floor(samples.length / 200))
+  return stationsUniek
+    .map((s) => {
+      let d = Infinity
+      for (let i = 0; i < samples.length; i += stap) d = Math.min(d, afstand(samples[i], [s.lat, s.lon]))
+      return { ...s, afstand: Math.round(d) }
+    })
+    .filter((s) => s.afstand < 5000)
+    .sort((a, b) => a.afstand - b.afstand)
+    .slice(0, 3)
+}
+// haltes ontdubbelen op naam (beide richtingen hebben een eigen paal)
+function uniekeHaltes(hal) {
+  const out = []
+  for (const h of hal.sort((a, b) => a.afstand - b.afstand)) if (!out.some((o) => o.naam && o.naam === h.naam && o.soort === h.soort)) out.push(h)
+  return out
+}
+
+// ---------- natuurwegwijzer ----------
+// "Duinen bij Bergen - De Meertjes" en "De Meertjes" zijn dezelfde route; woorden als "rondje" en "pad" tellen niet mee.
+const normNaam = (s) => s.toLowerCase().replace(/^duinen bij [\p{L}-]+ - /u, '').replace(/[^\p{L}0-9 ]/gu, '').replace(/\b(rondje|route|pad|de|het|t)\b/g, ' ').replace(/\s+/g, ' ').trim()
+// hele woorden: "gele" mag niet matchen met "Vogelenzang"
+const bevat = (a, b) => b.length > 3 && ` ${a} `.includes(` ${b} `)
+const zelfdeNaam = (a, b) => a === b || bevat(a, b) || bevat(b, a)
+const wwNaam = (w) => w.naam.replace(/^Duinen bij [\p{L}-]+ - /u, '')
+const wwInfo = (w) => ({ id: w.id, url: w.url, naam: w.naam, km: w.km, beheerder: w.beheerder, startpunt: w.startpunt, parkeren: w.parkeren, markering: markeringUitTekst(w.markering || '') })
+const gekoppeld = new Set()
+// Natuurwegwijzer-route met dezelfde naam waarvan het startpunt binnen 8 km van de lijn ligt.
+function wegwijzerVoor(naam, samples) {
+  const n = normNaam(naam)
+  if (n.length < 3) return null
+  let best = null
+  for (const w of wegwijzer) {
+    if (!w.start || !zelfdeNaam(normNaam(w.naam), n)) continue
+    const stap = Math.max(1, Math.floor(samples.length / 300))
+    let d = Infinity
+    for (let i = 0; i < samples.length; i += stap) d = Math.min(d, afstand(samples[i], w.start))
+    if (d < 8000 && (!best || d < best.d)) best = { w, d }
+  }
+  return best?.w ?? null
 }
 
 // ---------- routes ----------
@@ -285,12 +342,7 @@ for (const rel of rels.values()) {
     for (let i = 0; i < samples.length; i += stap) { totaal++; if (binnen(samples[i], g.rings)) tel++ }
     if (tel / totaal > 0.05) inGebied.push({ id: g.id, aandeel: Math.round((tel / totaal) * 100) })
   }
-  const regels = inGebied.map((x) => gebiedRegels.find((g) => g.id === x.id))
-  const toegang = regels.some((g) => g.toegang.status === 'kaart') ? 'kaart' : regels.some((g) => g.toegang.status === 'gratis') ? 'gratis' : 'onbekend'
-  const hondVolgorde = ['nee', 'deels', 'aangelijnd', 'ja']
-  let hond = 'onbekend'
-  for (const st of hondVolgorde) if (regels.some((g) => g.hond.status === st)) { hond = st; break }
-  if (t.dog) hond = t.dog === 'no' ? 'nee' : t.dog === 'leashed' ? 'aangelijnd' : t.dog === 'yes' ? 'ja' : hond
+  const { toegang, hond } = regelsVan(inGebied, t)
 
   // nabijheid
   const hor = nabij(idx.horeca, samplesAll, 250)
@@ -299,26 +351,21 @@ for (const rel of rels.values()) {
   const hal = nabij(idx.halte, samplesAll, 400)
   const ferry = nabij(idx.veer, samples, 600).filter((v) => /veer|pont|ferry|TESO|haven/i.test(v.naam || ''))
   const kn = nabij(knIndex, samples, 25).sort((a, b) => a.pos - b.pos)
-  const stap = Math.max(1, Math.floor(samples.length / 200))
-  const st = stationsUniek
-    .map((s) => {
-      let d = Infinity
-      for (let i = 0; i < samples.length; i += stap) d = Math.min(d, afstand(samples[i], [s.lat, s.lon]))
-      return { ...s, afstand: Math.round(d) }
-    })
-    .filter((s) => s.afstand < 5000)
-    .sort((a, b) => a.afstand - b.afstand)
-    .slice(0, 3)
+  const st = stationsBij(samples)
+  const halUniek = uniekeHaltes(hal)
 
-  // haltes ontdubbelen op naam (beide richtingen hebben een eigen paal)
-  const halUniek = []
-  for (const h of hal.sort((a, b) => a.afstand - b.afstand)) if (!halUniek.some((o) => o.naam && o.naam === h.naam && o.soort === h.soort)) halUniek.push(h)
-
-  const m = markeringUitTags(t)
-  const srt = soort(t, m)
+  const mOsm = markeringUitTags(t)
+  const srt = soort(t, mOsm)
   const gems = gemeentenVan(samples, bbox)
   const id = String(rel.id)
   const naam = t.name || [t.ref, t.from && t.to ? `${t.from} – ${t.to}` : null].filter(Boolean).join(' ') || `Route ${rel.id}`
+
+  // Natuurwegwijzer weet vaak de vorm als OSM alleen een kleur heeft (of het bulkpatroon).
+  const ww = srt === 'lokaal' || srt === 'overig' ? wegwijzerVoor(naam, samples) : null
+  if (ww) gekoppeld.add(ww.id)
+  const wwM = ww ? markeringUitTekst(ww.markering || '') : null
+  const vervangen = !!wwM && (mOsm.bron !== 'osmc' || isStandaardpatroon(mOsm))
+  const m = vervangen ? wwM : mOsm
 
   const samenvatting = {
     id,
@@ -327,10 +374,11 @@ for (const rel of rels.values()) {
     ref: t.ref || null,
     km: Math.round(lengteM / 100) / 10,
     rondje,
-    beheerder: t.operator || null,
+    beheerder: t.operator || ww?.beheerder || null,
     markering: m,
     gecontroleerd: t['survey:date'] || null,
     standaard: isStandaardpatroon(m),
+    wegwijzer: ww ? ww.url : null,
     gebieden: inGebied.map((g) => g.id),
     gemeenten: gems.map((g) => g.naam),
     regios: [...new Set(gems.map((g) => g.regio).filter(Boolean))],
@@ -366,6 +414,8 @@ for (const rel of rels.values()) {
     knooppuntenLijst: kn.map(({ nr, lat, lon, osm }) => ({ nr, lat, lon, osm })),
     osmcGeschiedenis: geschiedenis[rel.id] || null,
     osmTijd,
+    markeringOsm: vervangen ? mOsm : null,
+    wegwijzerInfo: ww ? wwInfo(ww) : null,
   }
   await writeFile(new URL(`public/data/route/${id}.json`, root), JSON.stringify(detail))
 
@@ -374,16 +424,94 @@ for (const rel of rels.values()) {
   dekking.perSoort[srt] ??= { totaal: 0, osmc: 0, colour: 0, naam: 0, geen: 0, standaard: 0, gecontroleerd: 0 }
   const ps = dekking.perSoort[srt]
   ps.totaal++
-  ps[m.bron]++
-  dekking.bron[m.bron] = (dekking.bron[m.bron] || 0) + 1
-  if (isStandaardpatroon(m)) { dekking.standaardpatroon++; ps.standaard++ }
+  // dekking telt wat OSM zelf zegt, zonder de aanvulling van natuurwegwijzer
+  ps[mOsm.bron]++
+  dekking.bron[mOsm.bron] = (dekking.bron[mOsm.bron] || 0) + 1
+  if (isStandaardpatroon(mOsm)) { dekking.standaardpatroon++; ps.standaard++ }
   if (t['survey:date']) { dekking.gecontroleerd++; ps.gecontroleerd++ }
-  for (const fg of m.voorgrond) dekking.vormen[fg.vorm] = (dekking.vormen[fg.vorm] || 0) + 1
-  if (m.bron === 'osmc' && !m.voorgrond.length) dekking.vormen['(effen)'] = (dekking.vormen['(effen)'] || 0) + 1
+  for (const fg of mOsm.voorgrond) dekking.vormen[fg.vorm] = (dekking.vormen[fg.vorm] || 0) + 1
+  if (mOsm.bron === 'osmc' && !mOsm.voorgrond.length) dekking.vormen['(effen)'] = (dekking.vormen['(effen)'] || 0) + 1
   for (const g of inGebied) dekking.gebieden[g.id] = (dekking.gebieden[g.id] || 0) + 1
   if (srt === 'lokaal') for (const g of inGebied) dekking.gebiedenLokaal[g.id] = (dekking.gebiedenLokaal[g.id] || 0) + 1
   if (srt === 'lokaal') for (const r of samenvatting.regios) dekking.regios[r] = (dekking.regios[r] || 0) + 1
   dekking.route[t.route] = (dekking.route[t.route] || 0) + 1
+}
+
+// ---------- natuurwegwijzer-routes die niet in OSM staan: alleen een startpunt ----------
+dekking.wegwijzer = { totaal: wegwijzer.length, gekoppeld: gekoppeld.size, zonderLijn: 0 }
+for (const w of wegwijzer) {
+  if (gekoppeld.has(w.id) || !w.start || !w.km) continue
+  const start = [r5(w.start[0]), r5(w.start[1])]
+  // Het startpunt ligt vaak net buiten het gebied (bij de ingang): kijk ook 400 m eromheen.
+  const rondom = [start, ...Array.from({ length: 8 }, (_, i) => [start[0] + 0.0036 * Math.cos((i * Math.PI) / 4), start[1] + 0.0058 * Math.sin((i * Math.PI) / 4)])]
+  const inGebied = gebieden
+    .filter((g) => g.rings.length && rondom.some((p) => binnen(p, g.rings)))
+    .map((g) => ({ id: g.id, aandeel: Math.round((rondom.filter((p) => binnen(p, g.rings)).length / rondom.length) * 100) }))
+  const { toegang, hond } = regelsVan(inGebied)
+  const samples = [start]
+  const hor = nabij(idx.horeca, samples, 600)
+  const toil = nabij(idx.toiletten, samples, 600)
+  const park = nabij(idx.parkeren, samples, 500)
+  const halUniek = uniekeHaltes(nabij(idx.halte, samples, 800))
+  const st = stationsBij(samples)
+  const gems = gemeentenVan(samples)
+  const m = markeringUitTekst(w.markering || '') ?? { bron: 'geen', lijnkleur: null, achtergrond: null, voorgrond: [] }
+  // Zonder lijn weten we niet welke kant de route op gaat: een vak rond het startpunt, ongeveer zo groot als de lus.
+  const r = Math.min(0.03, Math.max(0.005, (w.km * 1000) / 3 / 111000))
+  const bbox = [start[0] - r, start[1] - r * 1.6, start[0] + r, start[1] + r * 1.6].map(r5)
+  const id = `nww-${w.id}`
+  const samenvatting = {
+    id,
+    naam: wwNaam(w),
+    soort: 'lokaal',
+    ref: null,
+    km: w.km,
+    // de PWN-paaltjesroutes beginnen en eindigen bij dezelfde duiningang
+    rondje: true,
+    beheerder: w.beheerder || null,
+    markering: m,
+    gecontroleerd: null,
+    standaard: false,
+    wegwijzer: w.url,
+    zonderLijn: true,
+    gebieden: inGebied.map((g) => g.id),
+    gemeenten: gems.map((g) => g.naam),
+    regios: [...new Set(gems.map((g) => g.regio).filter(Boolean))],
+    // plaats uit de titel ("Duinen bij Bergen") voorop; zonder lijn verder zoeken dan 1,5 km
+    plaatsen: [...new Set([/^Duinen bij ([\p{L}-]+) - /u.exec(w.naam)?.[1], ...plaatsenBij(samples, 3000)].filter(Boolean))].slice(0, 4),
+    toegang,
+    hond,
+    modder: null,
+    horeca: hor.length,
+    station: st[0] ? { naam: st[0].naam, m: st[0].afstand } : null,
+    halte: halUniek.length > 0,
+    parkeren: park.length > 0 || /gratis|parkeer|parkeren/i.test(w.parkeren || ''),
+    knooppunten: 0,
+    bbox,
+    start,
+  }
+  index.push(samenvatting)
+  await writeFile(new URL(`public/data/route/${id}.json`, root), JSON.stringify({
+    ...samenvatting,
+    tags: {},
+    segmenten: [],
+    zijsegmenten: [],
+    eind: start,
+    ondergrond: {},
+    gebiedenDetail: inGebied,
+    horecaLijst: kort(hor, 10),
+    toilettenLijst: kort(toil, 4).map(zonder),
+    parkerenLijst: kort(park, 5).map(zonder),
+    haltesLijst: halUniek.slice(0, 5).map(zonder),
+    veerLijst: [],
+    stationsLijst: st,
+    knooppuntenLijst: [],
+    osmcGeschiedenis: null,
+    markeringOsm: null,
+    wegwijzerInfo: wwInfo(w),
+  }))
+  dekking.wegwijzer.zonderLijn++
+  for (const r of samenvatting.regios) dekking.regios[r] = (dekking.regios[r] || 0) + 1
 }
 
 index.sort((a, b) => a.naam.localeCompare(b.naam, 'nl'))
@@ -403,4 +531,5 @@ await schrijf('plaatsen.json', plaatsen.map((p) => ({ lat: r5(p.lat), lon: r5(p.
 console.log(`${index.length} routes`, JSON.stringify(dekking.bron), `standaardpatroon ${dekking.standaardpatroon}, gecontroleerd ${dekking.gecontroleerd}`)
 console.log('per soort', JSON.stringify(dekking.perSoort))
 console.log('route-tag', JSON.stringify(dekking.route), 'lokale routes per regio', JSON.stringify(dekking.regios))
+console.log('natuurwegwijzer', JSON.stringify(dekking.wegwijzer))
 console.log('gebieden', JSON.stringify(dekking.gebieden), 'zonder routes:', dekking.gebiedenZonderRoutes.join(', '))

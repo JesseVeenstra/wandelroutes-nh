@@ -14,6 +14,7 @@
       </div>
       <div v-if="route.plaatsen?.length" class="truncate text-xs text-veen-400">bij {{ route.plaatsen.slice(0, 3).join(', ') }}</div>
       <div class="mt-1.5 flex flex-wrap gap-1">
+        <Badge v-if="route.zonderLijn && !notitie?.lijn" toon="neutraal">alleen startpunt</Badge>
         <Badge v-if="route.toegang === 'kaart'" toon="let">🎫 kaart nodig</Badge>
         <Badge v-if="route.hond === 'nee'" toon="nee">geen honden</Badge>
         <Badge v-else-if="route.hond === 'aangelijnd' || route.hond === 'ja'" toon="goed">hond mag</Badge>

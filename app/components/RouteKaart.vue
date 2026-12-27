@@ -48,8 +48,10 @@ function teken() {
     L.polyline(s, { color: '#ffffff', weight: 8, opacity: 0.95 }).addTo(lijn)
     L.polyline(s, { color: kleur, weight: 4.5 }).addTo(lijn)
   }
-  L.marker(r.start, { icon: pin(r.rondje ? 'S' : 'A', '#24503d', 24), zIndexOffset: 1000 }).bindTooltip(r.rondje ? 'Begin- en eindpunt in OSM (bij een rondje kun je overal instappen)' : 'Begin').addTo(lijn)
-  if (!r.rondje) L.marker(r.eind, { icon: pin('B', '#24503d', 24), zIndexOffset: 1000 }).bindTooltip('Eind').addTo(lijn)
+  const startTip = r.zonderLijn ? `Startpunt volgens natuurwegwijzer.nl${r.wegwijzerInfo?.startpunt ? `: ${esc(r.wegwijzerInfo.startpunt)}` : ''}`
+    : r.rondje ? 'Begin- en eindpunt in OSM (bij een rondje kun je overal instappen)' : 'Begin'
+  L.marker(r.start, { icon: pin(r.rondje ? 'S' : 'A', '#24503d', 24), zIndexOffset: 1000 }).bindTooltip(startTip).addTo(lijn)
+  if (!r.rondje && r.segmenten.length) L.marker(r.eind, { icon: pin('B', '#24503d', 24), zIndexOffset: 1000 }).bindTooltip('Eind').addTo(lijn)
   groepen.lijn = lijn
 
   groepen.knooppunten = L.layerGroup(r.knooppuntenLijst.map((k) =>
@@ -82,11 +84,14 @@ onMounted(async () => {
   map = L.map(el.value!, { zoomControl: true })
   basisLagen(L, map)
   teken()
-  map.fitBounds([[props.route.bbox[0], props.route.bbox[1]], [props.route.bbox[2], props.route.bbox[3]]], { padding: [24, 24] })
+  past()
 })
+function past() {
+  map.fitBounds([[props.route.bbox[0], props.route.bbox[1]], [props.route.bbox[2], props.route.bbox[3]]], { padding: [24, 24] })
+}
 onBeforeUnmount(() => map?.remove())
 watch(toon, zichtbaarheid)
-watch(() => props.route, () => { if (map) teken() })
+watch(() => props.route, (nu, oud) => { if (!map) return; teken(); if (nu.segmenten !== oud?.segmenten) past() })
 
 defineExpose({ toon: (lat: number, lon: number) => map?.setView([lat, lon], Math.max(map.getZoom(), 16)) })
 </script>

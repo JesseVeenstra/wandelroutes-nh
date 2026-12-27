@@ -1,0 +1,471 @@
+{
+ "opgehaald": "2026-12-27",
+ "bron": "https://www.natuurwegwijzer.nl",
+ "routes": [
+  {
+   "id": 239,
+   "url": "https://www.natuurwegwijzer.nl/route/239/bergerbos",
+   "naam": "Bergerbos",
+   "regio": "Noord-Kennemerland",
+   "km": 4.1,
+   "beheerder": "PWN",
+   "startpunt": "Bergen, ingang Zwarteweg, hoek Breelaan en Duinweg",
+   "parkeren": "Bij startpunt route (openbaar parkeerterrein)",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "start": [
+    52.6673,
+    4.664
+   ]
+  },
+  {
+   "id": 130,
+   "url": "https://www.natuurwegwijzer.nl/route/130/duinen-bij-bakkum-meertje-van-vogelenzang",
+   "naam": "Duinen bij Bakkum - Meertje van Vogelenzang",
+   "regio": "Noord-Kennemerland",
+   "km": 4,
+   "beheerder": "PWN",
+   "startpunt": "Castricum, tegenover parkeerterrein bezoekerscentrum De Hoep (noordzijde Zeeweg)",
+   "parkeren": "Parkeerterrein bezoekerscentrum De Hoep, tegenover startpunt",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "start": [
+    52.5621,
+    4.63668
+   ]
+  },
+  {
+   "id": 128,
+   "url": "https://www.natuurwegwijzer.nl/route/128/duinen-bij-bakkum-weid-van-brasser",
+   "naam": "Duinen bij Bakkum - Weid van Brasser",
+   "regio": "Noord-Kennemerland",
+   "km": 6.9,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Noorderstraat, aan de Herenweg tussen Bakkum-Noord en Egmond-Binnen, ten noorden van Jeugdherberg Koningsbosch",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "start": [
+    52.5742,
+    4.65267
+   ]
+  },
+  {
+   "id": 127,
+   "url": "https://www.natuurwegwijzer.nl/route/127/duinen-bij-bakkum-zeeveldpad",
+   "naam": "Duinen bij Bakkum - Zeeveldpad",
+   "regio": "Noord-Kennemerland",
+   "km": 3.1,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Noorderstraat, aan de Herenweg tussen Bakkum-Noord en Egmond-Binnen, ten noorden van Jeugdherberg Koningsbosch",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "start": [
+    52.5742,
+    4.65264
+   ]
+  },
+  {
+   "id": 90,
+   "url": "https://www.natuurwegwijzer.nl/route/90/duinen-bij-bergen-t-woud",
+   "naam": "Duinen bij Bergen - 't Woud",
+   "regio": "Noord-Kennemerland",
+   "km": 5.3,
+   "beheerder": "PWN",
+   "startpunt": "Bergen, ingang Woudweg, bereikbaar vanaf de Heerenweg tussen Egmond a/d Hoef en Bergen, tegenover restaurant Het Woud",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "start": [
+    52.6422,
+    4.65699
+   ]
+  },
+  {
+   "id": 126,
+   "url": "https://www.natuurwegwijzer.nl/route/126/duinen-bij-bergen-de-franschman",
+   "naam": "Duinen bij Bergen - De Franschman",
+   "regio": "Noord-Kennemerland",
+   "km": 3,
+   "beheerder": "PWN",
+   "startpunt": "Bergen, ingang Uilenvangersweg, bij begin Zeeweg, nabij rotonde ‘De Franschman’, tegenover het standbeeld van Gorter",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "start": [
+    52.6668,
+    4.66391
+   ]
+  },
+  {
+   "id": 86,
+   "url": "https://www.natuurwegwijzer.nl/route/86/duinen-bij-bergen-de-meertjes",
+   "naam": "Duinen bij Bergen - De Meertjes",
+   "regio": "Noord-Kennemerland",
+   "km": 4.9,
+   "beheerder": "PWN",
+   "startpunt": "Bergen, ingang Zwarteweg, hoek Breelaan en Duinweg",
+   "parkeren": "Bij startpunt route (openbaar parkeerterrein)",
+   "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "start": [
+    52.6787,
+    4.69163
+   ]
+  },
+  {
+   "id": 88,
+   "url": "https://www.natuurwegwijzer.nl/route/88/duinen-bij-bergen-de-vlakken",
+   "naam": "Duinen bij Bergen - De Vlakken",
+   "regio": "Noord-Kennemerland",
+   "km": 5.4,
+   "beheerder": "PWN",
+   "startpunt": "Bergen, ingang Uilenvangersweg, bij begin Zeeweg, nabij rotonde ‘De Franschman’, tegenover het standbeeld van Gorter",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "start": [
+    52.6673,
+    4.66403
+   ]
+  },
+  {
+   "id": 242,
+   "url": "https://www.natuurwegwijzer.nl/route/242/duinen-bij-bergen-heidepad",
+   "naam": "Duinen bij Bergen - Heidepad",
+   "regio": "Noord-Kennemerland",
+   "km": 11.9,
+   "beheerder": "PWN",
+   "startpunt": "-  Bergen aan Zee, ingang Verspyckweg, komende vanaf de Zeeweg rechtsaf de Elzenlaan, aan het eind rechtsaf",
+   "parkeren": "Bij startpunten route.",
+   "markering": "De route is gemarkeerd door paaltjes met een oranje driehoek",
+   "start": [
+    52.6673,
+    4.664
+   ]
+  },
+  {
+   "id": 92,
+   "url": "https://www.natuurwegwijzer.nl/route/92/duinen-bij-bergen-het-koepeltje",
+   "naam": "Duinen bij Bergen - Het Koepeltje",
+   "regio": "Noord-Kennemerland",
+   "km": 7,
+   "beheerder": "PWN",
+   "startpunt": "Bergen aan Zee, ingang Verspyckweg, komende vanaf de Zeeweg rechtsaf de Elzenlaan, aan het eind rechtsaf",
+   "parkeren": "Bij startpunt route (parkeertarief gemeente Bergen, betaald parkeren van 1 april tot 1 oktober)",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "start": [
+    52.6662,
+    4.63811
+   ]
+  },
+  {
+   "id": 89,
+   "url": "https://www.natuurwegwijzer.nl/route/89/duinen-bij-bergen-meeuwenlekken",
+   "naam": "Duinen bij Bergen - Meeuwenlekken",
+   "regio": "Noord-Kennemerland",
+   "km": 5.7,
+   "beheerder": "PWN",
+   "startpunt": "Bergen, ingang Uilenvangersweg, bij begin Zeeweg, nabij rotonde ‘De Franschman’, tegenover het standbeeld van Gorter",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door bruine routepaaltjes met het nummer 6",
+   "start": [
+    52.6668,
+    4.66388
+   ]
+  },
+  {
+   "id": 186,
+   "url": "https://www.natuurwegwijzer.nl/route/186/duinen-bij-bergen-rondje-uilenvanger",
+   "naam": "Duinen bij Bergen - Rondje Uilenvanger",
+   "regio": "Noord-Kennemerland",
+   "km": 3,
+   "beheerder": "PWN",
+   "startpunt": "Bergen, ingang Uilenvangersweg, bij begin Zeeweg, nabij rotonde ‘De Franschman’, tegenover het standbeeld van Gorter",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "start": [
+    52.6673,
+    4.66406
+   ]
+  },
+  {
+   "id": 85,
+   "url": "https://www.natuurwegwijzer.nl/route/85/duinen-bij-bergen-russengatpad",
+   "naam": "Duinen bij Bergen - Russengatpad",
+   "regio": "Noord-Kennemerland",
+   "km": 2.6,
+   "beheerder": "PWN",
+   "startpunt": "Bergen, ingang Zwarteweg, hoek Breelaan en Duinweg",
+   "parkeren": "Bij startpunt route (openbaar parkeerterrein)",
+   "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "start": [
+    52.6787,
+    4.69163
+   ]
+  },
+  {
+   "id": 91,
+   "url": "https://www.natuurwegwijzer.nl/route/91/duinen-bij-bergen-thaborpad",
+   "naam": "Duinen bij Bergen - Thaborpad",
+   "regio": "Noord-Kennemerland",
+   "km": 3.6,
+   "beheerder": "PWN",
+   "startpunt": "Bergen aan Zee, ingang Verspyckweg, komende vanaf de Zeeweg rechtsaf de Elzenlaan, aan het eind rechtsaf",
+   "parkeren": "Bij startpunt route (parkeertarief gemeente Bergen, betaald parkeren van 1 april tot 1 oktober)",
+   "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "start": [
+    52.6671,
+    4.63898
+   ]
+  },
+  {
+   "id": 244,
+   "url": "https://www.natuurwegwijzer.nl/route/244/duinen-bij-castricum-de-beschutte-ronde",
+   "naam": "Duinen bij Castricum - De beschutte ronde",
+   "regio": "Noord-Kennemerland",
+   "km": 13.2,
+   "beheerder": "PWN",
+   "startpunt": "- Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
+   "parkeren": "Bij startpunten route",
+   "markering": "De route is gemarkeerd door paaltjes met een oranje driehoek",
+   "start": [
+    52.5127,
+    4.62936
+   ]
+  },
+  {
+   "id": 134,
+   "url": "https://www.natuurwegwijzer.nl/route/134/duinen-bij-castricum-geversduinroute",
+   "naam": "Duinen bij Castricum - Geversduinroute",
+   "regio": "Noord-Kennemerland",
+   "km": 5,
+   "beheerder": "PWN",
+   "startpunt": "Parkeerplaats Berkenbos, Beverwijkerstraatweg tussen Heemskerk en Castricum, bij ingang Kennemer Duincamping Geversduin",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "start": [
+    52.5293,
+    4.65141
+   ]
+  },
+  {
+   "id": 129,
+   "url": "https://www.natuurwegwijzer.nl/route/129/duinen-bij-castricum-kleintje-johannas-hof",
+   "naam": "Duinen bij Castricum - Kleintje Johanna's Hof",
+   "regio": "Noord-Kennemerland",
+   "km": 2.1,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
+   "parkeren": "Bij startpunt route (parkeerterrein bezoekerscentrum)",
+   "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "start": [
+    52.5606,
+    4.63588
+   ]
+  },
+  {
+   "id": 131,
+   "url": "https://www.natuurwegwijzer.nl/route/131/duinen-bij-castricum-leppad",
+   "naam": "Duinen bij Castricum - Leppad",
+   "regio": "Noord-Kennemerland",
+   "km": 3.6,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
+   "parkeren": "Bij startpunt route (parkeerterrein bezoekerscentrum)",
+   "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "start": [
+    52.5601,
+    4.62645
+   ]
+  },
+  {
+   "id": 133,
+   "url": "https://www.natuurwegwijzer.nl/route/133/duinen-bij-castricum-rodaamroute",
+   "naam": "Duinen bij Castricum - Rodaamroute",
+   "regio": "Noord-Kennemerland",
+   "km": 4,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Zanderij, achter station Castricum, langs de kaasfabriek, op de T-splitsing linksaf richting het duin",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "start": [
+    52.5486,
+    4.64801
+   ]
+  },
+  {
+   "id": 246,
+   "url": "https://www.natuurwegwijzer.nl/route/246/duinen-bij-castricum-rondje-bosreservaat",
+   "naam": "Duinen bij Castricum - Rondje bosreservaat",
+   "regio": "Noord-Kennemerland",
+   "km": 8.2,
+   "beheerder": "PWN",
+   "startpunt": "- Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
+   "parkeren": "Bij startpunten route",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "start": [
+    52.5218,
+    4.64637
+   ]
+  },
+  {
+   "id": 245,
+   "url": "https://www.natuurwegwijzer.nl/route/245/duinen-bij-castricum-rondje-infiltratiegebied",
+   "naam": "Duinen bij Castricum - Rondje infiltratiegebied",
+   "regio": "Noord-Kennemerland",
+   "km": 6.6,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "start": [
+    52.5607,
+    4.63576
+   ]
+  },
+  {
+   "id": 132,
+   "url": "https://www.natuurwegwijzer.nl/route/132/duinen-bij-castricum-slag-bij-castricum",
+   "naam": "Duinen bij Castricum - Slag bij Castricum",
+   "regio": "Noord-Kennemerland",
+   "km": 3.7,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Zanderij, achter station Castricum, langs de kaasfabriek, op de T-splitsing linksaf richting het duin",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "start": [
+    52.5486,
+    4.64799
+   ]
+  },
+  {
+   "id": 248,
+   "url": "https://www.natuurwegwijzer.nl/route/248/duinen-bij-castricum-trimbaanpad",
+   "naam": "Duinen bij Castricum - Trimbaanpad",
+   "regio": "Noord-Kennemerland",
+   "km": 3.6,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Berkenbos, Beverwijkerstraatweg tussen Heemskerk en Castricum, bij Kennemer Duincamping Geversduin",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "start": [
+    52.5271,
+    4.64919
+   ]
+  },
+  {
+   "id": 93,
+   "url": "https://www.natuurwegwijzer.nl/route/93/duinen-bij-egmond-albertdalpad",
+   "naam": "Duinen bij Egmond - Albertdalpad",
+   "regio": "Noord-Kennemerland",
+   "km": 3.9,
+   "beheerder": "PWN",
+   "startpunt": "-  Ingang De Bleek, tussen Egmond a/d Hoef en Egmond aan Zee vanaf de Nieuwe Egmonderstraatweg de Van Oldenborghweg in, na ongeveer 1 km aan de rechterkant",
+   "parkeren": "Bij startpunten route (Egmond aan Zee: betaald parkeren)",
+   "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "start": [
+    52.6114,
+    4.63793
+   ]
+  },
+  {
+   "id": 95,
+   "url": "https://www.natuurwegwijzer.nl/route/95/duinen-bij-egmond-de-krim",
+   "naam": "Duinen bij Egmond - De Krim",
+   "regio": "Noord-Kennemerland",
+   "km": 6.1,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Middenweg, Egmond-Binnen, ten westen van het dorp, voorbij restaurant  Anno Nu",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "start": [
+    52.5957,
+    4.63752
+   ]
+  },
+  {
+   "id": 96,
+   "url": "https://www.natuurwegwijzer.nl/route/96/duinen-bij-egmond-de-mient",
+   "naam": "Duinen bij Egmond - De Mient",
+   "regio": "Noord-Kennemerland",
+   "km": 4.1,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Diederik, ten westen van de Herenweg tussen Bakkum-Noord en Egmond-Binnen",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "start": [
+    52.5828,
+    4.65213
+   ]
+  },
+  {
+   "id": 98,
+   "url": "https://www.natuurwegwijzer.nl/route/98/duinen-bij-egmond-doornvlakpad",
+   "naam": "Duinen bij Egmond - Doornvlakpad",
+   "regio": "Noord-Kennemerland",
+   "km": 7.5,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Diederik, ten westen van de Herenweg tussen Bakkum-Noord en Egmond-Binnen",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "start": [
+    52.5827,
+    4.65213
+   ]
+  },
+  {
+   "id": 243,
+   "url": "https://www.natuurwegwijzer.nl/route/243/duinen-bij-egmond-duindoornroute",
+   "naam": "Duinen bij Egmond - Duindoornroute",
+   "regio": "Noord-Kennemerland",
+   "km": 17.2,
+   "beheerder": "PWN",
+   "startpunt": "-  Castricum, ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
+   "parkeren": "Bij startpunten route",
+   "markering": "De route is gemarkeerd door paaltjes met een zwarte driehoek",
+   "start": [
+    52.5116,
+    4.62996
+   ]
+  },
+  {
+   "id": 94,
+   "url": "https://www.natuurwegwijzer.nl/route/94/duinen-bij-egmond-rondje-soeckebakker",
+   "naam": "Duinen bij Egmond - Rondje Soeckebakker",
+   "regio": "Noord-Kennemerland",
+   "km": 4.7,
+   "beheerder": "PWN",
+   "startpunt": "-  Ingang De Bleek, tussen Egmond a/d Hoef en Egmond aan Zee vanaf de Nieuwe Egmonderstraatweg de Van Oldenborghweg in, na ongeveer 1 km aan de rechterkant",
+   "parkeren": "Bij startpunten route (Egmond aan Zee: betaald parkeren)",
+   "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "start": [
+    52.6114,
+    4.63792
+   ]
+  },
+  {
+   "id": 97,
+   "url": "https://www.natuurwegwijzer.nl/route/97/duinen-bij-egmond-rondje-vogelduin",
+   "naam": "Duinen bij Egmond - Rondje Vogelduin",
+   "regio": "Noord-Kennemerland",
+   "km": 8.9,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Diederik, ten westen van de Herenweg tussen Bakkum-Noord en Egmond-Binnen",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "start": [
+    52.5761,
+    4.62216
+   ]
+  },
+  {
+   "id": 254,
+   "url": "https://www.natuurwegwijzer.nl/route/254/monnikenpad-rond-egmond-binnen",
+   "naam": "Monnikenpad rond Egmond-Binnen",
+   "regio": "Noord-Kennemerland",
+   "km": 9,
+   "beheerder": null,
+   "startpunt": "Adelbertusakker, Oude Schulpweg 18, aan de westkant van Egmond-Binnen. Parkeren op PWN parkeerplaats naast restaurant Anno Nu.",
+   "parkeren": "Parkeren op parkeerterrein bij restaurant Anno Nu.",
+   "markering": "De route is gemarkeerd met rood-gele pijlen.",
+   "start": [
+    52.5946,
+    4.66319
+   ]
+  }
+ ]
+}

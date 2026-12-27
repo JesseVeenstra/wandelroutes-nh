@@ -172,6 +172,8 @@ watch(() => data.value.eigenRoutes, async (lijst) => {
 const alleLijnen = computed(() => {
   const extra: Record<string, Punt[][]> = {}
   for (const r of data.value.eigenRoutes) extra[r.id] = r.segmenten.map((s) => vereenvoudig(s, 30))
+  // routes zonder lijn waar je zelf een GPX bij hebt gezet
+  for (const [rid, n] of Object.entries(data.value.notities)) if (n.lijn?.length) extra[rid] = n.lijn.map((s) => vereenvoudig(s, 30))
   return { ...lijnen.value, ...extra }
 })
 
@@ -208,7 +210,7 @@ const gefilterd = computed(() => {
       const kleuren = [m.lijnkleur, ...m.voorgrond.map((v) => v.kleur), m.voorgrond.length ? null : m.achtergrond?.kleur]
       if (!f.value.kleuren.some((k) => kleuren.includes(k))) return false
     }
-    if (f.value.markering === 'vorm' && !(r.markering.bron === 'osmc' || r.markering.bron === 'eigen')) return false
+    if (f.value.markering === 'vorm' && !['osmc', 'eigen', 'wegwijzer'].includes(r.markering.bron)) return false
     if (f.value.markering === 'gecontroleerd' && !(r.gecontroleerd || data.value.notities[r.id]?.markering)) return false
     if (f.value.toegang === 'zonder' && r.toegang === 'kaart') return false
     if (f.value.hond && !['ja', 'aangelijnd', 'deels'].includes(r.hond)) return false

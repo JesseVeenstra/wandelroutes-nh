@@ -31,7 +31,11 @@ export type RouteSamenvatting = {
   knooppunten: number
   bbox: BBox
   start: Punt
+  wegwijzer?: string | null // url op natuurwegwijzer.nl
+  zonderLijn?: boolean // alleen startpunt bekend (route staat niet in OSM)
 }
+
+export type WegwijzerInfo = { id: number; url: string; naam: string; km: number | null; beheerder: string | null; startpunt: string | null; parkeren: string | null; markering: Markering | null }
 
 export type Poi = { lat: number; lon: number; naam: string | null; osm: string; afstand: number; pos?: number; soort?: string; fee?: string | null; plekken?: number | null; open?: string | null; hond?: string | null; site?: string | null }
 
@@ -52,6 +56,9 @@ export type RouteDetail = RouteSamenvatting & {
   osmcGeschiedenis: { eerder: { osmc: string; sinds: string }[]; huidigSinds: string | null; wijziging: { comment: string | null; source: string | null } | null } | null
   osmTijd?: string
   poisLive?: boolean // voor eigen routes: POI's live opgehaald
+  markeringOsm?: Markering | null // wat OSM zegt, als natuurwegwijzer het beter wist
+  wegwijzerInfo?: WegwijzerInfo | null
+  lijnVanJou?: boolean // lijn uit je eigen GPX (route zonder lijn)
 }
 
 export type Gebied = {
@@ -93,6 +100,8 @@ export type RouteNotitie = {
   hond?: Hond
   toegang?: Toegang
   praktisch?: { parkeren?: string; ov?: string; horeca?: string; overig?: string }
+  lijn?: Punt[][] // eigen GPX-lijn voor een route zonder lijn
+  lijnBestand?: string
 }
 
 export type EigenRoute = {

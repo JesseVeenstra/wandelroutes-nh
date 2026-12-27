@@ -24,13 +24,39 @@
       <div class="flex flex-wrap gap-2">
         <button type="button" class="knop" :class="notitie.favoriet && 'knop-aan'" @click="zetNotitie(id, (n) => (n.favoriet = !n.favoriet))">★ Favoriet</button>
         <button type="button" class="knop" :class="notitie.wilLopen && 'knop-aan'" @click="zetNotitie(id, (n) => (n.wilLopen = !n.wilLopen))">Wil ik lopen</button>
-        <button type="button" class="knop knop-primair" @click="gpx">⤓ GPX</button>
+        <button v-if="route.segmenten.length" type="button" class="knop knop-primair" @click="gpx">⤓ GPX</button>
       </div>
     </header>
 
     <div class="mt-5 grid gap-5 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
       <!-- linkerkolom -->
       <div class="order-2 space-y-4 lg:order-1">
+        <!-- route zonder lijn -->
+        <Kaartje v-if="route.zonderLijn" :titel="route.lijnVanJou ? 'Lijn uit jouw GPX' : 'Alleen het startpunt is bekend'" icoon="📍">
+          <template v-if="!route.lijnVanJou">
+            <p class="text-sm leading-relaxed text-veen-800">
+              Deze route staat niet in OpenStreetMap. De beheerder publiceert geen lijn als open data,
+              dus hier staan alleen het startpunt en de gegevens van
+              <a :href="route.wegwijzerInfo?.url" target="_blank" rel="noopener" class="font-semibold text-den-600 underline">natuurwegwijzer.nl</a>.
+              Ter plekke volg je gewoon de paaltjes.
+            </p>
+          </template>
+          <p v-else class="text-sm text-veen-800">Je hebt zelf een lijn toegevoegd<template v-if="notitie.lijnBestand"> ({{ notitie.lijnBestand }})</template>. Die staat alleen in deze browser.</p>
+          <ul v-if="route.wegwijzerInfo" class="mt-2 space-y-1 text-sm">
+            <li v-if="route.wegwijzerInfo.startpunt"><span class="text-veen-600">Start:</span> {{ route.wegwijzerInfo.startpunt }}</li>
+            <li v-if="route.wegwijzerInfo.parkeren"><span class="text-veen-600">Parkeren:</span> {{ route.wegwijzerInfo.parkeren }}</li>
+          </ul>
+          <div class="mt-3 flex flex-wrap items-center gap-2 border-t border-duin-100 pt-3">
+            <label class="knop cursor-pointer">
+              {{ route.lijnVanJou ? 'Andere GPX kiezen' : 'GPX toevoegen' }}
+              <input type="file" accept=".gpx,application/gpx+xml" class="sr-only" @change="(e) => leesLijn((e.target as HTMLInputElement).files?.[0])">
+            </label>
+            <button v-if="route.lijnVanJou" type="button" class="text-xs font-semibold text-nee-700 underline" @click="wisLijn">lijn weghalen</button>
+            <span v-else class="text-xs text-veen-600">Bijv. na het lopen uit je horloge, of zelf getekend.</span>
+          </div>
+          <p v-if="lijnFout" class="mt-2 text-xs text-nee-700">{{ lijnFout }}</p>
+        </Kaartje>
+
         <!-- markering -->
         <Kaartje titel="Wat volg je?" icoon="🪧">
           <div class="flex gap-4">
@@ -38,11 +64,21 @@
             <div class="min-w-0 space-y-2 text-sm">
               <p class="text-base font-semibold leading-snug text-veen-900">{{ beschrijf(effectieveMarkering) }}</p>
               <p v-if="notitie.markering" class="text-xs text-heide-600">
-                Dit is jouw waarneming. Volgens OSM: {{ beschrijf(route.markering) }}
+                Dit is jouw waarneming. Volgens {{ route.markering.bron === 'wegwijzer' ? 'natuurwegwijzer.nl' : 'OSM' }}: {{ beschrijf(route.markering) }}
                 <button type="button" class="underline" @click="zetNotitie(id, (n) => delete n.markering)">wissen</button>
               </p>
               <ul class="space-y-1 text-xs text-veen-600">
-                <li v-if="route.markering.raw">Bron: <code class="rounded bg-duin-100 px-1">{{ route.markering.bron === 'osmc' ? 'osmc:symbol' : 'colour' }}={{ route.markering.raw }}</code></li>
+                <li v-if="route.markering.bron === 'wegwijzer'">
+                  Bron: <a :href="route.wegwijzerInfo?.url ?? route.wegwijzer ?? ''" target="_blank" rel="noopener" class="text-den-600 underline">natuurwegwijzer.nl</a><template v-if="route.wegwijzerInfo?.beheerder">, gegevens van {{ route.wegwijzerInfo.beheerder }}</template>.
+                  De tekening is uit die zin afgeleid.
+                </li>
+                <li v-else-if="route.markering.raw">Bron: <code class="rounded bg-duin-100 px-1">{{ route.markering.bron === 'osmc' ? 'osmc:symbol' : 'colour' }}={{ route.markering.raw }}</code></li>
+                <li v-if="route.markeringOsm">OSM zegt alleen: {{ beschrijf(route.markeringOsm) }}</li>
+                <li v-if="wegwijzerAnders" class="rounded-lg bg-let-100 p-2 text-let-700">
+                  <strong>Bronnen verschillen.</strong> Natuurwegwijzer.nl:
+                  <span class="inline-flex items-center gap-1 align-middle"><MarkeringPlaatje :markering="route.wegwijzerInfo!.markering!" :size="18" /> {{ beschrijf(route.wegwijzerInfo!.markering!) }}</span>
+                  Leg vast wat je zelf ziet.
+                </li>
                 <li v-if="route.gecontroleerd" class="text-den-700">✓ Ter plekke gecontroleerd in OSM ({{ route.gecontroleerd }})</li>
                 <li v-if="route.knooppuntenLijst.length">Langs de route staan {{ route.knooppuntenLijst.length }} knooppuntpaaltjes, die je als houvast kunt gebruiken.</li>
               </ul>
@@ -78,7 +114,7 @@
             <p class="font-semibold" :class="effToegang === 'kaart' ? 'text-let-700' : effToegang === 'gratis' ? 'text-den-700' : 'text-veen-600'">{{ TOEGANG_LABEL[effToegang] }}</p>
             <ul class="mt-1.5 space-y-1.5 text-xs text-veen-600">
               <li v-for="g in gebiedenVanRoute" :key="g.id">
-                <strong>{{ g.naam }}</strong> ({{ aandeel(g.id) }}% van de route): {{ g.toegang.tekst }}
+                <strong>{{ g.naam }}</strong> <template v-if="!route.zonderLijn">({{ aandeel(g.id) }}% van de route)</template><template v-else>(bij de start)</template>: {{ g.toegang.tekst }}
                 <a :href="g.kaartUrl ?? g.bron" target="_blank" rel="noopener" class="text-den-600 underline">{{ g.toegang.status === 'kaart' ? 'kaart kopen' : 'info' }}</a>
               </li>
               <li v-if="!gebiedenVanRoute.length">Geen gebied met eigen toegangsregels gevonden. De meeste routes in NH zijn vrij toegankelijk.</li>
@@ -110,7 +146,7 @@
               <span class="text-xs text-veen-600"> · geschat uit de ondergrond in OSM (grond en gras worden modderig, zand en schelpen niet)</span>
             </p>
           </template>
-          <p v-else class="text-sm text-veen-600">Geen ondergrondgegevens voor eigen routes.</p>
+          <p v-else class="text-sm text-veen-600">{{ route.zonderLijn ? 'Zonder lijn in OSM is de ondergrond niet bekend.' : 'Geen ondergrondgegevens voor eigen routes.' }}</p>
           <div class="mt-3 grid grid-cols-2 gap-3 border-t border-duin-100 pt-3 text-sm">
             <div>
               <div class="text-xs font-semibold text-veen-400">Modder volgens jou</div>
@@ -136,11 +172,12 @@
               <span class="shrink-0 text-xs text-veen-600">{{ p.soort }}</span>
               <span v-if="p.hond === 'yes'" class="shrink-0 text-xs" title="Honden welkom (OSM)">🐕</span>
               <span class="ml-auto shrink-0 text-xs text-veen-600">
-                <template v-if="p.pos != null && !route.rondje">bij km {{ kmGetal(p.pos * route.km) }} · </template>{{ p.afstand < 30 ? 'aan de route' : `${km(p.afstand)} ernaast` }}
+                <template v-if="route.zonderLijn">{{ p.afstand < 50 ? 'bij de start' : `${km(p.afstand)} van de start` }}</template>
+                <template v-else><template v-if="p.pos != null && !route.rondje">bij km {{ kmGetal(p.pos * route.km) }} · </template>{{ p.afstand < 30 ? 'aan de route' : `${km(p.afstand)} ernaast` }}</template>
               </span>
             </li>
           </ul>
-          <p v-else class="text-sm text-veen-600">{{ route.soort === 'eigen' && !route.poisLive ? 'Nog niet opgehaald.' : 'Geen horeca binnen 250 m van de route in OSM. Neem zelf koffie mee.' }}</p>
+          <p v-else class="text-sm text-veen-600">{{ route.soort === 'eigen' && !route.poisLive ? 'Nog niet opgehaald.' : route.zonderLijn ? 'Geen horeca binnen 600 m van de start in OSM. Neem zelf koffie mee.' : 'Geen horeca binnen 250 m van de route in OSM. Neem zelf koffie mee.' }}</p>
           <button v-if="route.horecaLijst.length > 6" type="button" class="mt-1 text-xs font-semibold text-den-600 underline" @click="toonAlleHoreca = !toonAlleHoreca">{{ toonAlleHoreca ? 'minder' : `alle ${route.horecaLijst.length}` }}</button>
           <NotitieVeld :waarde="notitie.praktisch?.horeca" placeholder="Eigen tip, bijv. ‘pannenkoeken bij de molen, ma dicht’" @zet="(v) => zetPraktisch('horeca', v)" />
         </Kaartje>
@@ -155,7 +192,7 @@
               <li v-if="!route.stationsLijst.length" class="text-veen-600">Geen treinstation binnen 5 km.</li>
             </ul>
             <div v-if="route.haltesLijst.length" class="mt-2 border-t border-duin-100 pt-2">
-              <div class="text-xs font-semibold text-veen-400">Haltes bij de route</div>
+              <div class="text-xs font-semibold text-veen-400">Haltes bij de {{ route.zonderLijn ? 'start' : 'route' }}</div>
               <ul class="text-sm">
                 <li v-for="h in route.haltesLijst.slice(0, 4)" :key="h.osm" class="flex justify-between gap-2">
                   <button type="button" class="truncate text-left hover:underline" @click="kaart?.toon(h.lat, h.lon)">{{ h.naam ?? 'halte' }} <span class="text-xs text-veen-600">({{ h.soort }})</span></button>
@@ -176,7 +213,7 @@
                 </span>
               </li>
             </ul>
-            <p v-else class="text-sm text-veen-600">{{ route.soort === 'eigen' && !route.poisLive ? 'Nog niet opgehaald (zie horeca).' : 'Geen parkeerplaats binnen 350 m in OSM.' }}</p>
+            <p v-else class="text-sm text-veen-600">{{ route.soort === 'eigen' && !route.poisLive ? 'Nog niet opgehaald (zie horeca).' : route.zonderLijn ? 'Geen parkeerplaats binnen 500 m van de start in OSM.' : 'Geen parkeerplaats binnen 350 m in OSM.' }}</p>
             <p v-if="route.toilettenLijst.length" class="mt-2 border-t border-duin-100 pt-2 text-sm">🚻 {{ route.toilettenLijst.length }} toilet{{ route.toilettenLijst.length > 1 ? 'ten' : '' }} bij de route (laag ‘Toilet’ op de kaart)</p>
             <NotitieVeld :waarde="notitie.praktisch?.parkeren" placeholder="Eigen tip, bijv. ‘vol na 10 uur, €2 per uur’" @zet="(v) => zetPraktisch('parkeren', v)" />
           </Kaartje>
@@ -197,8 +234,9 @@
         <Kaartje titel="Meer informatie" icoon="🔗">
           <ul class="space-y-1.5 text-sm">
             <li v-if="website"><a :href="website" target="_blank" rel="noopener noreferrer" class="font-semibold text-den-600 underline">Website van de route</a> <span class="text-xs text-veen-600">({{ hostVan(website) }})</span></li>
+            <li v-if="route.wegwijzerInfo"><a :href="route.wegwijzerInfo.url" target="_blank" rel="noopener" class="font-semibold text-den-600 underline">Natuurwegwijzer.nl</a> <span class="text-xs text-veen-600">(beschrijving, foto’s, reacties)</span></li>
             <li><a :href="googleLink" target="_blank" rel="noopener" class="text-den-600 underline">Reviews en foto’s zoeken op Google Maps</a></li>
-            <template v-if="route.soort !== 'eigen'">
+            <template v-if="route.soort !== 'eigen' && !route.zonderLijn">
               <li><a :href="`https://hiking.waymarkedtrails.org/#route?id=${route.id}`" target="_blank" rel="noopener" class="text-den-600 underline">Waymarked Trails</a> <span class="text-xs text-veen-600">(hoogteprofiel, markering)</span></li>
               <li><a :href="`https://www.openstreetmap.org/relation/${route.id}`" target="_blank" rel="noopener" class="text-den-600 underline">OpenStreetMap-relatie {{ route.id }}</a> <span class="text-xs text-veen-600">(hier kun je fouten verbeteren)</span></li>
             </template>
@@ -258,6 +296,7 @@
 
 <script setup lang="ts">
 import { beschrijf, parseOsmc, eigenMarkering, VORMEN, type Markering } from '#shared/markering'
+import { afstand, vereenvoudig } from '#shared/geo'
 import type { RouteDetail, Gebied, Toegang, Hond, EigenMarkeringKeuze, Ervaring } from '~/utils/types'
 
 const id = useRoute().params.id as string
@@ -287,6 +326,37 @@ const effectieveMarkering = computed<Markering>(() => {
   const n = notitie.value.markering
   return n ? eigenMarkering(n.kleur, n.vorm, n.achtergrond) : route.value!.markering
 })
+// Natuurwegwijzer zegt iets anders dan het osmc:symbol dat we tonen.
+const wegwijzerAnders = computed(() => {
+  const r = route.value!
+  const w = r.wegwijzerInfo?.markering
+  if (!w || r.markering.bron === 'wegwijzer') return false
+  const a = r.markering.voorgrond[0], b = w.voorgrond[0]
+  return a?.vorm !== b?.vorm || (a?.kleur ?? r.markering.lijnkleur) !== (b?.kleur ?? w.lijnkleur)
+})
+
+// GPX bij een route zonder lijn
+const lijnFout = ref('')
+async function leesLijn(f?: File | null) {
+  if (!f) return
+  lijnFout.value = ''
+  try {
+    const segs = leesGpx(await f.text()).segmenten.map((s) => vereenvoudig(s, 3))
+    if (!segs.length) throw new Error('Geen track of route gevonden in dit bestand.')
+    const start = route.value!.start
+    const d = Math.min(...segs.flat().map((p) => afstand(p, start)))
+    if (d > 2000 && !confirm(`Deze lijn komt niet dichter dan ${km(d)} bij het startpunt. Toch gebruiken?`)) return
+    zetNotitie(id, (n) => { n.lijn = segs; n.lijnBestand = f.name })
+    route.value = await laadDetail(id)
+  } catch (e) {
+    lijnFout.value = e instanceof Error ? e.message : String(e)
+  }
+}
+async function wisLijn() {
+  zetNotitie(id, (n) => { delete n.lijn; delete n.lijnBestand })
+  route.value = await laadDetail(id)
+}
+
 const effToegang = computed<Toegang>(() => notitie.value.toegang ?? route.value!.toegang)
 const effHond = computed<Hond>(() => notitie.value.hond ?? route.value!.hond)
 

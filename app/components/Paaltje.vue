@@ -46,7 +46,7 @@ const uid = Math.random().toString(36).slice(2, 8)
 const label = computed(() => beschrijf(props.markering))
 
 // "yellow:yellow" e.d.: geen figuur, alleen een kleur → een gekleurde band om de paal.
-const effen = computed(() => props.markering.bron === 'osmc' && !props.markering.voorgrond.length && props.markering.achtergrond?.vorm === 'vlak' && !!props.markering.achtergrond.kleur)
+const effen = computed(() => ['osmc', 'wegwijzer', 'eigen'].includes(props.markering.bron) && !props.markering.voorgrond.length && props.markering.achtergrond?.vorm === 'vlak' && !!props.markering.achtergrond.kleur)
 const bandKleur = computed(() => KLEUREN[props.markering.achtergrond?.kleur ?? 'white'].hex)
 const hexTekst = computed(() => KLEUREN[props.markering.tekstkleur ?? 'black'].hex)
 </script>

@@ -11,7 +11,8 @@ export type Achtergrond = { kleur: Kleur | null; vorm: 'vlak' | 'rond' | 'cirkel
 export type Voorgrond = { kleur: Kleur | null; vorm: string }
 
 export type Markering = {
-  bron: 'osmc' | 'colour' | 'naam' | 'eigen' | 'geen'
+  // wegwijzer: uit de omschrijving van de beheerder (natuurwegwijzer.nl); raw is dan die zin
+  bron: 'osmc' | 'colour' | 'naam' | 'eigen' | 'wegwijzer' | 'geen'
   raw?: string
   lijnkleur: Kleur | null
   achtergrond: Achtergrond | null
@@ -155,6 +156,30 @@ export function markeringUitTags(tags: Record<string, string>): Markering {
   return { bron: 'geen', lijnkleur: null, ...leeg }
 }
 
+// Markering uit een zin als "De route is gemarkeerd door paaltjes met een gele driehoek"
+// of "bruine routepaaltjes met het nummer 6". Kleuren in de volgorde waarin ze staan.
+export function markeringUitTekst(zin: string): Markering | null {
+  const t = zin.toLowerCase()
+  const kleuren = NAAMKLEUREN
+    .map(([re, k]) => ({ k, i: t.search(new RegExp(re.source, 'i')) }))
+    .filter((x) => x.i >= 0)
+    .sort((a, b) => a.i - b.i)
+    .map((x) => x.k)
+  const vorm = /driehoek/.test(t) ? 'triangle' : /pijl/.test(t) ? 'arrow' : /\b(stip|bol)/.test(t) ? 'dot' : /balk|streep/.test(t) ? 'bar' : /ruit/.test(t) ? 'diamond' : null
+  const nummer = /nummer\s+(\w+)/.exec(t)?.[1]
+  if (!kleuren.length && !nummer) return null
+  const raw = zin.trim()
+  if (nummer && !vorm) {
+    const k = kleuren[0] ?? 'brown'
+    return { bron: 'wegwijzer', raw, lijnkleur: k, achtergrond: { kleur: k, vorm: 'vlak' }, voorgrond: [], tekst: nummer, tekstkleur: k === 'white' || k === 'yellow' ? 'black' : 'white' }
+  }
+  if (!vorm) return { bron: 'wegwijzer', raw, lijnkleur: kleuren[0]!, achtergrond: { kleur: kleuren[0]!, vorm: 'vlak' }, voorgrond: [] }
+  // Twee kleuren ("rood-gele pijlen"): figuur in de eerste kleur op een vlak in de tweede.
+  // Een paaltje met alleen een figuur: de figuur zit op het hout.
+  const ondergrond: Kleur | null = kleuren[1] ?? (/paal/.test(t) ? 'brown' : 'white')
+  return { bron: 'wegwijzer', raw, lijnkleur: kleuren[0] ?? null, achtergrond: { kleur: ondergrond, vorm: 'vlak' }, voorgrond: [{ kleur: kleuren[0] ?? null, vorm }] }
+}
+
 // Eenvoudige markering uit kleur + vorm (eigen route of correctie in de app).
 export function eigenMarkering(kleur: Kleur, vorm: string, achtergrond: Kleur | null = 'white'): Markering {
   return {
@@ -173,6 +198,11 @@ function bijv(k: Kleur | null | undefined) {
 // "Volg de …" — een korte zin voor op de routepagina.
 export function beschrijf(m: Markering): string {
   if (m.bron === 'geen') return 'Geen markering bekend in OpenStreetMap.'
+  if (m.bron === 'wegwijzer' && m.raw) {
+    // de zin van de beheerder zelf, zonder het vaste begin
+    const z = m.raw.replace(/^de route is gemarkeerd (door|met)\s+/i, '').replace(/\.?$/, '.')
+    return z.charAt(0).toUpperCase() + z.slice(1)
+  }
   if (m.bron === 'colour' || m.bron === 'naam') {
     const waar = m.bron === 'colour' ? 'de kleur-tag in OSM' : 'de routenaam'
     return `Kleur ${KLEUREN[m.lijnkleur!].naam} (uit ${waar}); de vorm van de markering is onbekend.`
