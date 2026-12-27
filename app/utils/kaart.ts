@@ -32,3 +32,17 @@ export function lijnHex(m: Markering): string {
 }
 
 export const NH_BOUNDS: [[number, number], [number, number]] = [[52.17, 4.45], [53.2, 5.35]]
+
+// OSM-namen zijn door iedereen te bewerken: escapen voordat ze in Leaflet-HTML (tooltips, popups) gaan.
+export const esc = (v: unknown) => String(v ?? '').replace(/[<>&"']/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&#39;' })[c]!)
+
+// Alleen http(s)-links uit OSM-tags tonen; geen javascript:- of data:-URL's.
+export function veiligeUrl(u: string | null | undefined): string | null {
+  if (!u) return null
+  try {
+    const url = new URL(u.trim())
+    return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : null
+  } catch {
+    return null
+  }
+}

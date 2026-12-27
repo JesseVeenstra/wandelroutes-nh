@@ -35,8 +35,8 @@ const toon = reactive<Record<string, boolean>>({ knooppunten: true, horeca: true
 function pin(letter: string, kleur: string, maat = 20) {
   return L.divIcon({ className: '', html: `<div class="poi-pin" style="background:${kleur};width:${maat}px;height:${maat}px;font-size:${letter.length > 1 ? 8 : 11}px">${letter}</div>`, iconSize: [maat, maat], iconAnchor: [maat / 2, maat / 2] })
 }
-const naam = (p: Poi, standaard: string) => p.naam || standaard
-const osmLink = (p: Poi) => p.osm ? ` · <a href="https://www.openstreetmap.org/${p.osm}" target="_blank" rel="noopener">OSM</a>` : ''
+const naam = (p: Poi, standaard: string) => esc(p.naam || standaard)
+const osmLink = (p: Poi) => /^(node|way|relation)\/\d+$/.test(p.osm) ? ` · <a href="https://www.openstreetmap.org/${p.osm}" target="_blank" rel="noopener">OSM</a>` : ''
 
 function teken() {
   const r = props.route
@@ -53,15 +53,15 @@ function teken() {
   groepen.lijn = lijn
 
   groepen.knooppunten = L.layerGroup(r.knooppuntenLijst.map((k) =>
-    L.marker([k.lat, k.lon], { icon: L.divIcon({ className: '', html: `<div class="kn-label">${k.nr}</div>`, iconSize: [26, 20], iconAnchor: [13, 10] }) })
-      .bindTooltip(`Knooppunt ${k.nr}`)))
+    L.marker([k.lat, k.lon], { icon: L.divIcon({ className: '', html: `<div class="kn-label">${esc(k.nr)}</div>`, iconSize: [26, 20], iconAnchor: [13, 10] }) })
+      .bindTooltip(`Knooppunt ${esc(k.nr)}`)))
   groepen.horeca = L.layerGroup(r.horecaLijst.map((p) =>
-    L.marker([p.lat, p.lon], { icon: pin('H', '#d97706') }).bindPopup(`<strong>${naam(p, p.soort ?? 'Horeca')}</strong><br>${p.soort ?? ''} · ${km(p.afstand)} van de route${p.open ? `<br><small>${p.open}</small>` : ''}${osmLink(p)}`)))
+    L.marker([p.lat, p.lon], { icon: pin('H', '#d97706') }).bindPopup(`<strong>${naam(p, p.soort ?? 'Horeca')}</strong><br>${esc(p.soort)} · ${km(p.afstand)} van de route${p.open ? `<br><small>${esc(p.open)}</small>` : ''}${osmLink(p)}`)))
   groepen.parkeren = L.layerGroup(r.parkerenLijst.map((p) =>
     L.marker([p.lat, p.lon], { icon: pin('P', '#2c6aa0') }).bindPopup(`<strong>${naam(p, 'Parkeerplaats')}</strong><br>${p.fee === 'yes' ? 'betaald' : p.fee === 'no' ? 'gratis' : 'betaald/gratis onbekend'}${p.plekken ? ` · ${p.plekken} plekken` : ''}<br>${km(p.afstand)} van de route${osmLink(p)}`)))
   groepen.ov = L.layerGroup([
-    ...r.stationsLijst.map((p) => L.marker([p.lat, p.lon], { icon: pin('NS', '#f4c400', 24) }).bindPopup(`<strong>Station ${p.naam ?? ''}</strong><br>${km(p.afstand)} van de route`)),
-    ...r.haltesLijst.map((p) => L.marker([p.lat, p.lon], { icon: pin(p.soort === 'tram' ? 'T' : p.soort === 'metro' ? 'M' : 'B', '#7d4a8f') }).bindPopup(`<strong>${naam(p, 'Halte')}</strong><br>${p.soort} · ${km(p.afstand)} van de route`)),
+    ...r.stationsLijst.map((p) => L.marker([p.lat, p.lon], { icon: pin('NS', '#f4c400', 24) }).bindPopup(`<strong>Station ${esc(p.naam)}</strong><br>${km(p.afstand)} van de route`)),
+    ...r.haltesLijst.map((p) => L.marker([p.lat, p.lon], { icon: pin(p.soort === 'tram' ? 'T' : p.soort === 'metro' ? 'M' : 'B', '#7d4a8f') }).bindPopup(`<strong>${naam(p, 'Halte')}</strong><br>${esc(p.soort)} · ${km(p.afstand)} van de route`)),
     ...r.veerLijst.map((p) => L.marker([p.lat, p.lon], { icon: pin('V', '#2c6aa0') }).bindPopup(`<strong>${naam(p, 'Veer')}</strong>`)),
   ])
   groepen.toilet = L.layerGroup(r.toilettenLijst.map((p) =>

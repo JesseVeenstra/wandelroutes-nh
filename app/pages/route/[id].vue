@@ -195,7 +195,7 @@
         <!-- links -->
         <Kaartje titel="Meer informatie" icoon="🔗">
           <ul class="space-y-1.5 text-sm">
-            <li v-if="route.tags.website"><a :href="route.tags.website" target="_blank" rel="noopener" class="font-semibold text-den-600 underline">Website van de route</a> <span class="text-xs text-veen-600">({{ hostVan(route.tags.website) }})</span></li>
+            <li v-if="website"><a :href="website" target="_blank" rel="noopener noreferrer" class="font-semibold text-den-600 underline">Website van de route</a> <span class="text-xs text-veen-600">({{ hostVan(website) }})</span></li>
             <li><a :href="googleLink" target="_blank" rel="noopener" class="text-den-600 underline">Reviews en foto’s zoeken op Google Maps</a></li>
             <template v-if="route.soort !== 'eigen'">
               <li><a :href="`https://hiking.waymarkedtrails.org/#route?id=${route.id}`" target="_blank" rel="noopener" class="text-den-600 underline">Waymarked Trails</a> <span class="text-xs text-veen-600">(hoogteprofiel, markering)</span></li>
@@ -371,6 +371,7 @@ function verwijderEigen() {
 
 const googleLink = computed(() => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${route.value!.naam} wandelroute`)}`)
 const ovLink = computed(() => `https://www.google.com/maps/dir/?api=1&destination=${route.value!.start[0]},${route.value!.start[1]}&travelmode=transit`)
+const website = computed(() => veiligeUrl(route.value?.tags.website))
 const hostVan = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, '') } catch { return u } }
 </script>
 

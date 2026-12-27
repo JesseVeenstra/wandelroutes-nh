@@ -39,7 +39,7 @@ function teken() {
     const kleur = lijnHex(r.markering)
     const rand = L.polyline(segs, { color: '#ffffff', weight: 5.5, opacity: 0.9, renderer, interactive: false })
     const lijn = L.polyline(segs, { color: kleur, weight: 3, opacity: 0.95, renderer })
-    lijn.bindTooltip(`<strong>${r.naam}</strong><br>${kmGetal(r.km)} km · ${SOORT_KORT[r.soort]}`, { sticky: true })
+    lijn.bindTooltip(`<strong>${esc(r.naam)}</strong><br>${kmGetal(r.km)} km · ${SOORT_KORT[r.soort]}`, { sticky: true })
     lijn.on('click', () => emit('kies', r.id))
     lijn.on('mouseover', () => emit('hover', r.id))
     lijn.on('mouseout', () => emit('hover', null))
