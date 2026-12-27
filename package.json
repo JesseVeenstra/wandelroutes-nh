@@ -10,7 +10,8 @@
     "data:fetch": "node scripts/fetch-osm.mjs",
     "data:build": "node scripts/build-data.mjs",
     "data": "npm run data:fetch && npm run data:build",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "generate:pages": "NUXT_APP_BASE_URL=/wandelroutes-nh/ nuxt generate"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

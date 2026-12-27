@@ -5,9 +5,12 @@ import { afstand, bemonster, bboxVan, binnen, lijnLengte, r5, type Punt } from '
 import type { RouteSamenvatting, RouteDetail, Gebied, EigenRoute, Hond, Toegang, RouteNotitie } from '~/utils/types'
 
 const cache = new Map<string, Promise<unknown>>()
+let basis = '/'
+export const zetBasis = (b: string) => { basis = b.endsWith('/') ? b : `${b}/` }
+
 function json<T>(pad: string): Promise<T> {
   if (!cache.has(pad)) {
-    cache.set(pad, fetch(pad).then((r) => {
+    cache.set(pad, fetch(basis + pad.replace(/^\//, '')).then((r) => {
       if (!r.ok) throw new Error(`${pad}: ${r.status}`)
       return r.json()
     }).catch((e) => { cache.delete(pad); throw e }))

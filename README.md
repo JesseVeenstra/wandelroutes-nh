@@ -13,6 +13,12 @@ npm run dev          # http://localhost:3000
 
 De routedata zit in de repo, dus de app werkt direct.
 
+## Online
+
+Elke push naar `main` bouwt de site en zet hem op GitHub Pages: https://jesseveenstra.github.io/wandelroutes-nh/ (workflow `.github/workflows/pages.yml`, gratis, geen extra accounts). Lokaal testen met hetzelfde subpad: `npm run generate:pages`.
+
+Veiligheid: er is geen backend en er zijn geen sleutels. Je eigen gegevens blijven in je browser. Tekst uit OSM wordt ge-escaped voordat hij in kaartpopups komt, links uit OSM moeten http(s) zijn, en de productiebuild heeft een Content-Security-Policy. Die laat de pagina alleen met eigen bestanden, de kaarttegels en Overpass praten.
+
 ## Data verversen
 
 ```bash
