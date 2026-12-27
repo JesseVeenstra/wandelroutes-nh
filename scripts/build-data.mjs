@@ -9,7 +9,8 @@
 import { readFileSync } from 'node:fs'
 import { mkdir, writeFile, rm } from 'node:fs/promises'
 import { markeringUitTags, isStandaardpatroon } from '../shared/markering.ts'
-import { afstand, lijnLengte, r5, vereenvoudig, bemonster, binnen } from '../shared/geo.ts'
+import { afstand, lijnLengte, r5, vereenvoudig, bemonster, binnen, bboxVan } from '../shared/geo.ts'
+import { regioVanGemeente, REGIOS } from '../shared/regios.ts'
 import { existsSync } from 'node:fs'
 
 const root = new URL('../', import.meta.url)
@@ -18,6 +19,8 @@ const raw = lees('data/raw/routes.json').elements
 const pois = lees('data/raw/pois.json').elements
 const knRaw = lees('data/raw/knooppunten.json').elements
 const gebRaw = lees('data/raw/gebieden.json').elements
+const gemRaw = lees('data/raw/gemeenten.json').elements
+const plRaw = lees('data/raw/plaatsen.json').elements
 const gebiedRegels = lees('data/gebieden.json')
 const osmTijd = lees('data/raw/routes.json').osm3s?.timestamp_osm_base
 const geschiedenis = existsSync(new URL('data/osmc-geschiedenis.json', root)) ? lees('data/osmc-geschiedenis.json') : {}
@@ -150,6 +153,38 @@ const gebieden = gebiedRegels.map((g) => {
   return { ...g, rings, bbox }
 })
 
+// ---------- gemeenten en plaatsen ----------
+const gemeenten = gemRaw.map((el) => {
+  const rings = ringen(el).map((r) => vereenvoudig(r, 15))
+  return { naam: el.tags.name, regio: regioVanGemeente(el.tags.name), rings, bbox: bboxVan(rings.flat()) }
+})
+// Dorpen en steden; gehuchten alleen als ze heel dichtbij liggen.
+const plaatsen = plRaw.filter((n) => n.tags.name).map((n) => ({ lat: n.lat, lon: n.lon, naam: n.tags.name, soort: n.tags.place }))
+const plIndex = maakIndex(plaatsen)
+
+function gemeentenVan(samples, bbox) {
+  const stap = Math.max(1, Math.floor(samples.length / 150))
+  const tel = new Map()
+  let totaal = 0
+  for (let i = 0; i < samples.length; i += stap) {
+    totaal++
+    const p = samples[i]
+    for (const g of gemeenten) {
+      const [s, w, n, e] = g.bbox
+      if (p[0] < s || p[0] > n || p[1] < w || p[1] > e) continue
+      if (binnen(p, g.rings)) { tel.set(g, (tel.get(g) || 0) + 1); break }
+    }
+  }
+  return [...tel.entries()].filter(([, n]) => n / totaal >= 0.1).sort((a, b) => b[1] - a[1]).map(([g]) => g)
+}
+function plaatsenBij(samples) {
+  return nabij(plIndex, samples, 1500)
+    .filter((p) => p.soort !== 'hamlet' || p.afstand < 400)
+    .sort((a, b) => a.afstand - b.afstand)
+    .slice(0, 4)
+    .map((p) => p.naam)
+}
+
 // ---------- ondergrond ----------
 function ondergrond(t) {
   const s = t.surface
@@ -194,7 +229,7 @@ function verzamelWays(rel, rol = '', gezien = new Set()) {
   return out
 }
 
-const dekking = { totaal: 0, perSoort: {}, bron: {}, standaardpatroon: 0, gecontroleerd: 0, vormen: {}, gebieden: {}, gebiedenLokaal: {} }
+const dekking = { totaal: 0, perSoort: {}, bron: {}, standaardpatroon: 0, gecontroleerd: 0, vormen: {}, gebieden: {}, gebiedenLokaal: {}, regios: {}, route: {} }
 const index = []
 const lijnen = {}
 await rm(new URL('public/data/route/', root), { recursive: true, force: true })
@@ -205,8 +240,12 @@ const zonder = ({ pos, ...rest }) => rest
 
 for (const rel of rels.values()) {
   const t = rel.tags || {}
-  if (t.route !== 'hiking') continue
+  if (!['hiking', 'foot', 'walking'].includes(t.route)) continue
   if (t['network:type'] === 'node_network') continue
+  // geen fiets-/kanonetwerk, geen verbindingsstukken tussen knooppunten, geen busoverstap
+  if (t.network === 'lcn' || /verbin|bus transfer/i.test(t.name || '')) continue
+  // naamloze regionale stukjes zijn knooppuntsegmenten zonder tag
+  if (!t.name && !t.ref && (t.network === 'rwn' || !t['osmc:symbol'])) continue
   const ws = verzamelWays(rel)
   const hoofd = ws.filter((w) => !w.zij)
   if (!hoofd.length) continue
@@ -277,6 +316,7 @@ for (const rel of rels.values()) {
 
   const m = markeringUitTags(t)
   const srt = soort(t, m)
+  const gems = gemeentenVan(samples, bbox)
   const id = String(rel.id)
   const naam = t.name || [t.ref, t.from && t.to ? `${t.from} – ${t.to}` : null].filter(Boolean).join(' ') || `Route ${rel.id}`
 
@@ -292,6 +332,9 @@ for (const rel of rels.values()) {
     gecontroleerd: t['survey:date'] || null,
     standaard: isStandaardpatroon(m),
     gebieden: inGebied.map((g) => g.id),
+    gemeenten: gems.map((g) => g.naam),
+    regios: [...new Set(gems.map((g) => g.regio).filter(Boolean))],
+    plaatsen: plaatsenBij(samples),
     toegang,
     hond,
     modder,
@@ -339,6 +382,8 @@ for (const rel of rels.values()) {
   if (m.bron === 'osmc' && !m.voorgrond.length) dekking.vormen['(effen)'] = (dekking.vormen['(effen)'] || 0) + 1
   for (const g of inGebied) dekking.gebieden[g.id] = (dekking.gebieden[g.id] || 0) + 1
   if (srt === 'lokaal') for (const g of inGebied) dekking.gebiedenLokaal[g.id] = (dekking.gebiedenLokaal[g.id] || 0) + 1
+  if (srt === 'lokaal') for (const r of samenvatting.regios) dekking.regios[r] = (dekking.regios[r] || 0) + 1
+  dekking.route[t.route] = (dekking.route[t.route] || 0) + 1
 }
 
 index.sort((a, b) => a.naam.localeCompare(b.naam, 'nl'))
@@ -352,7 +397,10 @@ await schrijf('knooppunten.json', knooppunten)
 await schrijf('stations.json', stationsUniek.map(({ lat, lon, naam }) => ({ lat: r5(lat), lon: r5(lon), naam })))
 await schrijf('gebieden.json', gebieden.map(({ rings, bbox, ...g }) => ({ ...g, bbox, rings: rings.map((r) => vereenvoudig(r, 25).map((p) => [r5(p[0]), r5(p[1])])) })))
 await schrijf('dekking.json', dekking)
+await schrijf('gemeenten.json', gemeenten.map((g) => ({ naam: g.naam, regio: g.regio, bbox: g.bbox.map(r5), rings: g.rings.map((r) => vereenvoudig(r, 60).map((p) => [r5(p[0]), r5(p[1])])) })))
+await schrijf('plaatsen.json', plaatsen.map((p) => ({ lat: r5(p.lat), lon: r5(p.lon), naam: p.naam, soort: p.soort })))
 
 console.log(`${index.length} routes`, JSON.stringify(dekking.bron), `standaardpatroon ${dekking.standaardpatroon}, gecontroleerd ${dekking.gecontroleerd}`)
 console.log('per soort', JSON.stringify(dekking.perSoort))
+console.log('route-tag', JSON.stringify(dekking.route), 'lokale routes per regio', JSON.stringify(dekking.regios))
 console.log('gebieden', JSON.stringify(dekking.gebieden), 'zonder routes:', dekking.gebiedenZonderRoutes.join(', '))

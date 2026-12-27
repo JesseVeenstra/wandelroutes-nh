@@ -12,6 +12,7 @@
         · {{ SOORT_KORT[route.soort] }}
         <template v-if="route.beheerder"> · {{ route.beheerder }}</template>
       </div>
+      <div v-if="route.plaatsen?.length" class="truncate text-xs text-veen-400">bij {{ route.plaatsen.slice(0, 3).join(', ') }}</div>
       <div class="mt-1.5 flex flex-wrap gap-1">
         <Badge v-if="route.toegang === 'kaart'" toon="let">🎫 kaart nodig</Badge>
         <Badge v-if="route.hond === 'nee'" toon="nee">geen honden</Badge>

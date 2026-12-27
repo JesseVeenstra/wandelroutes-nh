@@ -17,6 +17,7 @@
           <strong class="text-veen-900">{{ kmGetal(route.km) }} km</strong>
           <span>{{ route.rondje ? 'rondwandeling' : route.tags.from && route.tags.to ? `van ${route.tags.from} naar ${route.tags.to}` : 'lijnroute' }}</span>
           <span v-if="route.beheerder">· {{ route.beheerder }}</span>
+          <span v-if="route.plaatsen?.length">· bij {{ route.plaatsen.join(', ') }}</span>
           <span v-for="g in gebiedenVanRoute" :key="g.id">· {{ g.naam }}</span>
         </p>
       </div>

@@ -36,6 +36,7 @@ npm run data:build                 # alleen opnieuw bouwen vanuit data/raw
 | Pad | Inhoud |
 | --- | --- |
 | `shared/markering.ts` | osmc:symbol ontleden en omzetten naar een Nederlandse zin; herkent het bulkpatroon |
+| `shared/regios.ts` | indeling van de 44 gemeenten in regio's voor het regiofilter |
 | `shared/geo.ts` | afstand, vereenvoudigen, bemonsteren, punt-in-polygoon (gedeeld door script en app) |
 | `app/components/Paaltje.vue`, `MarkeringSymbool.vue` | het getekende paaltje en het markeringsplaatje |
 | `app/pages/index.vue` | lijst, filters en overzichtskaart |
@@ -45,11 +46,11 @@ npm run data:build                 # alleen opnieuw bouwen vanuit data/raw
 
 ## Hoe compleet is osmc:symbol? (stand 27 december 2026)
 
-- **708 wandelroutes** met minstens één stuk in Noord-Holland: 568 lokaal, 43 streekpadtrajecten, 89 LAW-etappes, 6 NS-wandelingen.
-- **93% heeft een osmc:symbol**, maar 516 daarvan (73% van alle routes) hebben exact hetzelfde patroon `kleur:white_round:kleur_arrow`. De OSM-geschiedenis laat zien dat dit in 2024–2025 per gemeente in bulk is ingevoerd, als "WNW … gekleurde routes inleggen" met bron Wandelnet. Het past bij de gekleurde routes van Wandelnetwerk Noord-Holland (gekleurde pijl op de knooppuntpaaltjes), maar is niet ter plekke gecontroleerd. Bij 51 routes stond eerder iets anders. Een paar waren echt specifieker, zoals een rode pijlpunt met "HH" of een blauwe balk op een bruin paaltje. De routepagina toont dan "eerder in OSM".
+- **776 wandelroutes** met minstens één stuk in Noord-Holland: 629 lokaal, 48 streekpadtrajecten, 87 LAW-etappes, 8 NS-wandelingen. Haal ook `route=foot` op: 75 routes zijn zo getagd, onder andere rond Bergen en Egmond (De Vlakken, Het Koepeltje, Heidepad, Geel, Blauw, Duintoppentocht Schoorl).
+- **92% heeft een osmc:symbol**, maar 555 daarvan (72% van alle routes) hebben exact hetzelfde patroon `kleur:white_round:kleur_arrow`. De OSM-geschiedenis laat zien dat dit in 2024–2025 per gemeente in bulk is ingevoerd, als "WNW … gekleurde routes inleggen" met bron Wandelnet. Het past bij de gekleurde routes van Wandelnetwerk Noord-Holland (gekleurde pijl op de knooppuntpaaltjes), maar is niet ter plekke gecontroleerd. Bij 68 routes stond eerder iets anders. Een paar waren echt specifieker, zoals een rode pijlpunt met "HH" of een blauwe balk op een bruin paaltje. De routepagina toont dan "eerder in OSM".
 - **Specifiek en betrouwbaar**: LAW (wit-rood) en streekpaden (geel-rood). 76 routes hebben een `survey:date`, vooral LAW.
 - **Echte balken, stippen of driehoeken** komen bijna niet voor (stip 19×, balk 2×, driehoek 0×).
-- **Gaten**: de bekende paaltjesroutes van de terreinbeheerders ontbreken vaak. Lokale routes per gebied: Schoorlse Duinen 1, Ilperveld 1, Naardermeer 2, Zwanenwater 3, AWD 6, NHD 8, Zuid-Kennemerland 9. Ook het Amsterdamse Bos, Bergen en Castricum hebben bijna niets. Daarvoor is "Route toevoegen" (GPX + markering kiezen).
+- **Gaten**: de paaltjesroutes van Staatsbosbeheer in de Schoorlse Duinen ontbreken (alleen het Boswachterspad staat erin; Staatsbosbeheer biedt de routes alleen als pdf aan). Ook het Amsterdamse Bos heeft bijna niets. Daarvoor is "Route toevoegen" (GPX + markering kiezen).
 - **Knooppunten**: 2905 wandelknooppunten (`rwn_ref`) staan goed in OSM en worden per route als reeks getoond.
 
 ## Bronnen en licenties

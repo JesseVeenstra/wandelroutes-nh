@@ -113,6 +113,133 @@
    "source": "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0?: Luchtfoto 2025 Ortho 5 en 8cm RGB; BGT nieuw: BGT omtrekgerichtevisualisatie"
   }
  },
+ "6531021": {
+  "eerder": [],
+  "huidigSinds": "2024-08-16",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "6564033": {
+  "eerder": [],
+  "huidigSinds": "2024-08-16",
+  "wijziging": {
+   "comment": "osmc foutje opgelost",
+   "source": null
+  }
+ },
+ "6564036": {
+  "eerder": [
+   {
+    "osmc": "green:white:green_pointer",
+    "sinds": "2019-10-13"
+   }
+  ],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Overveen, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "6564050": {
+  "eerder": [
+   {
+    "osmc": "blue:white:blue_pointer",
+    "sinds": "2019-10-13"
+   }
+  ],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Overveen, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "7213026": {
+  "eerder": [],
+  "huidigSinds": "2024-08-17",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "8757255": {
+  "eerder": [],
+  "huidigSinds": "2024-09-23",
+  "wijziging": {
+   "comment": "Zaandam, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "8757267": {
+  "eerder": [],
+  "huidigSinds": "2024-08-17",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "8757274": {
+  "eerder": [],
+  "huidigSinds": "2024-08-17",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "8757308": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "8757315": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "8757335": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "8810787": {
+  "eerder": [],
+  "huidigSinds": "2024-08-17",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "10152667": {
+  "eerder": [
+   {
+    "osmc": "red:white:red_pointer",
+    "sinds": "2019-10-13"
+   }
+  ],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Overveen, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "10848116": {
+  "eerder": [],
+  "huidigSinds": "2024-09-13",
+  "wijziging": {
+   "comment": "Bussum/Huizen, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "13194269": {
   "eerder": [
    {
@@ -381,6 +508,32 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
   }
  },
+ "17877561": {
+  "eerder": [
+   {
+    "osmc": "gray:white:gray_arrow",
+    "sinds": "2024-07-26"
+   }
+  ],
+  "huidigSinds": "2024-08-02",
+  "wijziging": {
+   "comment": "expected en osmc:symbol aanpassen",
+   "source": null
+  }
+ },
+ "17877563": {
+  "eerder": [
+   {
+    "osmc": "gray:white:gray_arrow",
+    "sinds": "2024-07-26"
+   }
+  ],
+  "huidigSinds": "2024-08-02",
+  "wijziging": {
+   "comment": "expected en osmc:symbol aanpassen",
+   "source": null
+  }
+ },
  "17877690": {
   "eerder": [
    {
@@ -412,6 +565,32 @@
    {
     "osmc": "red:white:red_arrow",
     "sinds": "2024-07-26"
+   }
+  ],
+  "huidigSinds": "2024-08-02",
+  "wijziging": {
+   "comment": "expected en osmc:symbol aanpassen",
+   "source": null
+  }
+ },
+ "17879602": {
+  "eerder": [
+   {
+    "osmc": "gray:white:gray_arrow",
+    "sinds": "2024-07-27"
+   }
+  ],
+  "huidigSinds": "2024-08-02",
+  "wijziging": {
+   "comment": "expected en osmc:symbol aanpassen",
+   "source": null
+  }
+ },
+ "17879604": {
+  "eerder": [
+   {
+    "osmc": "gray:white:gray_arrow",
+    "sinds": "2024-07-27"
    }
   ],
   "huidigSinds": "2024-08-02",
@@ -619,11 +798,63 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
   }
  },
+ "17889017": {
+  "eerder": [
+   {
+    "osmc": "gray:white:gray_arrow",
+    "sinds": "2024-07-30"
+   }
+  ],
+  "huidigSinds": "2024-08-02",
+  "wijziging": {
+   "comment": "expected en osmc:symbol aanpassen",
+   "source": null
+  }
+ },
+ "17889020": {
+  "eerder": [
+   {
+    "osmc": "gray:white:gray_arrow",
+    "sinds": "2024-07-30"
+   }
+  ],
+  "huidigSinds": "2024-08-02",
+  "wijziging": {
+   "comment": "expected en osmc:symbol aanpassen",
+   "source": null
+  }
+ },
+ "17889886": {
+  "eerder": [
+   {
+    "osmc": "gray:white:gray_arrow",
+    "sinds": "2024-07-30"
+   }
+  ],
+  "huidigSinds": "2024-08-02",
+  "wijziging": {
+   "comment": "expected en osmc:symbol aanpassen",
+   "source": null
+  }
+ },
  "17890713": {
   "eerder": [
    {
     "osmc": "red:white:red_arrow",
     "sinds": "2024-07-30"
+   }
+  ],
+  "huidigSinds": "2024-08-02",
+  "wijziging": {
+   "comment": "expected en osmc:symbol aanpassen",
+   "source": null
+  }
+ },
+ "17892485": {
+  "eerder": [
+   {
+    "osmc": "gray:white:gray_arrow",
+    "sinds": "2024-07-31"
    }
   ],
   "huidigSinds": "2024-08-02",
@@ -658,6 +889,22 @@
   "huidigSinds": "2024-07-31",
   "wijziging": {
    "comment": "Hoofddorp, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17894246": {
+  "eerder": [],
+  "huidigSinds": "2024-07-31",
+  "wijziging": {
+   "comment": "Bennebroek, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17894249": {
+  "eerder": [],
+  "huidigSinds": "2024-07-31",
+  "wijziging": {
+   "comment": "Bennebroek, WNW Noord-Holland inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
@@ -802,6 +1049,38 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "17902846": {
+  "eerder": [],
+  "huidigSinds": "2024-08-02",
+  "wijziging": {
+   "comment": "Leyduin, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17904683": {
+  "eerder": [],
+  "huidigSinds": "2024-08-03",
+  "wijziging": {
+   "comment": "Leyduin, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "17904686": {
+  "eerder": [],
+  "huidigSinds": "2024-08-03",
+  "wijziging": {
+   "comment": "Leyduin, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "17904760": {
+  "eerder": [],
+  "huidigSinds": "2024-08-03",
+  "wijziging": {
+   "comment": "Vogelenzang, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "17906271": {
   "eerder": [],
   "huidigSinds": "2024-08-04",
@@ -818,6 +1097,22 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "17906316": {
+  "eerder": [],
+  "huidigSinds": "2024-08-04",
+  "wijziging": {
+   "comment": "Vogelenzang, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17906318": {
+  "eerder": [],
+  "huidigSinds": "2024-08-04",
+  "wijziging": {
+   "comment": "Vogelenzang, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "17907267": {
   "eerder": [],
   "huidigSinds": "2024-08-04",
@@ -827,6 +1122,14 @@
   }
  },
  "17907268": {
+  "eerder": [],
+  "huidigSinds": "2024-08-04",
+  "wijziging": {
+   "comment": "Heemstede, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17907651": {
   "eerder": [],
   "huidigSinds": "2024-08-04",
   "wijziging": {
@@ -927,6 +1230,22 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "17919640": {
+  "eerder": [],
+  "huidigSinds": "2024-08-08",
+  "wijziging": {
+   "comment": "Haarlem, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17919643": {
+  "eerder": [],
+  "huidigSinds": "2024-08-08",
+  "wijziging": {
+   "comment": "Haarlem, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "17920119": {
   "eerder": [],
   "huidigSinds": "2024-08-08",
@@ -967,6 +1286,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "17921847": {
+  "eerder": [],
+  "huidigSinds": "2024-08-09",
+  "wijziging": {
+   "comment": "Haarlem, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "17922341": {
   "eerder": [],
   "huidigSinds": "2024-08-09",
@@ -999,7 +1326,23 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "17925750": {
+  "eerder": [],
+  "huidigSinds": "2024-08-11",
+  "wijziging": {
+   "comment": "Haarlem, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "17925751": {
+  "eerder": [],
+  "huidigSinds": "2024-08-11",
+  "wijziging": {
+   "comment": "Haarlem, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17926581": {
   "eerder": [],
   "huidigSinds": "2024-08-11",
   "wijziging": {
@@ -1055,7 +1398,39 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "17929354": {
+  "eerder": [],
+  "huidigSinds": "2024-08-12",
+  "wijziging": {
+   "comment": "Haarlem, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17929923": {
+  "eerder": [],
+  "huidigSinds": "2024-08-12",
+  "wijziging": {
+   "comment": "Haarlem, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17932432": {
+  "eerder": [],
+  "huidigSinds": "2024-08-13",
+  "wijziging": {
+   "comment": "Haarlem, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
  "17932441": {
+  "eerder": [],
+  "huidigSinds": "2024-08-13",
+  "wijziging": {
+   "comment": "Haarlem, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17932444": {
   "eerder": [],
   "huidigSinds": "2024-08-13",
   "wijziging": {
@@ -1079,6 +1454,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
+ "17939431": {
+  "eerder": [],
+  "huidigSinds": "2024-08-15",
+  "wijziging": {
+   "comment": "Bloemendaal, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
  "17939433": {
   "eerder": [],
   "huidigSinds": "2024-08-15",
@@ -1095,11 +1478,155 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
+ "17940152": {
+  "eerder": [],
+  "huidigSinds": "2024-08-15",
+  "wijziging": {
+   "comment": "Santpoort-Noord, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17941746": {
+  "eerder": [],
+  "huidigSinds": "2024-08-16",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17942273": {
+  "eerder": [],
+  "huidigSinds": "2024-08-16",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
  "17942274": {
   "eerder": [],
   "huidigSinds": "2024-08-16",
   "wijziging": {
    "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17943123": {
+  "eerder": [],
+  "huidigSinds": "2024-08-16",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17943124": {
+  "eerder": [],
+  "huidigSinds": "2024-08-16",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17944574": {
+  "eerder": [],
+  "huidigSinds": "2024-08-17",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17945244": {
+  "eerder": [],
+  "huidigSinds": "2024-08-17",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17945403": {
+  "eerder": [],
+  "huidigSinds": "2024-08-17",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17945955": {
+  "eerder": [],
+  "huidigSinds": "2024-08-17",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17947679": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17947688": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17947689": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17948273": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17948276": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Santpoort-Noord/Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17948457": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Overveen, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17948894": {
+  "eerder": [],
+  "huidigSinds": "2024-08-18",
+  "wijziging": {
+   "comment": "Overveen, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17950428": {
+  "eerder": [],
+  "huidigSinds": "2024-08-19",
+  "wijziging": {
+   "comment": "Overveen, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17950816": {
+  "eerder": [],
+  "huidigSinds": "2024-08-19",
+  "wijziging": {
+   "comment": "Overveen, WNW Noord-Holland inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
@@ -1143,7 +1670,124 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
+ "17954611": {
+  "eerder": [],
+  "huidigSinds": "2024-08-20",
+  "wijziging": {
+   "comment": "Zandvoort, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17955630": {
+  "eerder": [],
+  "huidigSinds": "2024-08-20",
+  "wijziging": {
+   "comment": "Zandvoort, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17955634": {
+  "eerder": [],
+  "huidigSinds": "2024-08-20",
+  "wijziging": {
+   "comment": "Zandvoort, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17957392": {
+  "eerder": [
+   {
+    "osmc": "gray:white:gray_arrow",
+    "sinds": "2024-08-21"
+   }
+  ],
+  "huidigSinds": "2024-09-09",
+  "wijziging": {
+   "comment": "IJmuiden, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17958749": {
+  "eerder": [],
+  "huidigSinds": "2024-08-21",
+  "wijziging": {
+   "comment": "Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "17958751": {
+  "eerder": [],
+  "huidigSinds": "2024-08-21",
+  "wijziging": {
+   "comment": "Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "17961029": {
+  "eerder": [],
+  "huidigSinds": "2024-08-22",
+  "wijziging": {
+   "comment": "Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17961030": {
+  "eerder": [],
+  "huidigSinds": "2024-08-22",
+  "wijziging": {
+   "comment": "Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17961031": {
+  "eerder": [],
+  "huidigSinds": "2024-08-22",
+  "wijziging": {
+   "comment": "Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17961032": {
+  "eerder": [],
+  "huidigSinds": "2024-08-22",
+  "wijziging": {
+   "comment": "Driehuis, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17962800": {
+  "eerder": [],
+  "huidigSinds": "2024-08-22",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17962804": {
+  "eerder": [],
+  "huidigSinds": "2024-08-22",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
  "17964497": {
+  "eerder": [],
+  "huidigSinds": "2024-08-23",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17964498": {
+  "eerder": [],
+  "huidigSinds": "2024-08-23",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17964499": {
   "eerder": [],
   "huidigSinds": "2024-08-23",
   "wijziging": {
@@ -1167,6 +1811,22 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
+ "17964502": {
+  "eerder": [],
+  "huidigSinds": "2024-08-23",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17964503": {
+  "eerder": [],
+  "huidigSinds": "2024-08-23",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
  "17965176": {
   "eerder": [],
   "huidigSinds": "2024-08-23",
@@ -1175,7 +1835,23 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
+ "17965177": {
+  "eerder": [],
+  "huidigSinds": "2024-08-23",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
  "17965178": {
+  "eerder": [],
+  "huidigSinds": "2024-08-23",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17965181": {
   "eerder": [],
   "huidigSinds": "2024-08-23",
   "wijziging": {
@@ -1202,6 +1878,22 @@
  "17966572": {
   "eerder": [],
   "huidigSinds": "2024-08-23",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17969296": {
+  "eerder": [],
+  "huidigSinds": "2024-08-24",
+  "wijziging": {
+   "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17969298": {
+  "eerder": [],
+  "huidigSinds": "2024-08-24",
   "wijziging": {
    "comment": "Velsen/Spaarnwoude, WNW Noord-Holland inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
@@ -1239,6 +1931,30 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
+ "17973695": {
+  "eerder": [],
+  "huidigSinds": "2024-08-25",
+  "wijziging": {
+   "comment": "Halfweg, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17975535": {
+  "eerder": [],
+  "huidigSinds": "2024-08-26",
+  "wijziging": {
+   "comment": "Halfweg, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17975538": {
+  "eerder": [],
+  "huidigSinds": "2024-08-26",
+  "wijziging": {
+   "comment": "Halfweg, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
  "17979138": {
   "eerder": [],
   "huidigSinds": "2024-08-27",
@@ -1250,6 +1966,22 @@
  "17979139": {
   "eerder": [],
   "huidigSinds": "2024-08-27",
+  "wijziging": {
+   "comment": "Badhoevedorp, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17979634": {
+  "eerder": [],
+  "huidigSinds": "2024-08-28",
+  "wijziging": {
+   "comment": "Badhoevedorp, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17982263": {
+  "eerder": [],
+  "huidigSinds": "2024-08-28",
   "wijziging": {
    "comment": "Badhoevedorp, WNW Noord-Holland inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
@@ -1287,12 +2019,28 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
+ "17982271": {
+  "eerder": [],
+  "huidigSinds": "2024-08-28",
+  "wijziging": {
+   "comment": "Badhoevedorp, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
  "17983439": {
   "eerder": [],
   "huidigSinds": "2024-08-28",
   "wijziging": {
    "comment": "Amstelveen, WNW Noord-Holland inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "17983674": {
+  "eerder": [],
+  "huidigSinds": "2024-08-28",
+  "wijziging": {
+   "comment": "Amstelveen, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
  "17983675": {
@@ -1303,7 +2051,23 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
   }
  },
+ "17984273": {
+  "eerder": [],
+  "huidigSinds": "2024-08-28",
+  "wijziging": {
+   "comment": "Amstelveen, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
  "17984274": {
+  "eerder": [],
+  "huidigSinds": "2024-08-28",
+  "wijziging": {
+   "comment": "Amstelveen, WNW Noord-Holland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; Notes; wandelnet"
+  }
+ },
+ "17984275": {
   "eerder": [],
   "huidigSinds": "2024-08-28",
   "wijziging": {
@@ -1343,6 +2107,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
   }
  },
+ "17986664": {
+  "eerder": [],
+  "huidigSinds": "2024-08-29",
+  "wijziging": {
+   "comment": "Amstelveen, WNW Amstelland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
  "17986665": {
   "eerder": [],
   "huidigSinds": "2024-08-29",
@@ -1352,6 +2124,14 @@
   }
  },
  "17986666": {
+  "eerder": [],
+  "huidigSinds": "2024-08-29",
+  "wijziging": {
+   "comment": "Amstelveen, WNW Amstelland inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "17986667": {
   "eerder": [],
   "huidigSinds": "2024-08-29",
   "wijziging": {
@@ -1408,6 +2188,14 @@
   }
  },
  "17989349": {
+  "eerder": [],
+  "huidigSinds": "2024-08-30",
+  "wijziging": {
+   "comment": "Amstelveen, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17990024": {
   "eerder": [],
   "huidigSinds": "2024-08-30",
   "wijziging": {
@@ -1503,6 +2291,22 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "17992573": {
+  "eerder": [],
+  "huidigSinds": "2024-08-31",
+  "wijziging": {
+   "comment": "Amstelveen, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17992574": {
+  "eerder": [],
+  "huidigSinds": "2024-08-31",
+  "wijziging": {
+   "comment": "Amstelveen, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "17994972": {
   "eerder": [],
   "huidigSinds": "2024-09-01",
@@ -1544,6 +2348,14 @@
   }
  },
  "17995409": {
+  "eerder": [],
+  "huidigSinds": "2024-09-01",
+  "wijziging": {
+   "comment": "Amstelveen, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "17995671": {
   "eerder": [],
   "huidigSinds": "2024-09-01",
   "wijziging": {
@@ -1695,6 +2507,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18007747": {
+  "eerder": [],
+  "huidigSinds": "2024-09-04",
+  "wijziging": {
+   "comment": "Ouderkerkerplas, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18007748": {
   "eerder": [],
   "huidigSinds": "2024-09-04",
@@ -1711,6 +2531,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18009819": {
+  "eerder": [],
+  "huidigSinds": "2024-09-05",
+  "wijziging": {
+   "comment": "Bijlmer, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18009820": {
   "eerder": [],
   "huidigSinds": "2026-10-18",
@@ -1720,6 +2548,22 @@
   }
  },
  "18009821": {
+  "eerder": [],
+  "huidigSinds": "2024-09-05",
+  "wijziging": {
+   "comment": "Bijlmer, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18011123": {
+  "eerder": [],
+  "huidigSinds": "2024-09-05",
+  "wijziging": {
+   "comment": "Bijlmer, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18011124": {
   "eerder": [],
   "huidigSinds": "2024-09-05",
   "wijziging": {
@@ -1749,6 +2593,14 @@
   }
  },
  "18011127": {
+  "eerder": [],
+  "huidigSinds": "2024-09-05",
+  "wijziging": {
+   "comment": "Bijlmer, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18011358": {
   "eerder": [],
   "huidigSinds": "2024-09-05",
   "wijziging": {
@@ -1824,6 +2676,14 @@
    "source": "wiki"
   }
  },
+ "18014822": {
+  "eerder": [],
+  "huidigSinds": "2024-09-06",
+  "wijziging": {
+   "comment": "Diemen, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18014823": {
   "eerder": [
    {
@@ -1850,6 +2710,22 @@
    "source": "wiki"
   }
  },
+ "18015400": {
+  "eerder": [],
+  "huidigSinds": "2024-09-06",
+  "wijziging": {
+   "comment": "Diemen, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18015401": {
+  "eerder": [],
+  "huidigSinds": "2024-09-06",
+  "wijziging": {
+   "comment": "Diemen, WNW Amstelland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18015402": {
   "eerder": [],
   "huidigSinds": "2024-09-06",
@@ -1874,12 +2750,51 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18016880": {
+  "eerder": [
+   {
+    "osmc": "gray::white_round:gray_arrow",
+    "sinds": "2024-09-07"
+   }
+  ],
+  "huidigSinds": "2025-06-21",
+  "wijziging": {
+   "comment": "unmotivated semicolon removed from osmc:symbol value",
+   "source": "wiki"
+  }
+ },
  "18016881": {
   "eerder": [],
   "huidigSinds": "2026-10-19",
   "wijziging": {
    "comment": "fixed some osmc:symbols",
    "source": null
+  }
+ },
+ "18016882": {
+  "eerder": [
+   {
+    "osmc": "gray::white_round:gray_arrow",
+    "sinds": "2024-09-07"
+   }
+  ],
+  "huidigSinds": "2025-06-21",
+  "wijziging": {
+   "comment": "unmotivated semicolon removed from osmc:symbol value",
+   "source": "wiki"
+  }
+ },
+ "18016883": {
+  "eerder": [
+   {
+    "osmc": "gray::white_round:gray_arrow",
+    "sinds": "2024-09-07"
+   }
+  ],
+  "huidigSinds": "2025-06-21",
+  "wijziging": {
+   "comment": "unmotivated semicolon removed from osmc:symbol value",
+   "source": "wiki"
   }
  },
  "18016884": {
@@ -1914,6 +2829,22 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18020974": {
+  "eerder": [],
+  "huidigSinds": "2024-09-08",
+  "wijziging": {
+   "comment": "Weesp, WNW Amstelland/Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18020975": {
+  "eerder": [],
+  "huidigSinds": "2024-09-08",
+  "wijziging": {
+   "comment": "Weesp, WNW Amstelland/Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18021082": {
   "eerder": [],
   "huidigSinds": "2024-09-08",
@@ -1922,12 +2853,84 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18021687": {
+  "eerder": [],
+  "huidigSinds": "2024-09-08",
+  "wijziging": {
+   "comment": "Weesp, WNW Amstelland/Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18021688": {
+  "eerder": [],
+  "huidigSinds": "2024-09-08",
+  "wijziging": {
+   "comment": "Weesp, WNW Amstelland/Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
  "18021689": {
   "eerder": [],
   "huidigSinds": "2024-09-08",
   "wijziging": {
    "comment": "Weesp, WNW Amstelland/Gooi & Vechtstreek ge;kleurde routes inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18023506": {
+  "eerder": [],
+  "huidigSinds": "2024-09-09",
+  "wijziging": {
+   "comment": "IJmuiden, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18024314": {
+  "eerder": [],
+  "huidigSinds": "2024-09-09",
+  "wijziging": {
+   "comment": "IJmuiden, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18024315": {
+  "eerder": [],
+  "huidigSinds": "2024-09-09",
+  "wijziging": {
+   "comment": "IJmuiden, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18024316": {
+  "eerder": [],
+  "huidigSinds": "2024-09-09",
+  "wijziging": {
+   "comment": "IJmuiden, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18024317": {
+  "eerder": [],
+  "huidigSinds": "2024-09-09",
+  "wijziging": {
+   "comment": "IJmuiden, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18024318": {
+  "eerder": [],
+  "huidigSinds": "2024-09-09",
+  "wijziging": {
+   "comment": "IJmuiden, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18025228": {
+  "eerder": [],
+  "huidigSinds": "2024-09-09",
+  "wijziging": {
+   "comment": "IJmuiden, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
  "18028064": {
@@ -1946,6 +2949,30 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
   }
  },
+ "18030632": {
+  "eerder": [],
+  "huidigSinds": "2024-09-11",
+  "wijziging": {
+   "comment": "Naarden/Muiderberg, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18030633": {
+  "eerder": [],
+  "huidigSinds": "2024-09-11",
+  "wijziging": {
+   "comment": "Naarden/Muiderberg, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18030634": {
+  "eerder": [],
+  "huidigSinds": "2024-09-11",
+  "wijziging": {
+   "comment": "Naarden/Muiderberg, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
  "18030635": {
   "eerder": [],
   "huidigSinds": "2024-09-11",
@@ -1955,6 +2982,14 @@
   }
  },
  "18031833": {
+  "eerder": [],
+  "huidigSinds": "2024-09-11",
+  "wijziging": {
+   "comment": "Naarden/Muiderberg, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18031834": {
   "eerder": [],
   "huidigSinds": "2024-09-11",
   "wijziging": {
@@ -2026,6 +3061,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18035009": {
+  "eerder": [],
+  "huidigSinds": "2024-09-12",
+  "wijziging": {
+   "comment": "Muiden/Muiderberg, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18035881": {
   "eerder": [],
   "huidigSinds": "2024-09-12",
@@ -2050,6 +3093,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18040072": {
+  "eerder": [],
+  "huidigSinds": "2024-09-13",
+  "wijziging": {
+   "comment": "Bussum/Huizen, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18040073": {
   "eerder": [],
   "huidigSinds": "2024-09-13",
@@ -2067,6 +3118,22 @@
   }
  },
  "18040075": {
+  "eerder": [],
+  "huidigSinds": "2024-09-13",
+  "wijziging": {
+   "comment": "Bussum/Huizen, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18040882": {
+  "eerder": [],
+  "huidigSinds": "2024-09-13",
+  "wijziging": {
+   "comment": "Bussum/Huizen, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18040883": {
   "eerder": [],
   "huidigSinds": "2024-09-13",
   "wijziging": {
@@ -2138,7 +3205,31 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18047238": {
+  "eerder": [],
+  "huidigSinds": "2024-09-15",
+  "wijziging": {
+   "comment": "Blaricum/Laren, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18047239": {
+  "eerder": [],
+  "huidigSinds": "2024-09-15",
+  "wijziging": {
+   "comment": "Blaricum/Laren, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18047240": {
+  "eerder": [],
+  "huidigSinds": "2024-09-15",
+  "wijziging": {
+   "comment": "Blaricum/Laren, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18047241": {
   "eerder": [],
   "huidigSinds": "2024-09-15",
   "wijziging": {
@@ -2179,6 +3270,22 @@
   }
  },
  "18050699": {
+  "eerder": [],
+  "huidigSinds": "2024-09-16",
+  "wijziging": {
+   "comment": "Huizen, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18050700": {
+  "eerder": [],
+  "huidigSinds": "2024-09-16",
+  "wijziging": {
+   "comment": "Huizen, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18050701": {
   "eerder": [],
   "huidigSinds": "2024-09-16",
   "wijziging": {
@@ -2322,6 +3429,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18058715": {
+  "eerder": [],
+  "huidigSinds": "2024-09-18",
+  "wijziging": {
+   "comment": "Bussum, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18058716": {
   "eerder": [],
   "huidigSinds": "2024-09-18",
@@ -2347,6 +3462,14 @@
   }
  },
  "18066378": {
+  "eerder": [],
+  "huidigSinds": "2024-09-19",
+  "wijziging": {
+   "comment": "Hilversum, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18067406": {
   "eerder": [],
   "huidigSinds": "2024-09-19",
   "wijziging": {
@@ -2392,6 +3515,14 @@
   "wijziging": {
    "comment": "Hilversum, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18073139": {
+  "eerder": [],
+  "huidigSinds": "2024-09-21",
+  "wijziging": {
+   "comment": "Hilversum, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
   }
  },
  "18073837": {
@@ -2450,6 +3581,30 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18077611": {
+  "eerder": [],
+  "huidigSinds": "2024-09-22",
+  "wijziging": {
+   "comment": "Nederhorst den Berg, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18077612": {
+  "eerder": [],
+  "huidigSinds": "2024-09-22",
+  "wijziging": {
+   "comment": "Nederhorst den Berg, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18077613": {
+  "eerder": [],
+  "huidigSinds": "2024-09-22",
+  "wijziging": {
+   "comment": "Nederhorst den Berg, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18077614": {
   "eerder": [],
   "huidigSinds": "2024-09-22",
@@ -2467,6 +3622,14 @@
   }
  },
  "18078846": {
+  "eerder": [],
+  "huidigSinds": "2024-09-22",
+  "wijziging": {
+   "comment": "Buitenhuizen, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18078847": {
   "eerder": [],
   "huidigSinds": "2024-09-22",
   "wijziging": {
@@ -2519,6 +3682,14 @@
   "huidigSinds": "2024-09-22",
   "wijziging": {
    "comment": "Buitenhuizen, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18081205": {
+  "eerder": [],
+  "huidigSinds": "2024-09-23",
+  "wijziging": {
+   "comment": "Zaandam, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
@@ -2650,7 +3821,31 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18087620": {
+  "eerder": [],
+  "huidigSinds": "2024-09-25",
+  "wijziging": {
+   "comment": "Beverwijk/Heemskerk, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18087621": {
+  "eerder": [],
+  "huidigSinds": "2024-09-25",
+  "wijziging": {
+   "comment": "Beverwijk/Heemskerk, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18087622": {
+  "eerder": [],
+  "huidigSinds": "2024-09-25",
+  "wijziging": {
+   "comment": "Beverwijk/Heemskerk, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18087623": {
   "eerder": [],
   "huidigSinds": "2024-09-25",
   "wijziging": {
@@ -2685,6 +3880,14 @@
  "18089284": {
   "eerder": [],
   "huidigSinds": "2024-09-25",
+  "wijziging": {
+   "comment": "Beverwijk/Heemskerk, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18091268": {
+  "eerder": [],
+  "huidigSinds": "2024-09-26",
   "wijziging": {
    "comment": "Beverwijk/Heemskerk, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
@@ -2762,6 +3965,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18094978": {
+  "eerder": [],
+  "huidigSinds": "2024-09-27",
+  "wijziging": {
+   "comment": "Beverwijk/Heemskerk, WNW Gooi & Vechtstreek ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18094979": {
   "eerder": [],
   "huidigSinds": "2024-09-27",
@@ -2794,7 +4005,36 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18095720": {
+  "eerder": [
+   {
+    "osmc": "gray:white-round:gray_arrow",
+    "sinds": "2024-09-27"
+   }
+  ],
+  "huidigSinds": "2024-09-27",
+  "wijziging": {
+   "comment": "Castricum, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18095721": {
+  "eerder": [],
+  "huidigSinds": "2024-09-27",
+  "wijziging": {
+   "comment": "Castricum, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18095886": {
+  "eerder": [],
+  "huidigSinds": "2024-09-27",
+  "wijziging": {
+   "comment": "Castricum, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18095887": {
   "eerder": [],
   "huidigSinds": "2024-09-27",
   "wijziging": {
@@ -2882,7 +4122,28 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18107452": {
+  "eerder": [
+   {
+    "osmc": "gray:white-round:gray_arrow",
+    "sinds": "2024-09-30"
+   }
+  ],
+  "huidigSinds": "2024-10-01",
+  "wijziging": {
+   "comment": "Uitgeest, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18107807": {
+  "eerder": [],
+  "huidigSinds": "2024-09-30",
+  "wijziging": {
+   "comment": "Uitgeest, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18107808": {
   "eerder": [],
   "huidigSinds": "2024-09-30",
   "wijziging": {
@@ -2915,6 +4176,14 @@
   }
  },
  "18109569": {
+  "eerder": [],
+  "huidigSinds": "2024-10-01",
+  "wijziging": {
+   "comment": "Uitgeest, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18109570": {
   "eerder": [],
   "huidigSinds": "2024-10-01",
   "wijziging": {
@@ -2957,6 +4226,30 @@
  "18110636": {
   "eerder": [],
   "huidigSinds": "2024-10-01",
+  "wijziging": {
+   "comment": "Beemster, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18111235": {
+  "eerder": [],
+  "huidigSinds": "2024-10-01",
+  "wijziging": {
+   "comment": "Beemster, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18111236": {
+  "eerder": [],
+  "huidigSinds": "2024-10-01",
+  "wijziging": {
+   "comment": "Beemster, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18113025": {
+  "eerder": [],
+  "huidigSinds": "2024-10-02",
   "wijziging": {
    "comment": "Beemster, WNW Noord-Holland ge;kleurde routes inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
@@ -3074,6 +4367,22 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18122194": {
+  "eerder": [],
+  "huidigSinds": "2024-10-04",
+  "wijziging": {
+   "comment": "Schermer, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18122195": {
+  "eerder": [],
+  "huidigSinds": "2024-10-04",
+  "wijziging": {
+   "comment": "Schermer, WNW Noord-Holland ge;kleurde routes inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18125591": {
   "eerder": [],
   "huidigSinds": "2024-10-05",
@@ -3091,6 +4400,14 @@
   }
  },
  "18130367": {
+  "eerder": [],
+  "huidigSinds": "2024-10-06",
+  "wijziging": {
+   "comment": "A'dam wandelnetwerk inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18130368": {
   "eerder": [],
   "huidigSinds": "2024-10-06",
   "wijziging": {
@@ -3170,6 +4487,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18130752": {
+  "eerder": [],
+  "huidigSinds": "2024-10-06",
+  "wijziging": {
+   "comment": "A'dam wandelnetwerk inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18130753": {
   "eerder": [],
   "huidigSinds": "2024-10-06",
@@ -3194,6 +4519,30 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18134197": {
+  "eerder": [],
+  "huidigSinds": "2024-10-07",
+  "wijziging": {
+   "comment": "Twi8ske wandelnetwerk inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18134198": {
+  "eerder": [],
+  "huidigSinds": "2024-10-07",
+  "wijziging": {
+   "comment": "Twi8ske wandelnetwerk inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18134199": {
+  "eerder": [],
+  "huidigSinds": "2024-10-07",
+  "wijziging": {
+   "comment": "Twi8ske wandelnetwerk inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18134200": {
   "eerder": [],
   "huidigSinds": "2024-10-07",
@@ -3203,6 +4552,22 @@
   }
  },
  "18134898": {
+  "eerder": [],
+  "huidigSinds": "2024-10-07",
+  "wijziging": {
+   "comment": "Twiske wandelnetwerk inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18134900": {
+  "eerder": [],
+  "huidigSinds": "2024-10-07",
+  "wijziging": {
+   "comment": "Twiske wandelnetwerk inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18134901": {
   "eerder": [],
   "huidigSinds": "2024-10-07",
   "wijziging": {
@@ -3221,6 +4586,14 @@
  "18135761": {
   "eerder": [],
   "huidigSinds": "2024-10-07",
+  "wijziging": {
+   "comment": "Twiske wandelnetwerk inleggen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18138210": {
+  "eerder": [],
+  "huidigSinds": "2024-10-08",
   "wijziging": {
    "comment": "Twiske wandelnetwerk inleggen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
@@ -3258,6 +4631,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18142524": {
+  "eerder": [],
+  "huidigSinds": "2024-10-09",
+  "wijziging": {
+   "comment": "grijze pijl bij verbindingsroute",
+   "source": null
+  }
+ },
  "18142526": {
   "eerder": [],
   "huidigSinds": "2024-10-09",
@@ -3290,6 +4671,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18143366": {
+  "eerder": [],
+  "huidigSinds": "2024-10-09",
+  "wijziging": {
+   "comment": "Purmerland wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18143367": {
   "eerder": [],
   "huidigSinds": "2024-10-09",
@@ -3303,6 +4692,30 @@
   "huidigSinds": "2024-10-09",
   "wijziging": {
    "comment": "Purmerland wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18153063": {
+  "eerder": [],
+  "huidigSinds": "2024-10-11",
+  "wijziging": {
+   "comment": "Purmerend wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18155173": {
+  "eerder": [],
+  "huidigSinds": "2024-10-12",
+  "wijziging": {
+   "comment": "Purmerend wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18155174": {
+  "eerder": [],
+  "huidigSinds": "2024-10-12",
+  "wijziging": {
+   "comment": "Purmerend wandelnetwerk inleggen/aanpassen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
@@ -3323,6 +4736,14 @@
   }
  },
  "18155957": {
+  "eerder": [],
+  "huidigSinds": "2024-10-12",
+  "wijziging": {
+   "comment": "Purmerend wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18156314": {
   "eerder": [],
   "huidigSinds": "2024-10-12",
   "wijziging": {
@@ -3394,6 +4815,30 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18162425": {
+  "eerder": [],
+  "huidigSinds": "2024-10-14",
+  "wijziging": {
+   "comment": "Edam wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18162426": {
+  "eerder": [],
+  "huidigSinds": "2024-10-14",
+  "wijziging": {
+   "comment": "Volendam wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18162427": {
+  "eerder": [],
+  "huidigSinds": "2024-10-14",
+  "wijziging": {
+   "comment": "Volendam wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18162428": {
   "eerder": [],
   "huidigSinds": "2024-10-14",
@@ -3418,7 +4863,31 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18162649": {
+  "eerder": [],
+  "huidigSinds": "2024-10-15",
+  "wijziging": {
+   "comment": "poging om in sync te komen met de parallele werkelijkheid van knooppuntnet",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
  "18162650": {
+  "eerder": [],
+  "huidigSinds": "2024-10-14",
+  "wijziging": {
+   "comment": "Edam wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18163113": {
+  "eerder": [],
+  "huidigSinds": "2024-10-14",
+  "wijziging": {
+   "comment": "Edam wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18163115": {
   "eerder": [],
   "huidigSinds": "2024-10-14",
   "wijziging": {
@@ -3432,6 +4901,14 @@
   "wijziging": {
    "comment": "Edam wandelnetwerk inleggen/aanpassen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18164942": {
+  "eerder": [],
+  "huidigSinds": "2024-10-15",
+  "wijziging": {
+   "comment": "Marken/Oosthuizen wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
   }
  },
  "18164943": {
@@ -3578,6 +5055,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
   }
  },
+ "18172762": {
+  "eerder": [],
+  "huidigSinds": "2024-10-17",
+  "wijziging": {
+   "comment": "ScharWoude wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
  "18172763": {
   "eerder": [],
   "huidigSinds": "2024-10-17",
@@ -3634,9 +5119,41 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18176471": {
+  "eerder": [],
+  "huidigSinds": "2024-10-18",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18176472": {
   "eerder": [],
   "huidigSinds": "2024-10-18",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18180106": {
+  "eerder": [],
+  "huidigSinds": "2024-10-19",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18180107": {
+  "eerder": [],
+  "huidigSinds": "2024-10-19",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18180108": {
+  "eerder": [],
+  "huidigSinds": "2024-10-19",
   "wijziging": {
    "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
@@ -3690,6 +5207,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18183221": {
+  "eerder": [],
+  "huidigSinds": "2024-10-20",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18183222": {
   "eerder": [],
   "huidigSinds": "2024-10-20",
@@ -3701,6 +5226,22 @@
  "18183223": {
   "eerder": [],
   "huidigSinds": "2024-10-20",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18183224": {
+  "eerder": [],
+  "huidigSinds": "2024-10-20",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18187427": {
+  "eerder": [],
+  "huidigSinds": "2024-10-21",
   "wijziging": {
    "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
@@ -3754,6 +5295,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18195476": {
+  "eerder": [],
+  "huidigSinds": "2024-10-22",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18195477": {
   "eerder": [],
   "huidigSinds": "2024-10-22",
@@ -3770,7 +5319,23 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18195479": {
+  "eerder": [],
+  "huidigSinds": "2024-10-22",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18195480": {
+  "eerder": [],
+  "huidigSinds": "2024-10-22",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18196388": {
   "eerder": [],
   "huidigSinds": "2024-10-22",
   "wijziging": {
@@ -3826,7 +5391,39 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18199692": {
+  "eerder": [],
+  "huidigSinds": "2024-10-23",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18199693": {
+  "eerder": [],
+  "huidigSinds": "2024-10-23",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18199694": {
+  "eerder": [],
+  "huidigSinds": "2024-10-23",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
  "18200781": {
+  "eerder": [],
+  "huidigSinds": "2024-10-23",
+  "wijziging": {
+   "comment": "Hoorn wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18200782": {
   "eerder": [],
   "huidigSinds": "2024-10-23",
   "wijziging": {
@@ -3874,6 +5471,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18206653": {
+  "eerder": [],
+  "huidigSinds": "2024-10-24",
+  "wijziging": {
+   "comment": "Bovenkarspel wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
  "18206654": {
   "eerder": [],
   "huidigSinds": "2024-10-24",
@@ -3885,6 +5490,22 @@
  "18208950": {
   "eerder": [],
   "huidigSinds": "2024-10-25",
+  "wijziging": {
+   "comment": "Bovenkarspel wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18211876": {
+  "eerder": [],
+  "huidigSinds": "2024-10-26",
+  "wijziging": {
+   "comment": "Bovenkarspel wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18211878": {
+  "eerder": [],
+  "huidigSinds": "2024-10-26",
   "wijziging": {
    "comment": "Bovenkarspel wandelnetwerk inleggen/aanpassen",
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
@@ -3939,6 +5560,14 @@
   }
  },
  "18216564": {
+  "eerder": [],
+  "huidigSinds": "2024-10-27",
+  "wijziging": {
+   "comment": "Andijk wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18216565": {
   "eerder": [],
   "huidigSinds": "2024-10-27",
   "wijziging": {
@@ -4010,6 +5639,14 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
   }
  },
+ "18224588": {
+  "eerder": [],
+  "huidigSinds": "2024-10-29",
+  "wijziging": {
+   "comment": "Medemblik wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
  "18224589": {
   "eerder": [],
   "huidigSinds": "2024-10-29",
@@ -4026,7 +5663,23 @@
    "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
   }
  },
+ "18224591": {
+  "eerder": [],
+  "huidigSinds": "2024-10-29",
+  "wijziging": {
+   "comment": "Medemblik wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
  "18224592": {
+  "eerder": [],
+  "huidigSinds": "2024-10-29",
+  "wijziging": {
+   "comment": "Medemblik wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie"
+  }
+ },
+ "18224593": {
   "eerder": [],
   "huidigSinds": "2024-10-29",
   "wijziging": {
@@ -4051,6 +5704,14 @@
   }
  },
  "18225603": {
+  "eerder": [],
+  "huidigSinds": "2024-10-29",
+  "wijziging": {
+   "comment": "Medemblik wandelnetwerk inleggen/aanpassen",
+   "source": "Luchtfoto Actueel Ortho HR (Landsdekkende dataset in hoge resolutie kleuren luchtfoto's van de meest recente jaargang.); BGT nieuw: BGT omtrekgerichtevisualisatie; wandelnet"
+  }
+ },
+ "18225604": {
   "eerder": [],
   "huidigSinds": "2024-10-29",
   "wijziging": {

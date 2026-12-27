@@ -18,6 +18,9 @@ export type RouteSamenvatting = {
   gecontroleerd: string | null
   standaard?: boolean
   gebieden: string[]
+  gemeenten: string[]
+  regios: string[]
+  plaatsen: string[]
   toegang: Toegang
   hond: Hond
   modder: Modder

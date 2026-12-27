@@ -3,7 +3,8 @@
     <h1 class="font-serif text-3xl font-semibold tracking-tight">Over de data</h1>
     <p class="mt-2 text-veen-800">
       De routes komen uit <a href="https://www.openstreetmap.org" class="text-den-600 underline" target="_blank" rel="noopener">OpenStreetMap</a>:
-      alle wandelrelaties (<code class="code">route=hiking</code>) met minstens één stuk in Noord-Holland.
+      alle wandelrelaties (<code class="code">route=hiking</code>, <code class="code">foot</code> of <code class="code">walking</code>) met minstens één stuk in Noord-Holland.
+      Let op: rond Bergen en Egmond zijn veel routes als <code class="code">route=foot</code> getagd; wie alleen op <code class="code">hiking</code> zoekt, mist ze.
       De markering komt uit <code class="code">osmc:symbol</code>.
       <template v-if="d"> Stand van de gegevens: {{ datumNL(d.osmTijd) }}.</template>
     </p>
@@ -66,8 +67,15 @@
             <strong :class="(d.gebiedenLokaal[g.id] ?? 0) <= 2 ? 'text-nee-700' : 'text-veen-800'">{{ d.gebiedenLokaal[g.id] ?? 0 }}</strong>
           </li>
         </ul>
+        <p class="mt-4 text-sm text-veen-800">Lokale routes per regio:</p>
+        <ul class="mt-2 grid gap-x-6 gap-y-1 text-sm sm:grid-cols-2">
+          <li v-for="r in REGIOS" :key="r.id" class="flex justify-between border-b border-duin-100 py-1" :title="r.plaatsen">
+            <span>{{ r.naam }}</span><strong>{{ d.regios?.[r.id] ?? 0 }}</strong>
+          </li>
+        </ul>
         <p class="mt-3 text-sm text-veen-800">
-          Ook het Amsterdamse Bos, Bergen en Castricum hebben bijna geen eigen routes in OSM.
+          De paaltjesroutes van Staatsbosbeheer in de Schoorlse Duinen staan niet in OSM, en Staatsbosbeheer biedt ze alleen als pdf aan.
+          Ook het Amsterdamse Bos heeft bijna geen eigen routes in OSM.
           Voor die routes: <NuxtLink to="/toevoegen" class="font-semibold text-den-600 underline">voeg ze zelf toe met een GPX</NuxtLink> en kies de paaltjes.
           Of zet ze in OpenStreetMap, dan heeft iedereen er iets aan.
         </p>
@@ -92,6 +100,7 @@
 
 <script setup lang="ts">
 import { VORMEN } from '#shared/markering'
+import { REGIOS } from '#shared/regios'
 import type { Gebied, Soort } from '~/utils/types'
 
 const d = ref<Record<string, any> | null>(null)

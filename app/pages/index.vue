@@ -4,7 +4,7 @@
     <section class="flex min-h-0 flex-col border-duin-200 lg:border-r" :class="mobiel === 'kaart' ? 'hidden lg:flex' : 'flex'">
       <div class="border-b border-duin-200 bg-white px-4 pb-3 pt-3">
         <div class="flex gap-2">
-          <input v-model="f.zoek" type="search" placeholder="Zoek op naam, gebied of beheerder"
+          <input v-model="f.zoek" type="search" placeholder="Zoek op naam, plaats of gebied"
             class="w-full rounded-lg border border-duin-300 bg-duin-50 px-3 py-2 text-sm outline-none focus:border-den-500 focus:bg-white">
           <button type="button" class="relative shrink-0 rounded-lg border px-3 text-sm font-semibold"
             :class="filtersOpen ? 'border-den-700 bg-den-700 text-white' : 'border-duin-300 bg-white text-den-800'"
@@ -15,6 +15,17 @@
         </div>
 
         <div v-if="filtersOpen" class="mt-3 space-y-3 text-sm">
+          <FilterGroep label="Regio">
+            <Chip v-for="r in REGIOS" :key="r.id" :aan="f.regios.includes(r.id)" :title="r.plaatsen" @click="wissel(f.regios, r.id)">
+              {{ r.naam }} <span class="opacity-60">{{ perRegio[r.id] ?? 0 }}</span>
+            </Chip>
+          </FilterGroep>
+          <FilterGroep v-if="gemeenteOpties.length" label="Gemeente">
+            <select v-model="f.gemeente" class="rounded-lg border border-duin-300 bg-white px-2 py-1.5">
+              <option value="">Alle gemeenten{{ f.regios.length ? ' in deze regio' : '' }}</option>
+              <option v-for="g in gemeenteOpties" :key="g" :value="g">{{ g }}</option>
+            </select>
+          </FilterGroep>
           <FilterGroep label="Soort route">
             <Chip v-for="s in soortOpties" :key="s" :aan="f.soorten.includes(s)" @click="wissel(f.soorten, s)">{{ SOORT_KORT[s] }}</Chip>
           </FilterGroep>
@@ -88,7 +99,7 @@
 
     <!-- kaart -->
     <section class="relative h-[calc(100dvh-52px-48px)] lg:h-auto" :class="mobiel === 'lijst' ? 'hidden lg:block' : 'block'">
-      <OverzichtKaart v-if="lijnen" :routes="gefilterd" :lijnen="alleLijnen" :actief="actief"
+      <OverzichtKaart v-if="lijnen" ref="kaart" :routes="gefilterd" :lijnen="alleLijnen" :actief="actief"
         @bounds="(b) => (kaartBeeld = b)" @kies="(id) => navigateTo(`/route/${id}`)" @hover="(id) => (actief = id)" />
     </section>
 
@@ -103,6 +114,7 @@
 <script setup lang="ts">
 import { KLEUREN, type Kleur } from '#shared/markering'
 import { vereenvoudig, type Punt } from '#shared/geo'
+import { REGIOS } from '#shared/regios'
 import type { RouteSamenvatting, Soort, Gebied, Ervaring } from '~/utils/types'
 
 const { data, alleTags } = useMijnData()
@@ -121,6 +133,7 @@ const standaard = () => ({
   zoek: '', soorten: [] as Soort[], lengte: [] as string[], rondje: false, kleuren: [] as Kleur[],
   markering: 'alle' as 'alle' | 'vorm' | 'gecontroleerd', toegang: 'alle' as 'alle' | 'zonder',
   hond: false, station: false, halte: false, horeca: false, weinigModder: false, gebied: '',
+  regios: [] as string[], gemeente: '',
   mijn: 'alle' as 'alle' | 'favoriet' | 'wilLopen' | 'gelopen' | 'nooit', tags: [] as string[],
   inBeeld: true, sort: 'naam',
 })
@@ -182,9 +195,11 @@ const gefilterd = computed(() => {
   const lengtes = LENGTES.filter((l) => f.value.lengte.includes(l.id))
   const uit = alle.value.filter((r) => {
     if (q) {
-      const hooiberg = norm([r.naam, r.beheerder, r.ref, ...r.gebieden.map((g) => gebiedNaam.value[g])].filter(Boolean).join(' '))
+      const hooiberg = norm([r.naam, r.beheerder, r.ref, ...r.plaatsen, ...r.gemeenten, ...r.gebieden.map((g) => gebiedNaam.value[g])].filter(Boolean).join(' '))
       if (!q.split(/\s+/).every((w) => hooiberg.includes(w))) return false
     }
+    if (f.value.regios.length && !f.value.regios.some((x) => r.regios.includes(x))) return false
+    if (f.value.gemeente && !r.gemeenten.includes(f.value.gemeente)) return false
     if (f.value.soorten.length && !f.value.soorten.includes(r.soort)) return false
     if (lengtes.length && !lengtes.some((l) => r.km >= l.min && r.km < l.max)) return false
     if (f.value.rondje && !r.rondje) return false
@@ -220,6 +235,30 @@ const zichtbaar = computed(() => {
   const b = kaartBeeld.value
   if (!f.value.inBeeld || !b || mobiel.value === 'lijst' && window.innerWidth < 1024) return gefilterd.value
   return gefilterd.value.filter((r) => !(r.bbox[2] < b[0] || r.bbox[0] > b[2] || r.bbox[3] < b[1] || r.bbox[1] > b[3]))
+})
+
+// aantallen per regio en gemeentekeuze binnen de gekozen regio's
+const perRegio = computed(() => {
+  const m: Record<string, number> = {}
+  for (const r of alle.value) for (const x of r.regios) m[x] = (m[x] ?? 0) + 1
+  return m
+})
+const gemeenteOpties = computed(() => {
+  const gekozen = REGIOS.filter((r) => !f.value.regios.length || f.value.regios.includes(r.id))
+  return gekozen.flatMap((r) => r.gemeenten).filter((g) => alle.value.some((r) => r.gemeenten.includes(g))).sort((a, b) => a.localeCompare(b, 'nl'))
+})
+watch(() => f.value.regios.join(), () => { if (f.value.gemeente && !gemeenteOpties.value.includes(f.value.gemeente)) f.value.gemeente = '' })
+
+// Kies je een regio of gemeente, dan zoomt de kaart erheen (anders toont "alleen in beeld" bijna niets).
+const kaart = ref<{ naar: (b: [number, number, number, number]) => void } | null>(null)
+watch(() => [f.value.regios.join(), f.value.gemeente], () => {
+  if (!f.value.regios.length && !f.value.gemeente) return
+  const rs = gefilterd.value
+  if (!rs.length) return
+  // grote LAW-etappes niet mee laten tellen, die trekken de kaart scheef
+  const kern = rs.filter((r) => r.soort === 'lokaal' || r.soort === 'eigen')
+  const b = (kern.length ? kern : rs).reduce<[number, number, number, number]>((a, r) => [Math.min(a[0], r.bbox[0]), Math.min(a[1], r.bbox[1]), Math.max(a[2], r.bbox[2]), Math.max(a[3], r.bbox[3])], [90, 180, -90, -180])
+  nextTick(() => kaart.value?.naar(b))
 })
 
 const aantalActief = computed(() => {

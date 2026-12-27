@@ -14,11 +14,12 @@ const gebieden = JSON.parse(readFileSync(new URL('../data/gebieden.json', import
 const QUERIES = {
   // Alle wandelrelaties met minstens één lid in Noord-Holland, plus hun kinderen
   // (superroutes) en ouders, en alle ways met geometrie en tags (voor ondergrond).
+  // route=foot en walking ook: rond Bergen, Schoorl en Egmond zijn veel routes zo getagd.
+  // Knooppuntsegmenten (network:type=node_network) niet: dat zijn er duizenden en het zijn geen wandelingen.
   routes: `[out:json][timeout:600];${NH}
-    rel["route"="hiking"](area.nh)->.r;
-    (.r; rel(r.r)["route"="hiking"];)->.all;
+    rel["route"~"^(hiking|foot|walking)$"]["network:type"!="node_network"](area.nh)->.r;
+    (.r; rel(r.r)["route"~"^(hiking|foot|walking)$"];)->.all;
     .all out body;
-    rel(br.all)["route"~"hiking|walking"]; out tags;
     way(r.all); out tags geom;`,
 
   // Horeca, toiletten, parkeren en OV in Noord-Holland (punten / middelpunten).
@@ -38,6 +39,12 @@ const QUERIES = {
   // Wandelknooppunten (genummerde paaltjes van de knooppuntnetwerken).
   knooppunten: `[out:json][timeout:300];${NH}
     node["rwn_ref"](area.nh); out;`,
+
+  // Gemeentegrenzen (voor het regiofilter) en plaatsnamen ("bij Schoorl").
+  gemeenten: `[out:json][timeout:300];${NH}
+    rel["boundary"="administrative"]["admin_level"="8"](area.nh); out geom;`,
+  plaatsen: `[out:json][timeout:300];${NH}
+    node["place"~"^(city|town|village|hamlet)$"](area.nh); out;`,
 
   // Grenzen van gebieden met eigen regels (toegangskaart, honden).
   gebieden: `[out:json][timeout:300];
