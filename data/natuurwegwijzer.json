@@ -1,7 +1,151 @@
 {
- "opgehaald": "2026-12-27",
+ "opgehaald": "2026-12-28",
  "bron": "https://www.natuurwegwijzer.nl",
  "routes": [
+  {
+   "id": 215,
+   "url": "https://www.natuurwegwijzer.nl/route/215/amsterdamse-waterleidingduinen-blauwe-route-ingang-panneland",
+   "naam": "Amsterdamse Waterleidingduinen - Blauwe route (ingang Panneland)",
+   "regio": "Zuid-Kennemerland",
+   "km": 7.8,
+   "beheerder": "Waternet",
+   "startpunt": null,
+   "parkeren": "Er is een parkeerterrein bij deze ingang.",
+   "markering": "Startpunt: ingang Panneland.",
+   "kenschets": "U komt langs de Pannelanderveldjes, waarop voeger aardappel- en groenteteelt plaatsvond.",
+   "start": [
+    52.3306,
+    4.56626
+   ]
+  },
+  {
+   "id": 219,
+   "url": "https://www.natuurwegwijzer.nl/route/219/amsterdamse-waterleidingduinen-gele-route-ingang-oase",
+   "naam": "Amsterdamse Waterleidingduinen - Gele route (ingang Oase)",
+   "regio": "Zuid-Kennemerland",
+   "km": 3.7,
+   "beheerder": "Waternet",
+   "startpunt": null,
+   "parkeren": "Er is een parkeerterrein bij deze ingang.",
+   "markering": "Startpunt: ingang Oase",
+   "kenschets": "Via een smalle brug tussen de Oranjekom en het Noordoosterkanaal komt u in een gevarieerd, glooiend landschap. Naald- en loofbos wisselen elkaar af. Bij het Mus",
+   "start": [
+    52.3458,
+    4.58529
+   ]
+  },
+  {
+   "id": 214,
+   "url": "https://www.natuurwegwijzer.nl/route/214/amsterdamse-waterleidingduinen-groene-route-ingang-zandvoortselaan",
+   "naam": "Amsterdamse Waterleidingduinen - Groene route (ingang Zandvoortselaan)",
+   "regio": "Zuid-Kennemerland",
+   "km": 6.7,
+   "beheerder": "Waternet",
+   "startpunt": null,
+   "parkeren": "Er is een parkeerterrein bij deze ingang.",
+   "markering": "De route is gemarkeerd met groene paaltjes. De route loopt gedeeltelijk samen met de witte route die bij deze ingang is uitgezet.",
+   "kenschets": "Eerst komt u dor een bosrijk gedeelte met afwisselend loof- en naaldhout. Na de Tonneblink, een van de hoogste duintoppen in dit gebied, loopt  u in de richting",
+   "start": [
+    52.363,
+    4.55337
+   ]
+  },
+  {
+   "id": 221,
+   "url": "https://www.natuurwegwijzer.nl/route/221/amsterdamse-waterleidingduinen-oranje-route-ingang-oase",
+   "naam": "Amsterdamse Waterleidingduinen - Oranje route (ingang Oase)",
+   "regio": "Zuid-Kennemerland",
+   "km": 7.1,
+   "beheerder": "Waternet",
+   "startpunt": null,
+   "parkeren": "Er is een parkeerterrein bij deze ingang.",
+   "markering": "Startpunt: ingang Oase",
+   "kenschets": "U loopt langs de plaats waar het voorgezuiverde water uit het Lekkanaal het gebied  binnenstroomt. Via een naaldbos komt u bij de Schulpendam. Over het water ga",
+   "start": [
+    52.3458,
+    4.58529
+   ]
+  },
+  {
+   "id": 218,
+   "url": "https://www.natuurwegwijzer.nl/route/218/amsterdamse-waterleidingduinen-paarse-route-ingang-de-zilk",
+   "naam": "Amsterdamse Waterleidingduinen - Paarse route (ingang De Zilk)",
+   "regio": "Zuid-Kennemerland",
+   "km": 4.8,
+   "beheerder": "Waternet",
+   "startpunt": null,
+   "parkeren": "Er is een parkeerterrein bij deze ingang.",
+   "markering": "Startpunt: ingang De Zilk",
+   "kenschets": "Via het door schapen begraasde Paardenkerkhof loopt u in de richting van Starrenbroek, dwars door het Oude duinlandschap. Daarna neemt  u de  brug over het Oost",
+   "start": [
+    52.3028,
+    4.53605
+   ]
+  },
+  {
+   "id": 217,
+   "url": "https://www.natuurwegwijzer.nl/route/217/amsterdamse-waterleidingduinen-rode-route-ingang-panneland",
+   "naam": "Amsterdamse Waterleidingduinen - Rode route (ingang Panneland)",
+   "regio": "Zuid-Kennemerland",
+   "km": 3.8,
+   "beheerder": "Waternet",
+   "startpunt": null,
+   "parkeren": "Er is een parkeerterrein bij deze ingang.",
+   "markering": "Startpunt: ingang Panneland",
+   "kenschets": "U loopt langs de Graaflandsebergen door mooi binnenduinbos. Via de Pannelanderveldjes en het Zegveld gaat u langs de kop van het Oosterkanaal weer richting  Pan",
+   "start": [
+    52.3306,
+    4.56626
+   ]
+  },
+  {
+   "id": 216,
+   "url": "https://www.natuurwegwijzer.nl/route/216/amsterdamse-waterleidingduinen-witte-route-ingang-zandvoortselaan",
+   "naam": "Amsterdamse Waterleidingduinen - Witte route (ingang Zandvoortselaan)",
+   "regio": "Zuid-Kennemerland",
+   "km": 3.8,
+   "beheerder": "Waternet",
+   "startpunt": null,
+   "parkeren": "Er is een parkeerterrein bij deze ingang.",
+   "markering": "De route is gemarkeerd met witte paaltjes. De route loopt gedeeltelijk samen met de groene route die bij deze ingang is uitgezet.",
+   "kenschets": "U loopt langs de Rozenberg, die zijn naam ontleent aan de begroeiing met duinroosjes. Via de Vlooienhoek en de Stenenbrug over het Noordoosterkanaal komt u weer",
+   "start": [
+    52.363,
+    4.55337
+   ]
+  },
+  {
+   "id": 220,
+   "url": "https://www.natuurwegwijzer.nl/route/220/amsterdamse-waterleidingduinen-zwarte-route-ingang-de-zilk",
+   "naam": "Amsterdamse Waterleidingduinen - Zwarte route (ingang De Zilk)",
+   "regio": "Zuid-Kennemerland",
+   "km": 9.1,
+   "beheerder": "Waternet",
+   "startpunt": null,
+   "parkeren": "Er is een parkeerterrein bij deze ingang.",
+   "markering": "Startpunt: ingang De Zilk",
+   "kenschets": "Via de kopjesduinen en de Roggepan komt u langs het grensraster met het Zweefvliegveld.",
+   "start": [
+    52.3028,
+    4.53605
+   ]
+  },
+  {
+   "id": 226,
+   "url": "https://www.natuurwegwijzer.nl/route/226/badkuip-route",
+   "naam": "Badkuip route",
+   "regio": "Laag Holland",
+   "km": 6,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De badkuip route start bij bij de bushalte op de N247 in Broek in Waterland. Verbindingsroute Badkuiproute-Hekkenroute (2,4 km). Vanuit de Badkuiproute loopt een verbindingsroute via het dorp Overleek naar de Hekkenroute. Deze route is met rode stickers gemarkeerd.",
+   "parkeren": "In het centrum van Broek in Waterland is parkeergelegenheid. Vanuit Amsterdam en Hoorn is het startpunt goed bereikbaar met het openbaar vervoer.",
+   "markering": "De route is gemarkeerd met blauwe stickers mer de naam van de route en een pictograam erop.  De stickers zijn aangebracht op o.a. verkeerspalen, hekken en lantaarnpalen. Bij splitsingen en kruisingen vindt u de stickers aan het begin van de weg die u moet inslaan. De alternatieve mogelijkheden zijn aangegeven met gele stickers. Stickers met een een rood kruis staan bij wegen die u niet moet inslaan. Indien u een sticker met een \"i\" tegenkomt, staat er informatie in de folder.",
+   "kenschets": "Wandelen door weelderig Waterland",
+   "start": [
+    52.4358,
+    4.9937
+   ]
+  },
   {
    "id": 239,
    "url": "https://www.natuurwegwijzer.nl/route/239/bergerbos",
@@ -12,9 +156,263 @@
    "startpunt": "Bergen, ingang Zwarteweg, hoek Breelaan en Duinweg",
    "parkeren": "Bij startpunt route (openbaar parkeerterrein)",
    "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Wandelen door een oud bos met een voornaam karakter",
    "start": [
     52.6673,
     4.664
+   ]
+  },
+  {
+   "id": 65,
+   "url": "https://www.natuurwegwijzer.nl/route/65/blaricummer-en-tafelbergheide",
+   "naam": "Blaricummer- en Tafelbergheide",
+   "regio": "Gooi en Vechtstreek",
+   "km": 8,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Schaapskooi bij de Boissevainweg-Naarderweg in Blaricum.",
+   "parkeren": "Ja, parkeerplaats bij restaurant De Tafelberg aan de Naarderweg in Blaricum",
+   "markering": null,
+   "kenschets": "Vanaf de schaapskooi slingert de wandeling over de twee aangesloten heideterreinen tot aan de Huizer Eng om tot slot vanaf de Tafelberg de glooiende heide te ku",
+   "start": [
+    52.2754,
+    5.22575
+   ]
+  },
+  {
+   "id": 176,
+   "url": "https://www.natuurwegwijzer.nl/route/176/bleekersvallei",
+   "naam": "Bleekersvallei",
+   "regio": "Texel",
+   "km": 3,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Randweg, Texel.",
+   "parkeren": "Bij het startpunt.",
+   "markering": "De route is gemarkeerd met blauwe bordjes.",
+   "kenschets": "Een grote nu droge duinvallei in de binnen duinen aan de rand van het bos.",
+   "start": [
+    53.0658,
+    4.74042
+   ]
+  },
+  {
+   "id": 146,
+   "url": "https://www.natuurwegwijzer.nl/route/146/boekesteyn-schaep-en-burgh-en-bantam",
+   "naam": "Boekesteyn, Schaep en Burgh en Bantam",
+   "regio": "Gooi en Vechtstreek",
+   "km": 6,
+   "beheerder": "Natuurmonumenten",
+   "startpunt": null,
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Meer een promenade dan een wandeling. De oude bomen, de lanen, de waterpartijen en de gebouwen zorgen voor een aangename, deftige sfeer. Ook de natuur die zich ",
+   "start": [
+    52.2514,
+    5.1237
+   ]
+  },
+  {
+   "id": 166,
+   "url": "https://www.natuurwegwijzer.nl/route/166/bollekamerwandeling",
+   "naam": "Bollekamerwandeling",
+   "regio": "Texel",
+   "km": 3,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Hoornderslag, Texel",
+   "parkeren": "Bij het startpunt",
+   "markering": "De route is gemarkeerd met blauwe bordjes.",
+   "kenschets": "Binnenduingebied met oudere natte duinvalleien, begraasd met hooglanders en exmoorponny’s.",
+   "start": [
+    53.0263,
+    4.72672
+   ]
+  },
+  {
+   "id": 124,
+   "url": "https://www.natuurwegwijzer.nl/route/124/bomenwandeling-in-het-broerse-park",
+   "naam": "Bomenwandeling in het Broerse Park",
+   "regio": "Amstelland en Meerlanden",
+   "km": 1,
+   "beheerder": null,
+   "startpunt": "De ingang van het park bevindt zich in de Parklaan. Het Broerse Park ligt tussen de museumspoorlijn Amsterdam &#8211; Bovenkerk, Parklaan, de Amsterdamseweg hoofdingang en de Molenweg.",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Een park in Engelse landschapstijl met veel uitheemse bomen en heesters en o.a. een vijver met veel uitheemse eenden en ganzen.",
+   "start": [
+    52.3054,
+    4.84911
+   ]
+  },
+  {
+   "id": 51,
+   "url": "https://www.natuurwegwijzer.nl/route/51/bomenwandeling-thijssepark",
+   "naam": "Bomenwandeling Thijssepark",
+   "regio": "Amstelland en Meerlanden",
+   "km": 1.5,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Start bij de Roelof Venemaschool aan de Amsterdamseweg in Amstelveen",
+   "parkeren": "Ja",
+   "markering": null,
+   "kenschets": "In het nauwelijks zes hectaren grote Jac. P. Thijsse-heempark kunt u een adembenemende ontdekkingsreis maken, wat daar allemaal groeit en bloeit!",
+   "start": [
+    52.3121,
+    4.84662
+   ]
+  },
+  {
+   "id": 18,
+   "url": "https://www.natuurwegwijzer.nl/route/18/bos-en-dijk-route",
+   "naam": "Bos en Dijk route",
+   "regio": "Laag Holland",
+   "km": 16,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Bos en Dijk route begint en eindigt in Purmerend. Er zijn aanlooproutes gemarkeerd vanaf de NS-stations Purmerend en Purmerend-Overwhere.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Rondwandeling over de Purmerringdijk langs stedelijke groenstroken en door het grensgebied van de open droogmakerij en het dichte Purmerbos.",
+   "start": [
+    52.5023,
+    4.96955
+   ]
+  },
+  {
+   "id": 233,
+   "url": "https://www.natuurwegwijzer.nl/route/233/buitenhuizen-route",
+   "naam": "Buitenhuizen route",
+   "regio": "Zuid-Kennemerland",
+   "km": 8,
+   "beheerder": null,
+   "startpunt": "Deze rondwandeling kan bij drie bushaltes en elke parkeergelegenheid begonnen worden ( zie de kaart ).De wandeling is in te korten naar respectievelijk 5 of 6 kilometer.",
+   "parkeren": "Er zijn diverse parkeerplaatsen in Spaarnwoude.",
+   "markering": "De routemarkering is momenteel in constructie.",
+   "kenschets": "Lopen over een drooggemaakt stuk IJ",
+   "start": [
+    52.4379,
+    4.7022
+   ]
+  },
+  {
+   "id": 278,
+   "url": "https://www.natuurwegwijzer.nl/route/278/buitenplaatsenpad-zuid-kennemerlandommetje-groot-leyduin",
+   "naam": "Buitenplaatsenpad Zuid-Kennemerland",
+   "regio": "Buitenplaatsenpad Zuid-Kennemerland",
+   "km": 4,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Natuurinformatiepunt de Kakelye, Parkeerplaats Leyduin. Woesduinweg 4 te Vogelenzang. Dit is aan de westzijde van de Leidsevaart, 2 km ten zuiden van station Heemstede.",
+   "parkeren": "Ja",
+   "markering": "De route is met zwartgroene stickers gemarkeerd",
+   "kenschets": "Schitterende wandeltocht over landgoed in Zuid-Kennemerland.",
+   "start": [
+    52.343,
+    4.59174
+   ]
+  },
+  {
+   "id": 280,
+   "url": "https://www.natuurwegwijzer.nl/route/280/buitenplaatsenpad-zuid-kennemerland-groenendaal",
+   "naam": "Buitenplaatsenpad Zuid-Kennemerland Groenendaal",
+   "regio": "Zuid-Kennemerland",
+   "km": 6,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Natuurinformatiepunt de Kakelye, Parkeerplaats Leyduin. Woestduinweg 4 te Vogelenzang. Dit is aan de westzijde van de Leidsevaart, 2 km ten zuiden van station Heemstede.",
+   "parkeren": "Parkeermogelijkheid voor auto&#8217;s en fietsen bij De Kakelye.",
+   "markering": "De route is met zwartgroene stickers gemarkeerd",
+   "kenschets": "Een schitterende wandeling door oude buitenplaatsbossen.",
+   "start": [
+    52.3381,
+    4.59337
+   ]
+  },
+  {
+   "id": 279,
+   "url": "https://www.natuurwegwijzer.nl/route/279/buitenplaatsenpad-zuid-kennemerland-rondje-hartekamp-overplaats",
+   "naam": "Buitenplaatsenpad Zuid-Kennemerland Rondje",
+   "regio": "Buitenplaatsenpad Zuid-Kennemerland Rondje",
+   "km": 6,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "De rondwandeling start op het parkeerterrein van Buitenplaats Leyduin, Woestduinweg 4 te Vogelenzang. Dit is aan de westkant van de Leidsevaart.",
+   "parkeren": "Parkeermogelijkheid voor auto&#8217;s en fietsen bij De Kakelye.",
+   "markering": "Met ronde stickers en plaatjes in de kleuren zwart en groen.",
+   "kenschets": "Mooie wandeling langs Huis te Manpad, Hartekamp en de Overplaats.",
+   "start": [
+    52.3371,
+    4.59339
+   ]
+  },
+  {
+   "id": 158,
+   "url": "https://www.natuurwegwijzer.nl/route/158/bussummer-en-westerheide",
+   "naam": "Bussummer- en Westerheide",
+   "regio": "Gooi en Vechtstreek",
+   "km": 8,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Het startpunt ligt op het dagrecreatieterrein Westerheide, aan de Hilversumseweg te Laren.",
+   "parkeren": "Parkeergelegenheid aanwezig",
+   "markering": "Route gemarkeerd door genummerde palen met rode pijl.",
+   "kenschets": "Gelegen tussen Bussum, Laren en Hilversum. Voert over grootste heideveld van het Gooi.",
+   "start": [
+    52.2427,
+    5.19965
+   ]
+  },
+  {
+   "id": 170,
+   "url": "https://www.natuurwegwijzer.nl/route/170/de-muywandeling",
+   "naam": "De Muywandeling",
+   "regio": "Texel",
+   "km": 4,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Mienterglop, Texel",
+   "parkeren": "Mienterglop",
+   "markering": "De route is gemarkeerd met blauwe paaltjes.",
+   "kenschets": "Wandeling door het bekende natuurreservaat 'De Muy' met uitzicht vanaf de Bertusnol.",
+   "start": [
+    53.1075,
+    4.76797
+   ]
+  },
+  {
+   "id": 164,
+   "url": "https://www.natuurwegwijzer.nl/route/164/de-zuid",
+   "naam": "De Zuid",
+   "regio": "Gooi en Vechtstreek",
+   "km": 7,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Het startpunt ligt aan de Vuursche Dreef, nabij station Hollandse Rading, aan de oostzijde van het viaduct.",
+   "parkeren": "Parkeergelegenheid aanwezig.",
+   "markering": "Route gemarkeerd door genummerde palen rode pijl.",
+   "kenschets": "Gelegen ten zuiden van Hilversum.Voert door uitgestrekt bosgebied en langs het Hilversums Wasmeer.",
+   "start": [
+    52.1785,
+    5.18194
+   ]
+  },
+  {
+   "id": 282,
+   "url": "https://www.natuurwegwijzer.nl/route/282/dorregeesterpolderroute",
+   "naam": "Dorregeesterpolderroute",
+   "regio": "Noord-Kennemerland",
+   "km": 5.5,
+   "beheerder": "Recreatieschap Alkmaarder- en Uitgeestermeer",
+   "startpunt": "De wandelroute begint en eindigt aan het einde van het dagkampeerterrein op recreatieterrein Dorregeest.",
+   "parkeren": "Er zijn diverse gratis parkeergelegenheden in de buurt van het startpunt.",
+   "markering": null,
+   "kenschets": "Wandelen over de graskade, door de weilanden, langs brede rietkragen en tussen de koeien door naar de Dorregeestermolen... dat is de Dooregeesterpolderroute!",
+   "start": null
+  },
+  {
+   "id": 144,
+   "url": "https://www.natuurwegwijzer.nl/route/144/duin-en-kruidberg",
+   "naam": "Duin en Kruidberg",
+   "regio": "Zuid-Kennemerland",
+   "km": 14,
+   "beheerder": null,
+   "startpunt": null,
+   "parkeren": null,
+   "markering": "De route is niet gemarkeerd.",
+   "kenschets": "Van de beboste binnenduinrand naar de zee en weer terug. Een pittige wandeling door de duinen. Maar het verveelt geen moment. Steeds weer mooie uitzichten en ee",
+   "start": [
+    52.434,
+    4.63197
    ]
   },
   {
@@ -27,6 +425,7 @@
    "startpunt": "Castricum, tegenover parkeerterrein bezoekerscentrum De Hoep (noordzijde Zeeweg)",
    "parkeren": "Parkeerterrein bezoekerscentrum De Hoep, tegenover startpunt",
    "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Wandelen door het voormalige landgoed Bakkum, en een uitzichtpunt toe",
    "start": [
     52.5621,
     4.63668
@@ -42,6 +441,7 @@
    "startpunt": "Ingang Noorderstraat, aan de Herenweg tussen Bakkum-Noord en Egmond-Binnen, ten noorden van Jeugdherberg Koningsbosch",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Door duingebied waar de landbouw het niet gered heeft",
    "start": [
     52.5742,
     4.65267
@@ -57,6 +457,7 @@
    "startpunt": "Ingang Noorderstraat, aan de Herenweg tussen Bakkum-Noord en Egmond-Binnen, ten noorden van Jeugdherberg Koningsbosch",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "kenschets": "Door de oudste bossen van het Noordhollands Duinreservaat, waar roofvogels de lucht bevolken",
    "start": [
     52.5742,
     4.65264
@@ -72,6 +473,7 @@
    "startpunt": "Bergen, ingang Woudweg, bereikbaar vanaf de Heerenweg tussen Egmond a/d Hoef en Bergen, tegenover restaurant Het Woud",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Tocht met schitterende vergezichten en spookbossen in de vallei",
    "start": [
     52.6422,
     4.65699
@@ -87,6 +489,7 @@
    "startpunt": "Bergen, ingang Uilenvangersweg, bij begin Zeeweg, nabij rotonde ‘De Franschman’, tegenover het standbeeld van Gorter",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Wandelen door parkachtige duinbossen",
    "start": [
     52.6668,
     4.66391
@@ -102,6 +505,7 @@
    "startpunt": "Bergen, ingang Zwarteweg, hoek Breelaan en Duinweg",
    "parkeren": "Bij startpunt route (openbaar parkeerterrein)",
    "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "kenschets": "Rijke natuur in een kalkarme omgeving",
    "start": [
     52.6787,
     4.69163
@@ -117,6 +521,7 @@
    "startpunt": "Bergen, ingang Uilenvangersweg, bij begin Zeeweg, nabij rotonde ‘De Franschman’, tegenover het standbeeld van Gorter",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "kenschets": "Afwisselende route door eikenbossen en heidevelden",
    "start": [
     52.6673,
     4.66403
@@ -132,6 +537,7 @@
    "startpunt": "-  Bergen aan Zee, ingang Verspyckweg, komende vanaf de Zeeweg rechtsaf de Elzenlaan, aan het eind rechtsaf",
    "parkeren": "Bij startpunten route.",
    "markering": "De route is gemarkeerd door paaltjes met een oranje driehoek",
+   "kenschets": "Langs bos en hei, door duin en del",
    "start": [
     52.6673,
     4.664
@@ -147,6 +553,7 @@
    "startpunt": "Bergen aan Zee, ingang Verspyckweg, komende vanaf de Zeeweg rechtsaf de Elzenlaan, aan het eind rechtsaf",
    "parkeren": "Bij startpunt route (parkeertarief gemeente Bergen, betaald parkeren van 1 april tot 1 oktober)",
    "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Een route waar achter elke bocht het landschap verandert",
    "start": [
     52.6662,
     4.63811
@@ -162,6 +569,7 @@
    "startpunt": "Bergen, ingang Uilenvangersweg, bij begin Zeeweg, nabij rotonde ‘De Franschman’, tegenover het standbeeld van Gorter",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door bruine routepaaltjes met het nummer 6",
+   "kenschets": "Door de bossen naar stuivende duinkoppen",
    "start": [
     52.6668,
     4.66388
@@ -177,6 +585,7 @@
    "startpunt": "Bergen, ingang Uilenvangersweg, bij begin Zeeweg, nabij rotonde ‘De Franschman’, tegenover het standbeeld van Gorter",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Wandelen door een mozaïek van vegetaties",
    "start": [
     52.6673,
     4.66406
@@ -192,6 +601,7 @@
    "startpunt": "Bergen, ingang Zwarteweg, hoek Breelaan en Duinweg",
    "parkeren": "Bij startpunt route (openbaar parkeerterrein)",
    "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "kenschets": "Langs verscholen meertjes en open heide",
    "start": [
     52.6787,
     4.69163
@@ -207,6 +617,7 @@
    "startpunt": "Bergen aan Zee, ingang Verspyckweg, komende vanaf de Zeeweg rechtsaf de Elzenlaan, aan het eind rechtsaf",
    "parkeren": "Bij startpunt route (parkeertarief gemeente Bergen, betaald parkeren van 1 april tot 1 oktober)",
    "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "kenschets": "Door uitgestrekte dennenbossen en diepe valleien",
    "start": [
     52.6671,
     4.63898
@@ -222,6 +633,7 @@
    "startpunt": "- Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
    "parkeren": "Bij startpunten route",
    "markering": "De route is gemarkeerd door paaltjes met een oranje driehoek",
+   "kenschets": "Achter Castricum langs, beschut door het bos",
    "start": [
     52.5127,
     4.62936
@@ -237,6 +649,7 @@
    "startpunt": "Parkeerplaats Berkenbos, Beverwijkerstraatweg tussen Heemskerk en Castricum, bij ingang Kennemer Duincamping Geversduin",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "kenschets": "Wie van een lange boswandeling wil genieten, komt op deze afwisselende route volledig aan zijn trekken",
    "start": [
     52.5293,
     4.65141
@@ -252,6 +665,7 @@
    "startpunt": "Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
    "parkeren": "Bij startpunt route (parkeerterrein bezoekerscentrum)",
    "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "kenschets": "Koffie met dennen, en kinderen kunnen zich uitleven in het speelbos",
    "start": [
     52.5606,
     4.63588
@@ -267,6 +681,7 @@
    "startpunt": "Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
    "parkeren": "Bij startpunt route (parkeerterrein bezoekerscentrum)",
    "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "kenschets": "Wandelen door voormalig landbouwgebied en langs een voorbeeld van natuurherstel",
    "start": [
     52.5601,
     4.62645
@@ -282,6 +697,7 @@
    "startpunt": "Ingang Zanderij, achter station Castricum, langs de kaasfabriek, op de T-splitsing linksaf richting het duin",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "kenschets": "Een van de mooiste boswandelingen van het Noordhollands Duinreservaat (zeker in de winter)",
    "start": [
     52.5486,
     4.64801
@@ -297,6 +713,7 @@
    "startpunt": "- Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
    "parkeren": "Bij startpunten route",
    "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Een afwisselende wandeling tussen Hoep en Zanderij",
    "start": [
     52.5218,
     4.64637
@@ -312,6 +729,7 @@
    "startpunt": "Ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Hier wordt van rivierwater drinkwater gemaakt",
    "start": [
     52.5607,
     4.63576
@@ -327,6 +745,7 @@
    "startpunt": "Ingang Zanderij, achter station Castricum, langs de kaasfabriek, op de T-splitsing linksaf richting het duin",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Wandelen door gevarieerd bos, en ook een uitzichtduin",
    "start": [
     52.5486,
     4.64799
@@ -342,6 +761,7 @@
    "startpunt": "Ingang Berkenbos, Beverwijkerstraatweg tussen Heemskerk en Castricum, bij Kennemer Duincamping Geversduin",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Een wandeling door bosrijk gebied. U kunt nog contouren en restanten van voormalige akkerlandjes herkennen.",
    "start": [
     52.5271,
     4.64919
@@ -357,6 +777,7 @@
    "startpunt": "-  Ingang De Bleek, tussen Egmond a/d Hoef en Egmond aan Zee vanaf de Nieuwe Egmonderstraatweg de Van Oldenborghweg in, na ongeveer 1 km aan de rechterkant",
    "parkeren": "Bij startpunten route (Egmond aan Zee: betaald parkeren)",
    "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "kenschets": "Prachtige route door het unieke zeedorpenlandschap van Nederland. Hoge duinen en mooie vergezichten over de omgeving",
    "start": [
     52.6114,
     4.63793
@@ -372,6 +793,7 @@
    "startpunt": "Ingang Middenweg, Egmond-Binnen, ten westen van het dorp, voorbij restaurant  Anno Nu",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Een afwisselende route met bossen en open duin, waar vlinders genieten van de aanwezige planten",
    "start": [
     52.5957,
     4.63752
@@ -387,6 +809,7 @@
    "startpunt": "Ingang Diederik, ten westen van de Herenweg tussen Bakkum-Noord en Egmond-Binnen",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Een route via kronkelige paden waar bos- en struweelvogels hun liederen laten horen",
    "start": [
     52.5828,
     4.65213
@@ -402,6 +825,7 @@
    "startpunt": "Ingang Diederik, ten westen van de Herenweg tussen Bakkum-Noord en Egmond-Binnen",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "kenschets": "Lange wandeling door het hart van het Noordhollands Duinreservaat. Bos en open duin",
    "start": [
     52.5827,
     4.65213
@@ -417,6 +841,7 @@
    "startpunt": "-  Castricum, ingang Johanna's Hof, langs de Zeeweg van Castricum naar Castricum aan Zee",
    "parkeren": "Bij startpunten route",
    "markering": "De route is gemarkeerd door paaltjes met een zwarte driehoek",
+   "kenschets": "De langste route, door het hart van het Noordhollands Duinreservaat",
    "start": [
     52.5116,
     4.62996
@@ -432,6 +857,7 @@
    "startpunt": "-  Ingang De Bleek, tussen Egmond a/d Hoef en Egmond aan Zee vanaf de Nieuwe Egmonderstraatweg de Van Oldenborghweg in, na ongeveer 1 km aan de rechterkant",
    "parkeren": "Bij startpunten route (Egmond aan Zee: betaald parkeren)",
    "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "kenschets": "Een route door een gebied dat eeuwenlang door de mens is gebruikt, en gemaakt tot een uniek duingebied",
    "start": [
     52.6114,
     4.63792
@@ -447,9 +873,766 @@
    "startpunt": "Ingang Diederik, ten westen van de Herenweg tussen Bakkum-Noord en Egmond-Binnen",
    "parkeren": "Bij startpunt route",
    "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "kenschets": "Lange wandeling door hart van het Noordhollands Duinreservaat. Afwisseling van bos en open duin. En op een steenworp afstand van het strand",
    "start": [
     52.5761,
     4.62216
+   ]
+  },
+  {
+   "id": 139,
+   "url": "https://www.natuurwegwijzer.nl/route/139/duinen-bij-heemskerk-t-rondje-van-boreel",
+   "naam": "Duinen bij Heemskerk - 't Rondje van Boreel",
+   "regio": "Noord-Kennemerland",
+   "km": 5.4,
+   "beheerder": "PWN",
+   "startpunt": "Wijk aan Zee, ingang De Rellen, komende van Beverwijk vanaf de Verlengde Voorstraat rechtsaf het Boothuisplein in, aan het eind van de Meeuwenweg",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Wandelen door mooie duinnatuur, omgeven door de productie van drinkwater, groenten en staal",
+   "start": [
+    52.4968,
+    4.59943
+   ]
+  },
+  {
+   "id": 136,
+   "url": "https://www.natuurwegwijzer.nl/route/136/duinen-bij-heemskerk-de-vlotter",
+   "naam": "Duinen bij Heemskerk - De Vlotter",
+   "regio": "Noord-Kennemerland",
+   "km": 4.2,
+   "beheerder": "PWN",
+   "startpunt": "Heemskerk, ingang Kraaiennest, Beverwijker Straatweg tussen Heemskerk en Castricum, bij de stoplichten bij de Patatoloog het duin in, en daarna direct rechtsaf. Bushalte Kruisberg.",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Een afwisselende wandeling, met gevarieerd bos, tuinbouwperceeltjes en hoogteverschillen",
+   "start": [
+    52.5218,
+    4.64628
+   ]
+  },
+  {
+   "id": 135,
+   "url": "https://www.natuurwegwijzer.nl/route/135/duinen-bij-heemskerk-kruisbergpad",
+   "naam": "Duinen bij Heemskerk - Kruisbergpad",
+   "regio": "Noord-Kennemerland",
+   "km": 4.5,
+   "beheerder": "PWN",
+   "startpunt": "Heemskerk, ingang Kraaiennest, Beverwijker Straatweg tussen Heemskerk en Castricum, bij de stoplichten bij de Patatoloog het duin in, en daarna direct rechtsaf. Bushalte Kruisberg.",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een gele driehoek",
+   "kenschets": "In dit duingebied wordt nog geoogst voor de maaltijd en de sier: een afwisselende wandeling door kleinschalig landschap",
+   "start": [
+    52.5218,
+    4.64628
+   ]
+  },
+  {
+   "id": 138,
+   "url": "https://www.natuurwegwijzer.nl/route/138/duinen-bij-heemskerk-om-de-blink",
+   "naam": "Duinen bij Heemskerk - Om de Blink",
+   "regio": "Noord-Kennemerland",
+   "km": 5.6,
+   "beheerder": "PWN",
+   "startpunt": "Heemskerk, ingang Oudendijk, ten westen van Heemskerk, aan het einde van de Oudendijk, bij natuurkampeerterrein de Berenweide",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "kenschets": "Wandelen door naald- en loofbos met een rijke ondergroei, waar bosvogels zich thuis voelen (en dat is te horen)",
+   "start": [
+    52.5127,
+    4.62941
+   ]
+  },
+  {
+   "id": 137,
+   "url": "https://www.natuurwegwijzer.nl/route/137/duinen-bij-heemskerk-van-de-eiken-en-de-beren",
+   "naam": "Duinen bij Heemskerk - Van de eiken en de beren",
+   "regio": "Noord-Kennemerland",
+   "km": 3.3,
+   "beheerder": "PWN",
+   "startpunt": "Heemskerk, ingang Oudendijk, ten westen van Heemskerk, aan het einde van de Oudendijk, bij natuurkampeerterrein de Berenweide",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Door berg en dal en uitbundig groeiend bos",
+   "start": [
+    52.5127,
+    4.6294
+   ]
+  },
+  {
+   "id": 247,
+   "url": "https://www.natuurwegwijzer.nl/route/247/duinen-bij-heemskerk-van-de-rellen-naar-de-vlotter",
+   "naam": "Duinen bij Heemskerk - Van de Rellen naar de Vlotter",
+   "regio": "Noord-Kennemerland",
+   "km": 15.1,
+   "beheerder": "PWN",
+   "startpunt": "-  Wijk aan Zee, ingang De Rellen, komende van Beverwijk vanaf de Verlengde Voorstraat rechtsaf het Boothuisplein in, aan het eind van de Meeuwenweg",
+   "parkeren": "Bij startpunten route",
+   "markering": "De route is gemarkeerd door paaltjes met een oranje driehoek",
+   "kenschets": "Van zeedorp naar binnenduin",
+   "start": [
+    52.5218,
+    4.64637
+   ]
+  },
+  {
+   "id": 140,
+   "url": "https://www.natuurwegwijzer.nl/route/140/duinen-bij-heemskerk-zeedorpenpad",
+   "naam": "Duinen bij Heemskerk - Zeedorpenpad",
+   "regio": "Noord-Kennemerland",
+   "km": 3.1,
+   "beheerder": "PWN",
+   "startpunt": "Wijk aan Zee, ingang De Rellen, komende van Beverwijk vanaf de Verlengde Voorstraat rechtsaf het Boothuisplein in, aan het eind van de Meeuwenweg",
+   "parkeren": "Bij startpunt route",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Waar de zoute zeewind het de begroeiing moeilijk maakt en de vogels zich thuisvoelen in de luwe valleien",
+   "start": [
+    52.4968,
+    4.5994
+   ]
+  },
+  {
+   "id": 54,
+   "url": "https://www.natuurwegwijzer.nl/route/54/een-rondje-schaapskooi",
+   "naam": "Een rondje schaapskooi",
+   "regio": "Gooi en Vechtstreek",
+   "km": 2.5,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Parkeerplaats bij restaurant De Tafelberg aan de Naarderweg in Blaricum.",
+   "parkeren": "parkeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": null,
+   "start": [
+    52.2757,
+    5.22706
+   ]
+  },
+  {
+   "id": 55,
+   "url": "https://www.natuurwegwijzer.nl/route/55/een-wandeling-over-de-blaricummer-eng",
+   "naam": "Een wandeling over de Blaricummer Eng",
+   "regio": "Gooi en Vechtstreek",
+   "km": 2.5,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "De parkeerplaats op de hoek van de Huizerweg en de Bergweg tegenover hotel-restaurant Bellevue in Blaricum (staat niet op kaartje). Vanaf daar loop je naar de Heemtuin waar de route van start gaat.",
+   "parkeren": "Ja, parkeerplaats op de hoek van de Huizerweg en de Bergweg tegenover hotel-restaurant Bellevue.",
+   "markering": null,
+   "kenschets": "Korte wandeling rondom de Gooise heemtuin door bossen en engen.",
+   "start": [
+    52.2808,
+    5.24691
+   ]
+  },
+  {
+   "id": 67,
+   "url": "https://www.natuurwegwijzer.nl/route/67/een-wandeltocht-door-de-parken-van-huizen",
+   "naam": "Een wandeltocht door de parken van Huizen",
+   "regio": "Gooi en Vechtstreek",
+   "km": 5,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "De ingang van de kinderboerderij in het stadspark aan de Randweg bij Huizen.",
+   "parkeren": "Parkeeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": "Wandeltocht door de diverse parken van Huizen, een gemeente die de natuur zo veel mogelijk haar gang laat gaan",
+   "start": [
+    52.2857,
+    5.25588
+   ]
+  },
+  {
+   "id": 225,
+   "url": "https://www.natuurwegwijzer.nl/route/225/forten-route",
+   "naam": "Forten route",
+   "regio": "Zuid-Kennemerland",
+   "km": 6,
+   "beheerder": "Recreatieschap Spaarnwoude",
+   "startpunt": "De route begint en eindigt in Spaarndam: bushalte Visserseinde, bij sluis Boezemkanaal (infopaneel).",
+   "parkeren": "Er zijn diverse parkeerplaatsen in Spaarnwoude.",
+   "markering": "De routemarkering is momenteel in constructie.",
+   "kenschets": "Wandelen langs forten en wallen",
+   "start": [
+    52.4095,
+    4.66701
+   ]
+  },
+  {
+   "id": 121,
+   "url": "https://www.natuurwegwijzer.nl/route/121/gelet-op-koningshof",
+   "naam": "Gelet op Koningshof",
+   "regio": "Zuid-Kennemerland",
+   "km": 5,
+   "beheerder": "Natuurmonumenten",
+   "startpunt": "Parkeerplaats Koningshof, aan het einde van oprijlaan achter wit toegangshek aan Duinlustweg",
+   "parkeren": "Parkeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": "Te voet kunt u genieten van het landschap en kennis nemen van de geschiedenis en de specifieke kenmerken van dit gebied.",
+   "start": [
+    52.3762,
+    4.58965
+   ]
+  },
+  {
+   "id": 147,
+   "url": "https://www.natuurwegwijzer.nl/route/147/gooilust",
+   "naam": "Gooilust",
+   "regio": "Gooi en Vechtstreek",
+   "km": 4,
+   "beheerder": "Natuurmonumenten",
+   "startpunt": null,
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Apenboom, zakdoekjesboom, kaukasusspar, parasolden, thuja en wintergroene eik. Op Gooilust kunt u het allemaal zien en nog wel honderd andere exotische en inlan",
+   "start": [
+    52.23,
+    5.12413
+   ]
+  },
+  {
+   "id": 21,
+   "url": "https://www.natuurwegwijzer.nl/route/21/goudriaan-route",
+   "naam": "Goudriaan route",
+   "regio": "Laag Holland",
+   "km": 9,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Goudriaanroute is circa 9 kilometer lang.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Wandelen langs sporen in het veenweidelandschap van Waterland-Oost.",
+   "start": [
+    52.3817,
+    5.00215
+   ]
+  },
+  {
+   "id": 64,
+   "url": "https://www.natuurwegwijzer.nl/route/64/groen-oases-hilversum-dorp",
+   "naam": "Groen-Oases Hilversum-Dorp",
+   "regio": "Gooi en Vechtstreek",
+   "km": 5,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "De Kerkbrink in Hilversum.",
+   "parkeren": "parkeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": "Een rondwandeling door de Oude Haven, het Corversbos, langs het Pinetum en de oudste boomrijke villawijk van Hilversum",
+   "start": [
+    52.224,
+    5.17136
+   ]
+  },
+  {
+   "id": 175,
+   "url": "https://www.natuurwegwijzer.nl/route/175/hanenplaswandeling",
+   "naam": "Hanenplaswandeling",
+   "regio": "Texel",
+   "km": 3,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Roggeslootweg, Texel.",
+   "parkeren": "Roggeslootweg.",
+   "markering": null,
+   "kenschets": "Een aantrekkelijke wandeling langs de Hanenplasduinen.",
+   "start": [
+    53.1493,
+    4.86226
+   ]
+  },
+  {
+   "id": 20,
+   "url": "https://www.natuurwegwijzer.nl/route/20/hekken-route",
+   "naam": "Hekken route",
+   "regio": "Laag Holland",
+   "km": 12,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Hekkenroute begint in Edam bij het busstation en eindigt in Ilpendam of omgekeerd.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Gevarieerde lijnwandeling over de ringdijk van de Purmer, waarvan de helft over een verharde weg plaatsvindt en de andere helft over een grasdijk.",
+   "start": [
+    52.5105,
+    5.04458
+   ]
+  },
+  {
+   "id": 174,
+   "url": "https://www.natuurwegwijzer.nl/route/174/het-geheim",
+   "naam": "Het Geheim",
+   "regio": "Texel",
+   "km": 3,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Jan Ayeslag, Texel.",
+   "parkeren": "Jan Ayeslag.",
+   "markering": "De route is gemarkeerd met blauwe paaltjes.",
+   "kenschets": "Wandeling door het droge deel van De Dennen, waar in 1898 begonnen is met de bosaanleg.",
+   "start": [
+    53.0428,
+    4.73324
+   ]
+  },
+  {
+   "id": 163,
+   "url": "https://www.natuurwegwijzer.nl/route/163/hilversums-wasmeer-en-omgeving",
+   "naam": "Hilversums Wasmeer en omgeving",
+   "regio": "Gooi en Vechtstreek",
+   "km": 3,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Het startpunt is aan het begin van de Lage Vuurscheweg te Hilversum, te bereiken via achtereenvolgens de Soestdijkerstraatweg en de Huydecopersweg.",
+   "parkeren": "Parkeergelegenheid aanwezig.",
+   "markering": "Route gemarkeerd door genummerde palen gele pijl.",
+   "kenschets": "Gelegen ten zuiden van Hilversum. Voert langs groot ven met uitzichtpunt en door bos.",
+   "start": [
+    52.2051,
+    5.19972
+   ]
+  },
+  {
+   "id": 16,
+   "url": "https://www.natuurwegwijzer.nl/route/16/hoge-dijk-route",
+   "naam": "Hoge Dijk route",
+   "regio": "Laag Holland",
+   "km": 13,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Hoge-Dijkroute start bij restaurant De Koggehoorn in Oosthuizen en eindigt bij de Museummolen Schermerhorn. U kunt de route natuurlijk ook in tegenovergestelde richting afleggen.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": "De route is gemarkeerd met blauwe stickers met de naam van de route en een pictogram erop. Ze zijn aangebracht op o.a. verkeerspalen, hekken en lantaarnpalen. Bij splitsingen en kruisingen vindt u de stickers aan het begin van de weg die u moet inslaan.",
+   "kenschets": "Een afwisselende tocht over de hoge grasdijk is plaatselijk verhard (fietspad of weg), maar het grootste deel loopt over het gras op de top van de dijk.",
+   "start": [
+    52.5749,
+    4.99809
+   ]
+  },
+  {
+   "id": 183,
+   "url": "https://www.natuurwegwijzer.nl/route/183/honderd-morgenroute",
+   "naam": "Honderd Morgenroute",
+   "regio": "Laag Holland",
+   "km": 7,
+   "beheerder": "Recreatieschap Het Twiske",
+   "startpunt": "Startpunt P19, maar ook mogelijk bij P16 of P9.",
+   "parkeren": "Voldoende parkeergelegenheid.",
+   "markering": null,
+   "kenschets": "De Honderd Morgenroute is zoveel pad als op één morgen gelopen kan worden, in een zeer rustig tempo…",
+   "start": [
+    52.4512,
+    4.90398
+   ]
+  },
+  {
+   "id": 165,
+   "url": "https://www.natuurwegwijzer.nl/route/165/hoorneboegse-heide-en-zwarte-berg",
+   "naam": "Hoorneboegse Heide en Zwarte Berg",
+   "regio": "Gooi en Vechtstreek",
+   "km": 6,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Startpunt op het dagrecreatieterrein De Zwarte Berg aan de Utrechtse Weg (ingang circa 800 meter voorbij de Noodweg, richting Hilversum).",
+   "parkeren": "Parkeergelegenheid aanwezig.",
+   "markering": "Route gemarkeerd door genummerde palen rode pijl.",
+   "kenschets": "Gelegen ten zuiden van Hilversum. Voert door bos en over heide. In een deel van het terrein dienen honden te zijn aangelijnd tijdens het broedseizoen (15 maart ",
+   "start": [
+    52.1897,
+    5.17437
+   ]
+  },
+  {
+   "id": 259,
+   "url": "https://www.natuurwegwijzer.nl/route/259/houtrakroute",
+   "naam": "Houtrakroute",
+   "regio": "Zuid-Kennemerland",
+   "km": 6,
+   "beheerder": "Recreatieschap Spaarnwoude",
+   "startpunt": "De route begint en eindigt in Halfweg bij de bushalte Suikerfabriek langs de A200.",
+   "parkeren": null,
+   "markering": "Markering; met de klok mee, met speciale stickers.",
+   "kenschets": "De Houtrakroute brengt u al lopend door een bomen- en waterrijk bospark in recreatiegebied Spaarnwoude.",
+   "start": null
+  },
+  {
+   "id": 154,
+   "url": "https://www.natuurwegwijzer.nl/route/154/ijzeren-veld-bikbergen-en-crailo",
+   "naam": "IJzeren Veld, Bikbergen en Crailo",
+   "regio": "Gooi en Vechtstreek",
+   "km": 7,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Startpunt op dagrecreatieterrein De Steen, gelegen aan de Crailoseweg te Huizen, naast revalidatiecentrum De Trappenberg.",
+   "parkeren": "Er is parkeergelegenheid aanwezig.",
+   "markering": "De route is gemarkeerd door genummerde palen met rode pijl.",
+   "kenschets": "Landgoedbossen ten oosten van Bussum. Met zware beuken, holle paden en open plekken met akkers.",
+   "start": [
+    52.281,
+    5.21332
+   ]
+  },
+  {
+   "id": 227,
+   "url": "https://www.natuurwegwijzer.nl/route/227/kadoelen-route",
+   "naam": "Kadoelen route",
+   "regio": "Laag Holland",
+   "km": 10,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Kadoelen route start in Amsterdam Noord bij de bushalte ter hoogte van Mc Donalds in de wijk Kadoelen.",
+   "parkeren": "Op de parkeerplaats bij Mc Donalds. Vanuit Amsterdam en Landsmeer is het startpunt goed bereikbaar met het openbaar vervoer.",
+   "markering": "De route is gemarkeerd met blauwe stickers met de naam van de route en een pictogram erop. Ze zijn aangebracht op o.a. verkeerspalen, hekken en lantaarnpalen.",
+   "kenschets": null,
+   "start": [
+    52.4163,
+    4.91251
+   ]
+  },
+  {
+   "id": 235,
+   "url": "https://www.natuurwegwijzer.nl/route/235/kennemerduinen-ingang-bleek-en-berg-groen",
+   "naam": "Kennemerduinen - Ingang Bleek en Berg (groen)",
+   "regio": "Zuid-Kennemerland",
+   "km": 6,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Bleek en Berg, langs de Bergweg, tussen Santpoort-Zuid en Bloemendaal",
+   "parkeren": "Bij startpunt route. Voor een overzicht van de parkeertarieven, ga naar www.pwn.nl.",
+   "markering": "Houten paaltjes met groene markering",
+   "kenschets": "Wandeling langs de Oosterplas en over het Grote vlak",
+   "start": [
+    52.4173,
+    4.61511
+   ]
+  },
+  {
+   "id": 236,
+   "url": "https://www.natuurwegwijzer.nl/route/236/kennemerduinen-ingang-bleek-en-bergparnassia-rood",
+   "naam": "Kennemerduinen - Ingang Bleek en Berg/Parnassia (rood)",
+   "regio": "Zuid-Kennemerland",
+   "km": 11.5,
+   "beheerder": "PWN",
+   "startpunt": "-  Ingang Bleek en Berg, langs de Bergweg, tussen Santpoort-Zuid en Bloemendaal",
+   "parkeren": "Bij startpunten route. Voor een overzicht van de parkeertarieven, ga naar www.pwn.nl.",
+   "markering": "Houten paaltjes met rode markering",
+   "kenschets": "Wandelen van binnenduinrand naar zeereep en weer terug",
+   "start": [
+    52.4173,
+    4.61511
+   ]
+  },
+  {
+   "id": 222,
+   "url": "https://www.natuurwegwijzer.nl/route/222/kennemerduinen-ingang-koevlak-groen",
+   "naam": "Kennemerduinen - Ingang Koevlak (groen)",
+   "regio": "Zuid-Kennemerland",
+   "km": 3.5,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Koevlak, langs de Zeeweg van Overveen naar Bloemendaal aan Zee",
+   "parkeren": "Bij startpunt route. Voor een overzicht van de parkeertarieven, ga naar www.pwn.nl.",
+   "markering": "De route is voorzien van houten paaltjes met een groene markering",
+   "kenschets": "Via speelvijver ’t Wed naar uitzichtpunt Konijnenberg en terug door het Rietvlak",
+   "start": [
+    52.3948,
+    4.59391
+   ]
+  },
+  {
+   "id": 224,
+   "url": "https://www.natuurwegwijzer.nl/route/224/kennemerduinen-ingang-koevlakbleek-en-berg-geel",
+   "naam": "Kennemerduinen - Ingang Koevlak/Bleek en Berg (geel)",
+   "regio": "Zuid-Kennemerland",
+   "km": 9.5,
+   "beheerder": "PWN",
+   "startpunt": "-  Ingang Koevlak, langs de Zeeweg van Overveen naar Bloemendaal aan Zee",
+   "parkeren": "Bij startpunten route. Voor een overzicht van de parkeertarieven, ga naar www.pwn.nl.",
+   "markering": "De route is voorzien van houten paaltjes met gele markering",
+   "kenschets": "Wandeling vanaf de binnenduinrand door duinstruweel en duinbos",
+   "start": [
+    52.4165,
+    4.61526
+   ]
+  },
+  {
+   "id": 223,
+   "url": "https://www.natuurwegwijzer.nl/route/223/kennemerduinen-ingang-koevlakparnassia-blauw",
+   "naam": "Kennemerduinen - Ingang Koevlak/Parnassia (blauw)",
+   "regio": "Zuid-Kennemerland",
+   "km": 9,
+   "beheerder": "PWN",
+   "startpunt": "-  Ingang Koevlak, langs de Zeeweg van Overveen naar Bloemendaal aan Zee",
+   "parkeren": "Bij startpunten route. Voor een overzicht van de parkeertarieven, ga naar www.pwn.nl.",
+   "markering": "De route is voorzien van houten paaltjes met blauwe markering",
+   "kenschets": "Wandeling door de Kennemerduinen van binnenduinrand tot de zee",
+   "start": [
+    52.3948,
+    4.59391
+   ]
+  },
+  {
+   "id": 237,
+   "url": "https://www.natuurwegwijzer.nl/route/237/kennemerduinen-ingang-parnassia-groen",
+   "naam": "Kennemerduinen - Ingang Parnassia (groen)",
+   "regio": "Zuid-Kennemerland",
+   "km": 4,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Parnassia, vanaf de kop van de Zeeweg in Bloemendaal aan Zee rechtsaf 1,5 km naar het noorden. Bij het infopaneel.",
+   "parkeren": "Bij startpunt route. Voor een overzicht van de parkeertarieven, ga naar www.pwn.nl.",
+   "markering": "Houten paaltjes met groene markering",
+   "kenschets": "Via de Bruid van Haarlem en het Vogelmeer, langs de speelweide Hazenwei",
+   "start": [
+    52.418,
+    4.55416
+   ]
+  },
+  {
+   "id": 23,
+   "url": "https://www.natuurwegwijzer.nl/route/23/kijk-over-kogen",
+   "naam": "Kijk over Kogen",
+   "regio": "Laag Holland",
+   "km": 10,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Kijk over Kogenroute begint en eindigt bij de parkeerplaats in Oosthuizen.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Rondwandeling over de dijken rond de Kleine Koog, de Groote Koog en de Rietkoog.",
+   "start": [
+    52.575,
+    4.99782
+   ]
+  },
+  {
+   "id": 284,
+   "url": "https://www.natuurwegwijzer.nl/route/284/klaas-hoorn-en-kijfpolderroute",
+   "naam": "Klaas Hoorn en Kijfpolderroute",
+   "regio": "Noord-Kennemerland",
+   "km": 3,
+   "beheerder": "Recreatieschap Alkmaarder- en Uitgeestermeer",
+   "startpunt": "De route begint en eindigt o.a. bij het recreatieterrein De Hoorne",
+   "parkeren": "Diverse parkeerterreinen (gratis)",
+   "markering": "Alleen het wandelpad is gemarkeerd m.b.v. vierkante paaltjes en rood witte strepen eromheen.",
+   "kenschets": "Wandelen langs het Alkmaarder- en Uitgeestermeer, door en langs het natuurgebied van de Klaas Hoorn- en Kijfpolder en recreatieterrein De Hoorne.",
+   "start": null
+  },
+  {
+   "id": 143,
+   "url": "https://www.natuurwegwijzer.nl/route/143/koningshof",
+   "naam": "Koningshof",
+   "regio": "Zuid-Kennemerland",
+   "km": 3.5,
+   "beheerder": "Natuurmonumenten",
+   "startpunt": null,
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Open duin en besloten bos. De afwisseling is frappant op dit Natuurmonument. Overal ritselt het. Een hagedis op het losse zand, een vos tussen het kreupelhout e",
+   "start": [
+    52.3747,
+    4.58917
+   ]
+  },
+  {
+   "id": 238,
+   "url": "https://www.natuurwegwijzer.nl/route/238/kraansvlak-voetspoor-geel",
+   "naam": "Kraansvlak - Voetspoor (geel)",
+   "regio": "Zuid-Kennemerland",
+   "km": 3,
+   "beheerder": "PWN",
+   "startpunt": "- Ingang Noordduinen (Zandvoort) of ingang Duinpieperpad (Kop van Bloemendaal)",
+   "parkeren": "Parkeerterrein Boulevard (parkeertarief gemeente Zandvoort).",
+   "markering": "Houten paaltjes met gele markering",
+   "kenschets": "Een ruige duinwandeling in Kraansvlak dwars door het leefgebied van de wisenten.",
+   "start": [
+    52.3783,
+    4.55982
+   ]
+  },
+  {
+   "id": 171,
+   "url": "https://www.natuurwegwijzer.nl/route/171/krimboswandeling",
+   "naam": "Krimboswandeling",
+   "regio": "Texel",
+   "km": 3,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Roggeslootweg, Texel",
+   "parkeren": "Roggeslootweg",
+   "markering": "De route is gemarkeerd met blauwe paaltjes.",
+   "kenschets": "Een wandeling door het jonge Krimbos.",
+   "start": [
+    53.1493,
+    4.86226
+   ]
+  },
+  {
+   "id": 178,
+   "url": "https://www.natuurwegwijzer.nl/route/178/kwelroute",
+   "naam": "Kwelroute",
+   "regio": "Noordkop",
+   "km": 3,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Parkeerplaats Dijkgatbos of ingang Noorderdijkweg.",
+   "parkeren": "Parkeerplaats Dijkgatbos of ingang Noorderdijkweg langs de weg.",
+   "markering": "De route is gemarkeerd met blauwe paaltjes.",
+   "kenschets": "Invloeden van brak kwelwater.",
+   "start": [
+    52.8887,
+    5.06893
+   ]
+  },
+  {
+   "id": 229,
+   "url": "https://www.natuurwegwijzer.nl/route/229/laarzenpad-route",
+   "naam": "Laarzenpad route",
+   "regio": "Laag Holland",
+   "km": 10,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Laarzenpad route start bij de bushalte op de N247 in Broek in Waterland.",
+   "parkeren": "In het centrum van Broek in Waterland is parkeergelegenheid. Vanuit Amsterdam en Hoorn is het startpunt goed bereikbaar met het openbaar vervoer.",
+   "markering": "De route is gemarkeerd met blauwe stickers met de naam van de route en een pictogram erop. Ze zijn aangebracht op o.a. verkeerspalen, hekken en lantaarnpalen. Bij splitsingen en kruisingen vindt u de stickers aan het begin van de weg die u moet inslaan. De alternatieve mogelijkheden zijn aangegeven met gele stickers. Stickers met een rood kruis staan bij wegen die u niet moet inslaan. Indien u een sticker met een ’í’ tegenkomt, staat er informatie in de folder.",
+   "kenschets": "Wandelen door weelderig Waterland",
+   "start": [
+    52.434,
+    4.99833
+   ]
+  },
+  {
+   "id": 59,
+   "url": "https://www.natuurwegwijzer.nl/route/59/landgoed-de-beek-van-harsige-geuren-en-diepgroene-kleuren",
+   "naam": "Landgoed De Beek- Van harsige geuren en diepgroene kleuren",
+   "regio": "Gooi en Vechtstreek",
+   "km": 5,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Oud Blaricummerweg in de zuidoosthoek van Naarden, bij de toegang tot het landgoed.",
+   "parkeren": "parkeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": "Wandeling door een zeer fraai, vogelrijk landschapspark van een oud landgoed in de Engelse landschapsstijl aangelegd.",
+   "start": [
+    52.2843,
+    5.18573
+   ]
+  },
+  {
+   "id": 107,
+   "url": "https://www.natuurwegwijzer.nl/route/107/landgoed-elswout-8211-blauwe-route",
+   "naam": "Landgoed Elswout &#8211; blauwe route",
+   "regio": "Zuid-Kennemerland",
+   "km": 3,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Poortgebouw Elswoutslaan 12a Overveen",
+   "parkeren": "Links van het poortgebouw is een kleine parkeerplaats (100) voor motorvoertuigen en (brom)fietsen.",
+   "markering": "De route is gemarkeerd met blauwe paaltjes.",
+   "kenschets": "Door het hart van landgoed Elswout; een wandeling langs vierhonderd jaar oude gebouwen, door prachtige beukenbossen en mooie waterpartijen.",
+   "start": [
+    52.3771,
+    4.59941
+   ]
+  },
+  {
+   "id": 108,
+   "url": "https://www.natuurwegwijzer.nl/route/108/landgoed-elswout-8211-rode-route",
+   "naam": "Landgoed Elswout &#8211; rode route",
+   "regio": "Zuid-Kennemerland",
+   "km": 4,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": null,
+   "parkeren": "Links van het poortgebouw is een kleine parkeerplaats (100) voor motorvoertuigen en (brom)fietsen.",
+   "markering": "De route is gemarkeerd met rode paaltjes.",
+   "kenschets": null,
+   "start": [
+    52.3771,
+    4.59941
+   ]
+  },
+  {
+   "id": 260,
+   "url": "https://www.natuurwegwijzer.nl/route/260/lievelden-route",
+   "naam": "Lievelden route",
+   "regio": "Zuid-Kennemerland",
+   "km": 11,
+   "beheerder": "Recreatieschap Spaarnwoude",
+   "startpunt": "De Lieveldenroute begint en eindigt in Spaarndam bij bushalte Visserseinde.",
+   "parkeren": "Er zijn diverse parkeerplaatsen in Spaarnwoude",
+   "markering": "De route is gemarkeerd met stickers.",
+   "kenschets": "Een rondwandeling in het recreatiegebied Spaarnwoude vanuit het oude waterdorp Spaarndam dor veenweidegebied en oeverlanden.",
+   "start": null
+  },
+  {
+   "id": 253,
+   "url": "https://www.natuurwegwijzer.nl/route/253/maer-of-korendijkroute",
+   "naam": "Maer- of Korendijkroute",
+   "regio": "Noord-Kennemerland",
+   "km": 8,
+   "beheerder": null,
+   "startpunt": "Station Castricum",
+   "parkeren": "In de buurt van het station",
+   "markering": null,
+   "kenschets": "Een route langs de historische dijk die in de tweede helft van de 12e eeuw werd opgeworpen.",
+   "start": null
+  },
+  {
+   "id": 185,
+   "url": "https://www.natuurwegwijzer.nl/route/185/marsenroute",
+   "naam": "Marsenroute",
+   "regio": "Laag Holland",
+   "km": 8,
+   "beheerder": "Recreatieschap Het Twiske",
+   "startpunt": "Startpunt P1, maar ook te beginnen bij P19",
+   "parkeren": "Voldoende  parkeergelegenheid",
+   "markering": null,
+   "kenschets": "Een wandeling door boerenland, maar ook over een groene heuvel en langs ruige weiden, een oude sluis en dijkdoorbraakjes.",
+   "start": [
+    52.4387,
+    4.90756
+   ]
+  },
+  {
+   "id": 82,
+   "url": "https://www.natuurwegwijzer.nl/route/82/menningweerwandeling",
+   "naam": "Menningweerwandeling",
+   "regio": "Laag Holland",
+   "km": 10,
+   "beheerder": null,
+   "startpunt": "Oude Raadhuis van Grootschermer",
+   "parkeren": "Parkeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": "Grasdijken, ringvaarten en dwars door de weilanden.",
+   "start": [
+    52.5821,
+    4.84839
+   ]
+  },
+  {
+   "id": 110,
+   "url": "https://www.natuurwegwijzer.nl/route/110/middenduin-kamperberg",
+   "naam": "Middenduin – Kamperberg",
+   "regio": "Zuid-Kennemerland",
+   "km": 4,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Ingang Middenduin/Duinlustweg in Overveen",
+   "parkeren": "Bij deze Ingang is een kleine parkeergelegenheid voor (brom)fietsen en auto’s.",
+   "markering": "De route is gemarkeerd met rode paaltjes",
+   "kenschets": "Middenduin, rijke historie en boeiende natuur.",
+   "start": [
+    52.3855,
+    4.5991
+   ]
+  },
+  {
+   "id": 109,
+   "url": "https://www.natuurwegwijzer.nl/route/109/middenduin-8211-hoge-duin",
+   "naam": "Middenduin &#8211; Hoge Duin",
+   "regio": "Zuid-Kennemerland",
+   "km": 3,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Ingang Middenduin/Duinlustweg in Overveen",
+   "parkeren": "Bij deze ingang is een kleine parkeergelegenheid voor (brom)fietsen en auto&#8217;s.",
+   "markering": "De route is gemarkeerd met blauwe paaltjes.",
+   "kenschets": "Middenduin, rijke historie en boeiende natuur.",
+   "start": [
+    52.3855,
+    4.5991
+   ]
+  },
+  {
+   "id": 29,
+   "url": "https://www.natuurwegwijzer.nl/route/29/molen-route",
+   "naam": "Molen Route",
+   "regio": "Laag Holland",
+   "km": 8.5,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De molenroute kan gestart worden achter het zaans Museum. Doorsteek Schanszichtpad.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Een rondwandeling langs Zaanse gevels, molenwieken en uitgestrekte polders.",
+   "start": [
+    52.4732,
+    4.81676
    ]
   },
   {
@@ -462,9 +1645,1099 @@
    "startpunt": "Adelbertusakker, Oude Schulpweg 18, aan de westkant van Egmond-Binnen. Parkeren op PWN parkeerplaats naast restaurant Anno Nu.",
    "parkeren": "Parkeren op parkeerterrein bij restaurant Anno Nu.",
    "markering": "De route is gemarkeerd met rood-gele pijlen.",
+   "kenschets": "Adelbertus die samen met Willibrordus de Friese bevolking kwam bekeren, was een geliefd man. Er werden hem grote wonderen toegeschreven en hij kon rekenen op ee",
    "start": [
     52.5946,
     4.66319
+   ]
+  },
+  {
+   "id": 153,
+   "url": "https://www.natuurwegwijzer.nl/route/153/naarder-eng-gooimeerkust",
+   "naam": "Naarder Eng (Gooimeerkust)",
+   "regio": "Gooi en Vechtstreek",
+   "km": 5,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Startpunt op parkeerterrein Nimmerdor, te bereiken via achtereenvolgens Naarderstraat en Driftweg te Huizen en dan Fazantlaan.",
+   "parkeren": "Er is parkeergelegenheid aanwezig.",
+   "markering": "Route gemarkeerd door genummerde palen met rode pijl.",
+   "kenschets": "Een wandeling door een oud akkergebied met eikenspaartelgenbossen en naaldbossen. Gelegen aan de Gooimeerkust waar ooit Oud Naarden lag tussen Huizen en de huid",
+   "start": [
+    52.3054,
+    5.2155
+   ]
+  },
+  {
+   "id": 151,
+   "url": "https://www.natuurwegwijzer.nl/route/151/natuurpad-alloo",
+   "naam": "Natuurpad Alloo",
+   "regio": "Texel",
+   "km": 5,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "EcoMare Ruyslaan 92,",
+   "parkeren": "bij het startpunt",
+   "markering": "De route is gemarkeerd met tekstborden.",
+   "kenschets": "Natuurpad in Nationaal Park Duinen van Texel, ook geschikt voor mensen met visuele of fysieke beperkingen.",
+   "start": [
+    53.0836,
+    4.75248
+   ]
+  },
+  {
+   "id": 173,
+   "url": "https://www.natuurwegwijzer.nl/route/173/natuurpad-de-weelen",
+   "naam": "Natuurpad De Weelen",
+   "regio": "West-Friesland",
+   "km": 4,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Veilingweg of kruising grootslagweg/esdoornlaan.",
+   "parkeren": "Wegberm aldaar.",
+   "markering": "De route is gemarkeerd met houten paaltjes met gele stip en pijl.",
+   "kenschets": "Deze wandeling is een echte, onverwachte verrassing.",
+   "start": [
+    52.7168,
+    5.24913
+   ]
+  },
+  {
+   "id": 169,
+   "url": "https://www.natuurwegwijzer.nl/route/169/natuurroute",
+   "naam": "Natuurroute",
+   "regio": "Noordkop",
+   "km": 6,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Kruising Oosterkwelweg/Sluitgatweg of parkeerplaats in het Robbenoordbos",
+   "parkeren": "Parkeerterrein Robbenoorbos of langs de kant van de weg.",
+   "markering": "De route is gemarkeerd met gele paaltjes",
+   "kenschets": "Ontdek het mooiste en grootste bos in de kop van Noord Holland.",
+   "start": [
+    52.908,
+    5.04636
+   ]
+  },
+  {
+   "id": 122,
+   "url": "https://www.natuurwegwijzer.nl/route/122/natuurwandeling-laan-walcheren-rentmeesterlaan",
+   "naam": "Natuurwandeling Laan Walcheren / Rentmeesterlaan",
+   "regio": "Amstelland en Meerlanden",
+   "km": 2,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Hoek Rembrandtlaan/Laan van Walcheren in Amstelveen",
+   "parkeren": "Ja",
+   "markering": null,
+   "kenschets": "Een wat oudere wijk in een voormalige veenpolder met mooie bomen en struiken in de tuinen en langs de wegen en het water.",
+   "start": [
+    52.3133,
+    4.8629
+   ]
+  },
+  {
+   "id": 142,
+   "url": "https://www.natuurwegwijzer.nl/route/142/nijenburg",
+   "naam": "Nijenburg",
+   "regio": "Noord-Kennemerland",
+   "km": 5,
+   "beheerder": "Natuurmonumenten",
+   "startpunt": null,
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Altijd een verademing dit landgoedbos. Natuurlijk in het voorjaar met pril groen, speenkruid en nachtegalengefluit. De zware geur van kamperfoelie in de zomer. ",
+   "start": [
+    52.6105,
+    4.70701
+   ]
+  },
+  {
+   "id": 270,
+   "url": "https://www.natuurwegwijzer.nl/route/270/noord-holland-pad-s-graveland-huizen",
+   "naam": "Noord-Holland pad: 's Graveland - Huizen",
+   "regio": "Gooi en Vechtstreek",
+   "km": 14,
+   "beheerder": null,
+   "startpunt": "De route start bij Bezoekerscentrum Boekensteyn van Natuurmonumenten; Noordeinde 54b, 1243 JJ 's Graveland. Daar vindt u ook het informatiepaneel over deze etappe. Er is een parkeerplaats bij het bezoekerscentrum.",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Via de Gooise stuwwal en het Spanderwoud over de &#8216;natuurbrug&#8217; Zanderij Crailoo en de Tafelbergheide wandelt u richting de haven van Huizen.",
+   "start": [
+    52.2516,
+    5.12318
+   ]
+  },
+  {
+   "id": 269,
+   "url": "https://www.natuurwegwijzer.nl/route/269/noord-holland-pad-abcoude-s-graveland",
+   "naam": "Noord-Holland pad: Abcoude - 's Graveland",
+   "regio": "Amstelland en Meerlanden",
+   "km": 21,
+   "beheerder": null,
+   "startpunt": "Abcoude",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Een tocht via de westoever van de Angstel richting Baambrugge en dan via Loenersloot en Vreeland naar &#8216;s Graveland. Onderweg genieten van het aloude rivie",
+   "start": [
+    52.263,
+    4.97227
+   ]
+  },
+  {
+   "id": 272,
+   "url": "https://www.natuurwegwijzer.nl/route/272/noord-holland-pad-de-waal-8211-den-helder",
+   "naam": "Noord-Holland pad: De Waal &#8211; Den Helder",
+   "regio": "Noordkop",
+   "km": 16,
+   "beheerder": null,
+   "startpunt": "Deze etappe begint op oostpunt van Hogereind, in plantsoentje &#8211; bij rotonde en bushalte lijn 29 vanaf Veerhaven &#8216;t Horntje of De Cocksdorp.",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Een slingerend traject over de zuidwestkant van het eiland richting Veerhaven &#8216;t Horntje met als uitsmijter in Den Helder nog een tochtje over de terreine",
+   "start": [
+    53.072,
+    4.82525
+   ]
+  },
+  {
+   "id": 273,
+   "url": "https://www.natuurwegwijzer.nl/route/273/noord-holland-pad-den-helder-julianadorp",
+   "naam": "Noord-Holland pad: Den Helder - Julianadorp",
+   "regio": "Noordkop",
+   "km": 15,
+   "beheerder": null,
+   "startpunt": "De route begint bij het infopaneel naast de noorduitgang van trein- en busstation Den Helder, in het hart van de &#8216;Stad binnen de linie&#8217;. Het VVV-kantoor ligt aan de andere kant van het naburige Julianaplein: daar kunt u toeristische info krijgen.",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Het eerste deel van deze vrij korte etappe voert door het stads-, forten en nollenlandschap van Den Helder. Het tweede deel gaat via de groene zuidrand van de s",
+   "start": [
+    52.9578,
+    4.76029
+   ]
+  },
+  {
+   "id": 262,
+   "url": "https://www.natuurwegwijzer.nl/route/262/noord-holland-pad-den-oever-kolhorn",
+   "naam": "Noord-Holland pad: Den Oever - Kolhorn",
+   "regio": "Noordkop",
+   "km": 28,
+   "beheerder": null,
+   "startpunt": "Starten bij de Poort van Holland",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Deze wandeling is een verkenning van het vroegere, ganzenrijke eiland Wieringen en zijn bochtige zeedijken. Gevolgd door een doorsteek over rechte kanaal- en po",
+   "start": [
+    52.9303,
+    5.0311
+   ]
+  },
+  {
+   "id": 265,
+   "url": "https://www.natuurwegwijzer.nl/route/265/noord-holland-pad-driehuizen-krommenie",
+   "naam": "Noord-Holland pad: Driehuizen - Krommenie",
+   "regio": "Laag Holland",
+   "km": 22,
+   "beheerder": null,
+   "startpunt": "Driehuizen",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "De wandeling gaat eerst door de Schermer, dan met het pontje over het Noordhollandschkanaal naar Akersloot. Speciaal voor deze route zijn doodlopende voetpaden ",
+   "start": [
+    52.5786,
+    4.8068
+   ]
+  },
+  {
+   "id": 267,
+   "url": "https://www.natuurwegwijzer.nl/route/267/noord-holland-pad-halfweg-ouderkerk-aan-de-amstel",
+   "naam": "Noord-Holland pad: Halfweg - Ouderkerk aan de Amstel",
+   "regio": "Amsterdam",
+   "km": 22,
+   "beheerder": null,
+   "startpunt": "Halfweg",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "De route loopt via de groene randen van het pas aangelegde Lutkemeerpark en de stadsdelen Osdorp & Slotervaart.",
+   "start": [
+    52.3842,
+    4.75033
+   ]
+  },
+  {
+   "id": 274,
+   "url": "https://www.natuurwegwijzer.nl/route/274/noord-holland-pad-julianadorp-kolhorn",
+   "naam": "Noord-Holland pad: Julianadorp - Kolhorn",
+   "regio": "Noordkop",
+   "km": 22,
+   "beheerder": null,
+   "startpunt": "Noorderhaven, parkdorp",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Een dagwandeling door open bollen-, polder en dijkenland, die aansluit op de route vanuit Wieringen. U start in het parkdorpje Noorderhaven en gaat via de 19e-e",
+   "start": [
+    52.8841,
+    4.75003
+   ]
+  },
+  {
+   "id": 263,
+   "url": "https://www.natuurwegwijzer.nl/route/263/noord-holland-pad-kolhorn-obdam",
+   "naam": "Noord-Holland pad: Kolhorn - Obdam",
+   "regio": "West-Friesland",
+   "km": 21,
+   "beheerder": null,
+   "startpunt": "Kolhorn:",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Een afwisselende route door de binnenlanden van Westfriesland. Vanaf Kolhorn en zijn Westfriese Omringdijk naar het lintdorp Obdam over deels onverharde kaden e",
+   "start": [
+    52.7947,
+    4.89034
+   ]
+  },
+  {
+   "id": 266,
+   "url": "https://www.natuurwegwijzer.nl/route/266/noord-holland-pad-krommenie-halfweg",
+   "naam": "Noord-Holland pad: Krommenie - Halfweg",
+   "regio": "Laag Holland",
+   "km": 25,
+   "beheerder": null,
+   "startpunt": "Krommenie",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Vanaf fort Veldhuis loopt de route onderlangs de dijk. We kunnen hier over struinpaden van Landschap Noord-Holland lopen, binnen- of buitendijks. Via een fietsp",
+   "start": [
+    52.4947,
+    4.75451
+   ]
+  },
+  {
+   "id": 264,
+   "url": "https://www.natuurwegwijzer.nl/route/264/noord-holland-pad-obdam-driehuizen",
+   "naam": "Noord-Holland pad: Obdam - Driehuizen",
+   "regio": "Laag Holland",
+   "km": 19,
+   "beheerder": null,
+   "startpunt": "Obdam; startpunt etappe 3",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Dit gedeelte van het Noord-Holland pad gaat langs de slingerende sloten en strakke vaarten, over oude kerkepaden en dwars door veenweiden. Het zo kenmerkende la",
+   "start": [
+    52.6782,
+    4.90934
+   ]
+  },
+  {
+   "id": 268,
+   "url": "https://www.natuurwegwijzer.nl/route/268/noord-holland-pad-ouderkerk-aan-de-amstel-abcoude",
+   "naam": "Noord-Holland pad: Ouderkerk aan de Amstel - Abcoude",
+   "regio": "Amstelland en Meerlanden",
+   "km": 24,
+   "beheerder": null,
+   "startpunt": "Ouderkerk aan de Amstel",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Vanaf Speelboerderij Elsenhove ten zuiden van Amstelveen voert de tocht via onder andere de Bovenkerkerpolder, langs de Amstel en Waver richting Abcoude. Een to",
+   "start": [
+    52.297,
+    4.88933
+   ]
+  },
+  {
+   "id": 271,
+   "url": "https://www.natuurwegwijzer.nl/route/271/noord-holland-pad-texel",
+   "naam": "Noord-Holland pad: Texel",
+   "regio": "Texel",
+   "km": 16,
+   "beheerder": null,
+   "startpunt": "Deze tiende etappe begint aan eind van Eierlandse Zeedijk, op asfaltwegje De Volharding bij strandpaal 33 (paviljoen) en  bushalte Reddingboot van lijn 29.",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": null,
+   "start": [
+    53.1744,
+    4.86433
+   ]
+  },
+  {
+   "id": 234,
+   "url": "https://www.natuurwegwijzer.nl/route/234/oosterbroek-route",
+   "naam": "Oosterbroek route",
+   "regio": "Amsterdam",
+   "km": 8,
+   "beheerder": "Recreatieschap Spaarnwoude",
+   "startpunt": "Deze rondwandeling kan op meerdere punten bij bushaltes en/of parkeergelegenheid worden gestart: zie kaart.",
+   "parkeren": null,
+   "markering": "De routemarkering is momenteel in constructie.",
+   "kenschets": "\"wandelen over oud en nieuw land\"",
+   "start": [
+    52.4444,
+    4.68776
+   ]
+  },
+  {
+   "id": 71,
+   "url": "https://www.natuurwegwijzer.nl/route/71/oppad-kromme-rade",
+   "naam": "Oppad-Kromme Rade",
+   "regio": "Gooi en Vechtstreek",
+   "km": 9,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "De kruising Moleneind / Vreelandse weg in Kortenhoef.",
+   "parkeren": "Vanuit Hilversum gaat u bij de tweede brug over het Hilversums Kanaal (Kanaalbrug) linksaf. U komt op de parallelweg terecht (De Zuwe) waar u uw fiets of auto kunt achterlaten. Er is ook een bushalte van lijn 139 (Hilversum, Station NS / Weesp, station NS), uitstappen bij halte Kanaalbrug.",
+   "markering": null,
+   "kenschets": null,
+   "start": [
+    52.2157,
+    5.10553
+   ]
+  },
+  {
+   "id": 26,
+   "url": "https://www.natuurwegwijzer.nl/route/26/paling-route",
+   "naam": "Paling route",
+   "regio": "Laag Holland",
+   "km": 14,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Palingroute start bij Parkeerplaats Pieterman in Volendam.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen",
+   "markering": null,
+   "kenschets": "Een afwisselende rondwandeling langs de randen van de oude veenpolder Katwoude.",
+   "start": [
+    52.491,
+    5.06505
+   ]
+  },
+  {
+   "id": 181,
+   "url": "https://www.natuurwegwijzer.nl/route/181/ploegelandenwandeling",
+   "naam": "Ploegelandenwandeling",
+   "regio": "Texel",
+   "km": 3,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Monnikenweg, Texel.",
+   "parkeren": "Monnikenweg.",
+   "markering": "De route is gemarkeerd door blauwe bordjes.",
+   "kenschets": "Door de beboste mientgronden, langs een restantje van deze heidevelden en een natuurontwikkelingsgebied.",
+   "start": [
+    53.0664,
+    4.74796
+   ]
+  },
+  {
+   "id": 115,
+   "url": "https://www.natuurwegwijzer.nl/route/115/purmerbos-onverharde-route",
+   "naam": "Purmerbos - onverharde route",
+   "regio": "Laag Holland",
+   "km": 4,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "De route begint bij de hoofdingang aan het einde van de IJsselmeerlaan.",
+   "parkeren": "Nabij de Sportvelden Wherevogels is parkeergelegenheid.",
+   "markering": "De route is gemarkeerd met gele paaltjes.",
+   "kenschets": "Struinen door het Purmerbos.",
+   "start": [
+    52.494,
+    4.98357
+   ]
+  },
+  {
+   "id": 116,
+   "url": "https://www.natuurwegwijzer.nl/route/116/purmerbos-verharde-route",
+   "naam": "Purmerbos - verharde route",
+   "regio": "Laag Holland",
+   "km": 4,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "De route begint bij de hoofdingang aan het einde van de IJsselmeerlaan.",
+   "parkeren": "Nabij de Sportvelden Wherevogels is parkeergelegenheid.",
+   "markering": "De route is gemarkeerd met blauwe paaltjes.",
+   "kenschets": "Genieten van het Purmerbos voor iedereen.",
+   "start": [
+    52.4921,
+    4.98141
+   ]
+  },
+  {
+   "id": 184,
+   "url": "https://www.natuurwegwijzer.nl/route/184/roemerroute",
+   "naam": "Roemerroute",
+   "regio": "Laag Holland",
+   "km": 3.5,
+   "beheerder": "Recreatieschap Het Twiske",
+   "startpunt": "Startpunt bezoekerscentrum. Ook te beginnen bij P15.",
+   "parkeren": "Voldoende  parkeergelegenheden.",
+   "markering": null,
+   "kenschets": "Een ommetje dat u door een vrij open begrazingsgebied, een dicht bos, langs een plas en strand leidt.",
+   "start": [
+    52.4477,
+    4.88343
+   ]
+  },
+  {
+   "id": 145,
+   "url": "https://www.natuurwegwijzer.nl/route/145/rondje-naardermeer",
+   "naam": "Rondje Naardermeer",
+   "regio": "Gooi en Vechtstreek",
+   "km": 19,
+   "beheerder": null,
+   "startpunt": null,
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Met de laarzen aan ploeteren rond het oudste Natuurmonument van Nederland. Langs weilanden, molens, sloten, moerasbosjes, riet en het uitgestrekte meer. Een oas",
+   "start": [
+    52.2936,
+    5.14373
+   ]
+  },
+  {
+   "id": 261,
+   "url": "https://www.natuurwegwijzer.nl/route/261/rondje-veerplas",
+   "naam": "Rondje Veerplas",
+   "regio": "Zuid-Kennemerland",
+   "km": 6,
+   "beheerder": "Recreatieschap Spaarnwoude",
+   "startpunt": "Het rondje Veerplas begint en eindigt op NS-station Haarlem-Spaarnwoude",
+   "parkeren": null,
+   "markering": "Met speciale stickers met de klok mee",
+   "kenschets": "Een ommetje vanaf het NS-station Haarlem-Spaarnwoude langs betrekkelijk recente fenomenen aan de oostelijke stadsrand van Haarlem.",
+   "start": null
+  },
+  {
+   "id": 70,
+   "url": "https://www.natuurwegwijzer.nl/route/70/rondwandeling-vanuit-theehuis-t-bluk",
+   "naam": "Rondwandeling vanuit Theehuis ´t Bluk",
+   "regio": "Gooi en Vechtstreek",
+   "km": 4,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Theehuis ´t Bluk",
+   "parkeren": "Parkeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": "Korte wandeling over de Zuiderheide langs zandverstuiving en grafheuvels",
+   "start": [
+    52.2343,
+    5.21652
+   ]
+  },
+  {
+   "id": 252,
+   "url": "https://www.natuurwegwijzer.nl/route/252/schoonwatervallei-blauwe-route",
+   "naam": "Schoonwatervallei - Blauwe route",
+   "regio": "Noord-Kennemerland",
+   "km": 3,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Bakkum-Noord, parkeerterrein Noorderstraat, aan de Herenweg tussen Bakkum-Noord en Egmond-Binnen.",
+   "parkeren": "Bij het startpunt van de route",
+   "markering": "De route is gemarkeerd door paaltjes met een blauwe driehoek",
+   "kenschets": "Beleef de overgang van duin en polder",
+   "start": [
+    52.5741,
+    4.65444
+   ]
+  },
+  {
+   "id": 251,
+   "url": "https://www.natuurwegwijzer.nl/route/251/schoonwatervallei-groene-route",
+   "naam": "Schoonwatervallei - Groene route",
+   "regio": "Noord-Kennemerland",
+   "km": 2.3,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Bakkum-Noord, parkeerterrein Noorderstraat, aan de Herenweg tussen Bakkum-Noord en Egmond-Binnen.",
+   "parkeren": "Bij het startpunt van de route",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Beleef de overgang van duin en polder",
+   "start": [
+    52.5741,
+    4.65444
+   ]
+  },
+  {
+   "id": 250,
+   "url": "https://www.natuurwegwijzer.nl/route/250/schoonwatervallei-rode-route",
+   "naam": "Schoonwatervallei - Rode route",
+   "regio": "Noord-Kennemerland",
+   "km": 4.5,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Bakkum-Noord,  parkeerterrein Noorderstraat, aan de Herenweg tussen Bakkum-Noord en Egmond-Binnen.",
+   "parkeren": "Bij het startpunt van de route",
+   "markering": "De route is gemarkeerd door paaltjes met een rode driehoek",
+   "kenschets": "Beleef de overgang van duin en polder",
+   "start": [
+    52.5741,
+    4.65444
+   ]
+  },
+  {
+   "id": 61,
+   "url": "https://www.natuurwegwijzer.nl/route/61/smithuyserbos-en-cronebos",
+   "naam": "Smithuyserbos en Cronebos",
+   "regio": "Gooi en Vechtstreek",
+   "km": 8,
+   "beheerder": null,
+   "startpunt": "Het tolhek bij de ingang van het Cronebos (te bereiken via de Huydercopersweg de A27 onderdoor bij ANWB paddestoel 22088 aan de oostkant van Hilversum) in Hilversum.",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Deze route loopt door een zeer afwisselend bosgebied, dat door de verschillende eigenaren zeer verschillend wordt onderhouden.",
+   "start": [
+    52.2055,
+    5.20258
+   ]
+  },
+  {
+   "id": 152,
+   "url": "https://www.natuurwegwijzer.nl/route/152/sommeltjespad",
+   "naam": "Sommeltjespad",
+   "regio": "Texel",
+   "km": 1.5,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Pelikaanweg, Texel",
+   "parkeren": "Pelikaanweg",
+   "markering": null,
+   "kenschets": "Een voor kleine kinderen uitdagende wandeling in een aantrekkelijk bos.",
+   "start": [
+    53.0823,
+    4.75702
+   ]
+  },
+  {
+   "id": 157,
+   "url": "https://www.natuurwegwijzer.nl/route/157/spanderswoud-zuidelijk-deel",
+   "naam": "Spanderswoud (zuidelijk deel)",
+   "regio": "Gooi en Vechtstreek",
+   "km": 4,
+   "beheerder": null,
+   "startpunt": "Startpunt bij hoek Bussummergrintweg &#8211; Bachlaan te Hilversum.",
+   "parkeren": "Er is Parkeergelegenheid aanwezig",
+   "markering": "Route gemarkeerd door genummerde palen met gele pijl.",
+   "kenschets": "Gelegen tussen Bussum en Hilversum. Voert door een afwisselend bosgebied en langs kronkelende waterpartijen.",
+   "start": [
+    52.2418,
+    5.161
+   ]
+  },
+  {
+   "id": 156,
+   "url": "https://www.natuurwegwijzer.nl/route/156/spanderswoud-en-kamphoeve",
+   "naam": "Spanderswoud en Kamphoeve",
+   "regio": "Gooi en Vechtstreek",
+   "km": 5,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Het startpunt is op de parkeerplaats bij kampeerterrein De Fransche Kamp, te bereiken via de Franse Kampweg te Bussum.",
+   "parkeren": "Er is parkeergelegenheid aanwezig.",
+   "markering": null,
+   "kenschets": "Gelegen tussen Bussum en Hilversum. Voert door een afwisselend bosgebied. Is te koppelen aan route 5.",
+   "start": [
+    52.2583,
+    5.15096
+   ]
+  },
+  {
+   "id": 28,
+   "url": "https://www.natuurwegwijzer.nl/route/28/stelling-route",
+   "naam": "Stelling route",
+   "regio": "Laag Holland",
+   "km": 16,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Stellingroute kan gestart worden in Purmerend (NS-station) of in Zuidoostbeemster op de Zuiddijk.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Een rondwandeling langs verdekt gelegen forten in de Stelling van Amsterdam.",
+   "start": [
+    52.504,
+    4.95397
+   ]
+  },
+  {
+   "id": 155,
+   "url": "https://www.natuurwegwijzer.nl/route/155/tafelberg-en-blaricummerheide-huizer-eng",
+   "naam": "Tafelberg- en Blaricummerheide, Huizer Eng",
+   "regio": "Gooi en Vechtstreek",
+   "km": 8,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Het startpunt is op het parkeerterrein bij de Tafelberg, aan de Boissevainweg/Naarderweg te Blaricum.",
+   "parkeren": "Parkeergelegenheid aanwezig.",
+   "markering": "De route is gemarkeerd door genummerde palen met een rode pijl.",
+   "kenschets": "Gelegen ten westen van Blaricum. Voert over de heide, door bos, oud akkergebied en langs de schaapskooi. Ook de 36,4 meter hoge Tafelberg mag niet vergeten word",
+   "start": [
+    52.276,
+    5.22701
+   ]
+  },
+  {
+   "id": 228,
+   "url": "https://www.natuurwegwijzer.nl/route/228/trambaan-route",
+   "naam": "Trambaan route",
+   "regio": "Laag Holland",
+   "km": 6,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Trambaan route start bij de bushalte op de N247 in Broek in Waterland.",
+   "parkeren": "In het centrum van Broek in Waterland is parkeergelegenheid. Vanuit Amsterdam en Hoorn is het startpunt goed bereikbaar met het openbaar vervoer.",
+   "markering": "De route is gemarkeerd met blauwe stickers met de naam van de route en een pictogram erop. Ze zijn aangebracht op o.a. hekken, verkeers- en lantaarnpalen. Bij splitsingen en kruisingen vindt u de stickers aan het begin van de weg die u moet inslaan. De alternatieve mogelijkheden zijn aangegeven met gele stickers. Stickers met een rood kruis staan bij wegen die u niet moet inslaan. Indien u een sticker met",
+   "kenschets": null,
+   "start": [
+    52.434,
+    4.99833
+   ]
+  },
+  {
+   "id": 24,
+   "url": "https://www.natuurwegwijzer.nl/route/24/troeter-route",
+   "naam": "Troeter route",
+   "regio": "Laag Holland",
+   "km": 7,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Troeterroute start bij de Grote Kerk in Monnickendam.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Het voormalige Zuiderzee-stadje Monnickendam, het recreatiegebied Hemmeland en een nieuwbouwwijk met traditionele bouwelementen vormen een onderdeel van deze fr",
+   "start": [
+    52.4562,
+    5.03116
+   ]
+  },
+  {
+   "id": 182,
+   "url": "https://www.natuurwegwijzer.nl/route/182/twiskeroute",
+   "naam": "Twiskeroute",
+   "regio": "Laag Holland",
+   "km": 16,
+   "beheerder": "Recreatieschap Het Twiske",
+   "startpunt": "De Twiskeroute kan gestart worden bij het beheersbureau in Het Twiske, maar ook bij de parkeerplaatsen p15, p16, p19 en P1.",
+   "parkeren": "Voldoende parkeergelegenheid.",
+   "markering": null,
+   "kenschets": "De grote ronde van Het Twiske, evenwijdig lopend met de hoge groene ringdijk om deze recreatiepolder en deels samenlopend met tracés uit de kortere rondwandelin",
+   "start": [
+    52.4476,
+    4.8848
+   ]
+  },
+  {
+   "id": 17,
+   "url": "https://www.natuurwegwijzer.nl/route/17/uilenhoek-route",
+   "naam": "Uilenhoek route",
+   "regio": "Laag Holland",
+   "km": 10.5,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Uilenhoekroute start en eindigt in Avenhorn (bushalte Het Hoog bij de haven) of Oudendijk (eetcafé Les Deux Ponts).",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Een rondwandeling over de Beemsterringdijk met een doorsteek dwars door De Beemster.",
+   "start": [
+    52.6147,
+    4.95397
+   ]
+  },
+  {
+   "id": 83,
+   "url": "https://www.natuurwegwijzer.nl/route/83/vijfdorpenwandeling",
+   "naam": "Vijfdorpenwandeling",
+   "regio": "Laag Holland",
+   "km": 14,
+   "beheerder": "Staatsbosbeheer",
+   "startpunt": "Grote Dam, De Rijp",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Rond het oostelijke en oudste deel van de Eilandspolder.",
+   "start": [
+    52.5603,
+    4.84334
+   ]
+  },
+  {
+   "id": 204,
+   "url": "https://www.natuurwegwijzer.nl/route/204/voetstappenpad",
+   "naam": "Voetstappenpad",
+   "regio": "Gooi en Vechtstreek",
+   "km": 25,
+   "beheerder": null,
+   "startpunt": "Kantoor Goois Natuurreservaat, Nieuwe Meentweg 2 1217 DZ  Hilversum. Ook bij zogeheten opstappunten kan gestart worden.",
+   "parkeren": null,
+   "markering": "Het voetstappenpad is aan de hand van brede betonnen palen met daarin een witte voetafdruk in het veld te volgen. Ook wordt gebruik gemaakt van kleine rode ovalen plaatjes waarop ook een voet staat afgebeeld. Een plaatje met een streep door de voet betekent dat u een verkeerde weg bent ingegaan.",
+   "kenschets": "Een 25 km lange historische wandelroute die al in 1939 rond Hilversum is aangelegd en verschillende natuurgebieden doorkruist.Op de grens van hoog en laag worde",
+   "start": [
+    52.2457,
+    5.16493
+   ]
+  },
+  {
+   "id": 285,
+   "url": "https://www.natuurwegwijzer.nl/route/285/vogelrijkpad",
+   "naam": "Vogelrijkpad",
+   "regio": "Noord-Kennemerland",
+   "km": 11.3,
+   "beheerder": "Recreatieschap Alkmaarder- en Uitgeestermeer",
+   "startpunt": "De wandelroute begint en eindigt bij Zorgboerderij White Ranch, Groenedijk 4 in Assendelft. Hier staat een informatiepaneel met kaart van de route.",
+   "parkeren": "Bij het startpunt White Ranch, Groenedijk 4 in Assendelft zijn enkele parkeerplaatsen. Zo ook tegenover Fort Veldhuis, Genieweg 1 in Heemskerk.",
+   "markering": "De route is in twee richtingen bewegwijzerd met blauwe pijlen.",
+   "kenschets": "Wandelen door een cultuurhistorisch gebied, buurtschap Busch en Dam en over een boerenlandpad tussen de kwetterende vogels en loeiende koeien.",
+   "start": null
+  },
+  {
+   "id": 19,
+   "url": "https://www.natuurwegwijzer.nl/route/19/vurige-staart-route",
+   "naam": "Vurige Staart route",
+   "regio": "Laag Holland",
+   "km": 7,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Vurige Staartroute begint en eindigt op het dorpsplein in Ilpendam",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Het oude Landsdijkje en de ‘nieuwe’ grasdijk langs de Purmerringvaart en het Purmerbos vormen samen een mooie rondwandeling met verrassende contrasten.",
+   "start": [
+    52.4633,
+    4.95048
+   ]
+  },
+  {
+   "id": 27,
+   "url": "https://www.natuurwegwijzer.nl/route/27/walvis-route",
+   "naam": "Walvis route",
+   "regio": "Laag Holland",
+   "km": 10,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Walvisroute begint en eindigt in De Rijp bij bushalte Wollandje (westkant).",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Een rondwandeling bestaande uit vooral veel afwisseling en contrasten.",
+   "start": [
+    52.5599,
+    4.84335
+   ]
+  },
+  {
+   "id": 48,
+   "url": "https://www.natuurwegwijzer.nl/route/48/wandelen-bij-marquette",
+   "naam": "Wandelen bij Marquette",
+   "regio": "Noord-Kennemerland",
+   "km": 2,
+   "beheerder": "PWN",
+   "startpunt": "Parkeerplaats aan de Marquettelaan bij de toegangspoort naar het kasteel in Heemskerk.",
+   "parkeren": "ja, gratis",
+   "markering": null,
+   "kenschets": "Kruiden, wilde planten, stinsenplanten, struiken en bomen. U treft ze allemaal aan op dit prachtige landgoed met dertiende-eeuws kasteel.",
+   "start": [
+    52.5159,
+    4.66445
+   ]
+  },
+  {
+   "id": 47,
+   "url": "https://www.natuurwegwijzer.nl/route/47/wandelen-door-de-vier-seizoenen",
+   "naam": "Wandelen door de vier seizoenen",
+   "regio": "Zuid-Kennemerland",
+   "km": 4,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Parkeerplaats aan de Waterloolaan, even linksaf aan het einde van de M.v. Houtenlaan in Velsen.",
+   "parkeren": "Parkeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": "Door de route in verschillende jaargetijden te lopen, ontdek je steeds nieuwe elementen.",
+   "start": [
+    52.451,
+    4.63487
+   ]
+  },
+  {
+   "id": 75,
+   "url": "https://www.natuurwegwijzer.nl/route/75/wandelen-in-de-helderse-duinen",
+   "naam": "Wandelen in de Helderse Duinen",
+   "regio": "Noordkop",
+   "km": 12,
+   "beheerder": null,
+   "startpunt": "Parkeerplaats restaurant Duinoord, Jan Verfailleweg 622 te Den Helder",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Onbekende duinen vlakbij zee en marinastad",
+   "start": [
+    52.9307,
+    4.72154
+   ]
+  },
+  {
+   "id": 53,
+   "url": "https://www.natuurwegwijzer.nl/route/53/wandeling-bankras",
+   "naam": "Wandeling Bankras",
+   "regio": "Amstelland en Meerlanden",
+   "km": 2,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Apotheek Bankras (tram: halte Onderuit)",
+   "parkeren": "parkeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": "Een park met prachtige grote wilgen en veel uitheemse bomen en struiken.",
+   "start": [
+    52.3068,
+    4.87541
+   ]
+  },
+  {
+   "id": 87,
+   "url": "https://www.natuurwegwijzer.nl/route/87/wandeling-door-de-groeve-oostermeent",
+   "naam": "Wandeling door de Groeve Oostermeent",
+   "regio": "Gooi en Vechtstreek",
+   "km": 3.5,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "De parkeerplaats op de hoek van de Huizerweg en de Bergweg tegenover hotel-restaurant Bellevue in Blaricum (staat niet op het kaartje). Ga vanaf de parkeerplaats linksaf de Bergweg op. Eerste zandweg schuin links inslaan. Zandweg blijven volgen tot de Woensbergweg. U gaat rechtsaf naar het begin van de route (als u linksaf gaat komt u bij de Heemtuin), het klinkerpad blijven volgen, even verder vindt u bij de kruising met het fietspad een klaphek. Daar start de route.",
+   "parkeren": "Ja, parkeerplaats op de hoek van de Huizerweg en de Bergweg tegenover hotel-restaurant Bellevue",
+   "markering": null,
+   "kenschets": "Korte wandelingen rondom de Gooise heemtuin door bossen en engen.",
+   "start": [
+    52.2798,
+    5.25059
+   ]
+  },
+  {
+   "id": 56,
+   "url": "https://www.natuurwegwijzer.nl/route/56/wandeling-door-de-warandebergen",
+   "naam": "Wandeling door de Warandebergen",
+   "regio": "Gooi en Vechtstreek",
+   "km": 3.5,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "De parkeerplaats op de hoek van de Huizerweg en de Bergweg tegenover hotel-restaurant Bellevue in Blaricum (staat niet op het kaartje). Vanaf daar loop je naar de Heemtuin waar de route van start gaat.",
+   "parkeren": "Ja, parkeerplaats op de hoek van de Huizerweg en de Bergweg tegenover hotel-restaurant Bellevue.",
+   "markering": null,
+   "kenschets": "Korte wandeling rondom de  Gooise heemtuin  door bossen en engen.",
+   "start": [
+    52.2808,
+    5.24688
+   ]
+  },
+  {
+   "id": 58,
+   "url": "https://www.natuurwegwijzer.nl/route/58/wandeling-door-het-corversbos",
+   "naam": "Wandeling door het Corversbos.",
+   "regio": "Gooi en Vechtstreek",
+   "km": 5,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Beresteinseweg-Corverslaan bij ANWB-paddestoel 21412 in Hilversum.",
+   "parkeren": "Ja, op de parkeerplaats van het kerkhof",
+   "markering": null,
+   "kenschets": "Deze route gaat door een landschap dat uit bos en natuurlijk beheerde akkers bestaat.",
+   "start": [
+    52.2239,
+    5.12165
+   ]
+  },
+  {
+   "id": 60,
+   "url": "https://www.natuurwegwijzer.nl/route/60/wandeling-door-spanderswoud",
+   "naam": "Wandeling door Spanderswoud.",
+   "regio": "Gooi en Vechtstreek",
+   "km": 5,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Bistro Robert (hoek Bussumergrindweg/Spanderslaan), Spanderslaan 1 in Hilversum",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Het voormalige heidegebied Spanderswoud heeft een variëteit aan paddestoelen, mossen en dood hout. Het is volop beweging en wordt daardoor wel het leukste bos v",
+   "start": [
+    52.2486,
+    5.16072
+   ]
+  },
+  {
+   "id": 73,
+   "url": "https://www.natuurwegwijzer.nl/route/73/wandeling-over-leyduin",
+   "naam": "Wandeling over Leyduin",
+   "regio": "Zuid-Kennemerland",
+   "km": 3,
+   "beheerder": null,
+   "startpunt": "Parkeerterrein Manpadslaan, bij de Leidsevaartweg in Heemstede.",
+   "parkeren": "Parkeergelegenheid aanwezig.",
+   "markering": null,
+   "kenschets": "Vervlogen tijden herleven tijdens deze wandeling langs belvédère, koetshuis en ooftkelder.",
+   "start": [
+    52.3377,
+    4.59296
+   ]
+  },
+  {
+   "id": 72,
+   "url": "https://www.natuurwegwijzer.nl/route/72/wandeling-vinkenduin-en-oud-woestduin",
+   "naam": "Wandeling Vinkenduin en Oud-Woestduin",
+   "regio": "Zuid-Kennemerland",
+   "km": 2,
+   "beheerder": null,
+   "startpunt": "Parkeerterrein Manpadslaan, bij de Leidsevaartweg in Heemstede",
+   "parkeren": "Parkeergelegenheid aanwezig",
+   "markering": null,
+   "kenschets": "Een korte tocht langs Vinkenbaan en paardenrenbaan",
+   "start": [
+    52.338,
+    4.59212
+   ]
+  },
+  {
+   "id": 191,
+   "url": "https://www.natuurwegwijzer.nl/route/191/wandelroute-dorregeesterpolder",
+   "naam": "Wandelroute Dorregeesterpolder",
+   "regio": "Noord-Kennemerland",
+   "km": 6,
+   "beheerder": "Recreatieschap Alkmaarder- en Uitgeestermeer",
+   "startpunt": "De wandelroute begint en eindigt aan het einde van het dagkampeerterrein op recreatieterrein Dorregeest.",
+   "parkeren": null,
+   "markering": "De routemarkering is momenteel in constructie.",
+   "kenschets": null,
+   "start": null
+  },
+  {
+   "id": 62,
+   "url": "https://www.natuurwegwijzer.nl/route/62/wandelroute-hilverbeek",
+   "naam": "Wandelroute Hilverbeek",
+   "regio": "Gooi en Vechtstreek",
+   "km": 6,
+   "beheerder": "Amsterdam Tourist Office",
+   "startpunt": "De parkeerplaats van landgoed Hilverbeek aan de Leeuwenlaan; de weg tussen Hilversum en ’s Gravenland.",
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Route over vogelrijke, ’s Gravenlandse buitenplaatsen die oorspronkelijk in de Engelse stijl zijn aangelegd, dus met watertjes, slingerende paden, zeer oude bom",
+   "start": [
+    52.2392,
+    5.12845
+   ]
+  },
+  {
+   "id": 257,
+   "url": "https://www.natuurwegwijzer.nl/route/257/wandelroute-rondom-spaarndam",
+   "naam": "Wandelroute rondom Spaarndam",
+   "regio": "Zuid-Kennemerland",
+   "km": 12,
+   "beheerder": "Landschap Noord-Holland",
+   "startpunt": "Ringweg te Spaarndam. Neem de snackbar of de Rabobank als startpunt.",
+   "parkeren": "Er is langs de Ringweg voldoende parkeergelegenheid.",
+   "markering": null,
+   "kenschets": "Het middelpunt van deze wandeling is het schitterend gelegen dorpje Spaarndam. De omgeving van dit beschermde dorpsgezicht is historisch van belang: de Stelling",
+   "start": null
+  },
+  {
+   "id": 22,
+   "url": "https://www.natuurwegwijzer.nl/route/22/waterling-route",
+   "naam": "Waterling route",
+   "regio": "Laag Holland",
+   "km": 14,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Waterlingroute begint en eindigt in Oudendijk bij Eetcafé “Les Deux Ponts”.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Wandelen langs verschillende dijken rond de Beetskoog.",
+   "start": [
+    52.6038,
+    4.95873
+   ]
+  },
+  {
+   "id": 25,
+   "url": "https://www.natuurwegwijzer.nl/route/25/werven-route",
+   "naam": "Werven route",
+   "regio": "Laag Holland",
+   "km": 7,
+   "beheerder": "Landschap Waterland",
+   "startpunt": "De Wervenroute start bij de parkeerplaats op Marken.",
+   "parkeren": "Afhankelijk van de route maar indien aanwezig, vrijwel altijd onbetaalde parkeerplaatsen.",
+   "markering": null,
+   "kenschets": "Een veelzijdige rondwandeling over het voormalige eiland Marken.",
+   "start": [
+    52.4568,
+    5.10504
+   ]
+  },
+  {
+   "id": 159,
+   "url": "https://www.natuurwegwijzer.nl/route/159/westerheide-archeologisch-en-geologisch",
+   "naam": "Westerheide (archeologisch en geologisch).",
+   "regio": "Gooi en Vechtstreek",
+   "km": 5,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Het startpunt ligt aan de Erfgooierstraat te Hilversum, tegenover de Graaf Wichmanstraat.",
+   "parkeren": null,
+   "markering": "Route gemarkeerd door genummerde palen met gele pijl.",
+   "kenschets": "Gelegen tussen Hilversum en Laren. Voert over heide, langs bosranden, banscheidingen en 4000 jaar oude grafheuvels.",
+   "start": [
+    52.2423,
+    5.18354
+   ]
+  },
+  {
+   "id": 286,
+   "url": "https://www.natuurwegwijzer.nl/route/286/westwouderpolder",
+   "naam": "Westwouderpolder",
+   "regio": "Noord-Kennemerland",
+   "km": 7,
+   "beheerder": "Recreatieschap Alkmaarder- en Uitgeestermeer",
+   "startpunt": "Het begin en het einde van de wandeling is bij het dorpje De Woude, nabij recreatieterrein De Woudhaven.",
+   "parkeren": "Diverse parkeerterreinen (gratis).",
+   "markering": null,
+   "kenschets": "Deze wandelroute loopt op de rand van de vogelrijke Westwouderpolder langs het Alkmaarder- en Uitgeestermeer.",
+   "start": null
+  },
+  {
+   "id": 240,
+   "url": "https://www.natuurwegwijzer.nl/route/240/wimmenummerduinen-de-lankies",
+   "naam": "Wimmenummerduinen - De Lankies",
+   "regio": "Noord-Kennemerland",
+   "km": 2.8,
+   "beheerder": "PWN",
+   "startpunt": "Ingang Kerdijk, Egmond aan Zee, parkeerhavens laatste afslag Wiardi Beckmanlaan voor de boulevard (duinzijde)",
+   "parkeren": "Bij het startpunt (parkeertarieven gemeente Bergen)",
+   "markering": "De route is gemarkeerd door paaltjes met een groene driehoek",
+   "kenschets": "Tuinieren tussen het stuivende zand",
+   "start": [
+    52.5957,
+    4.63752
+   ]
+  },
+  {
+   "id": 199,
+   "url": "https://www.natuurwegwijzer.nl/route/199/zeven-buitenplaatsen",
+   "naam": "Zeven buitenplaatsen",
+   "regio": "Gooi en Vechtstreek",
+   "km": 16,
+   "beheerder": "Natuurmonumenten",
+   "startpunt": null,
+   "parkeren": null,
+   "markering": ".",
+   "kenschets": "Rijke en arme bossen",
+   "start": [
+    52.251,
+    5.12351
+   ]
+  },
+  {
+   "id": 160,
+   "url": "https://www.natuurwegwijzer.nl/route/160/zuiderheide",
+   "naam": "Zuiderheide",
+   "regio": "Gooi en Vechtstreek",
+   "km": 7,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Het startpunt ligt naast het Geologisch Museum Hofland, gelegen aan de Hilversumseweg te Laren.",
+   "parkeren": "Parkeergelegenheid aanwezig",
+   "markering": "Route gemarkeerd door genummerde palen met rode pijl.",
+   "kenschets": "Gelegen ten oosten van Hilversum. Route voert over geaccidenteerd heideveld op de overgang naar de Eemvallei.  Verder langs stuifzand en door bos.",
+   "start": [
+    52.2449,
+    5.20873
+   ]
+  },
+  {
+   "id": 161,
+   "url": "https://www.natuurwegwijzer.nl/route/161/zuiderheide-archeologisch-en-geologisch",
+   "naam": "Zuiderheide (archeologisch en geologisch)",
+   "regio": "Gooi en Vechtstreek",
+   "km": 4,
+   "beheerder": "Goois Natuurreservaat",
+   "startpunt": "Het startpunt ligt naast het Geologisch Museum Hofland, gelegen aan de Hilversumseweg te Laren.",
+   "parkeren": "Er is parkeergelegenheid aanwezig.",
+   "markering": "Route gemarkeerd door genummerde palen gele pijl.",
+   "kenschets": "Voert over hellend heideveld, over stuifzand, door bos en langs grafheuvels.",
+   "start": [
+    52.245,
+    5.20878
+   ]
+  },
+  {
+   "id": 141,
+   "url": "https://www.natuurwegwijzer.nl/route/141/zwanenwater",
+   "naam": "Zwanenwater",
+   "regio": "Noordkop",
+   "km": 4.5,
+   "beheerder": "Natuurmonumenten",
+   "startpunt": null,
+   "parkeren": null,
+   "markering": null,
+   "kenschets": "Lekker uitwaaien in de duinen. Na de eerste top strekt zich een verrassend groene vallei uit. Barstens vol bloemen, vlinders en vogels. Het is hier zeker zo nat",
+   "start": [
+    52.8299,
+    4.70089
    ]
   }
  ]

@@ -12,7 +12,11 @@
         · {{ SOORT_KORT[route.soort] }}
         <template v-if="route.beheerder"> · {{ route.beheerder }}</template>
       </div>
-      <div v-if="route.plaatsen?.length" class="truncate text-xs text-veen-400">bij {{ route.plaatsen.slice(0, 3).join(', ') }}</div>
+      <div v-if="route.plaatsen?.length || route.omgeving?.length" class="truncate text-xs text-veen-400">
+        <template v-if="route.plaatsen?.length">bij {{ route.plaatsen.slice(0, 3).join(', ') }}</template>
+        <template v-if="route.plaatsen?.length && route.omgeving?.length"> · </template>
+        <template v-if="route.omgeving?.length">{{ route.omgeving.slice(0, 2).map((o) => o.naam).join(', ') }}</template>
+      </div>
       <div class="mt-1.5 flex flex-wrap gap-1">
         <Badge v-if="route.zonderLijn && !notitie?.lijn" toon="neutraal">alleen startpunt</Badge>
         <Badge v-if="route.toegang === 'kaart'" toon="let">🎫 kaart nodig</Badge>

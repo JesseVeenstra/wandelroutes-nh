@@ -74,9 +74,11 @@
           </li>
         </ul>
         <p v-if="d.wegwijzer" class="mt-3 text-sm text-veen-800">
-          Van de {{ d.wegwijzer.totaal }} PWN-routes rond Bergen, Egmond, Bakkum en Castricum op natuurwegwijzer.nl
-          staan er maar {{ d.wegwijzer.gekoppeld }} in OSM. Die krijgen hier de markering van natuurwegwijzer
-          (OSM had alleen een kleur). De andere {{ d.wegwijzer.zonderLijn }} staan erin met alleen hun startpunt; zet er zelf een GPX bij als je ze gelopen hebt.
+          Van de {{ d.wegwijzer.totaal }} wandelroutes op natuurwegwijzer.nl staan er {{ d.wegwijzer.gekoppeld }} in OSM.
+          Heeft OSM daar alleen een kleur, dan geldt de markering van natuurwegwijzer.
+          De andere {{ d.wegwijzer.zonderLijn }} staan erin met alleen hun startpunt; {{ d.wegwijzer.markering }} daarvan met een markering.
+          Zet er zelf een GPX bij als je ze gelopen hebt.
+          <template v-if="d.wegwijzer.zonderStart?.length">Zonder startpunt op natuurwegwijzer, en dus niet in de app: {{ d.wegwijzer.zonderStart.join(', ') }}. Een deel daarvan staat wel in OSM.</template>
         </p>
         <p class="mt-3 text-sm text-veen-800">
           De paaltjesroutes van Staatsbosbeheer in de Schoorlse Duinen staan niet in OSM, en Staatsbosbeheer biedt ze alleen als pdf aan.
@@ -90,7 +92,8 @@
         <ul class="space-y-2 text-sm text-veen-800">
           <li><strong>OpenStreetMap</strong> (via Overpass): routes, ondergrond, horeca, parkeren, OV-haltes, toiletten en {{ knooppunten }} wandelknooppunten. © OpenStreetMap-bijdragers, licentie ODbL.</li>
           <li><strong>OSM-geschiedenis</strong>: voor routes met het standaardpatroon is de eerdere osmc-waarde opgezocht. Die staat op de routepagina als die echt iets anders zegt.</li>
-          <li><strong>Natuurwegwijzer.nl</strong> (natuurorganisaties in Noord-Holland, met steun van de provincie): naam, lengte, beheerder, startpunt, parkeren en markering van de PWN-routes rond Bergen, Egmond, Bakkum en Castricum. Alleen die feiten; voor de beschrijving linkt de routepagina naar natuurwegwijzer.</li>
+          <li><strong>Natuurwegwijzer.nl</strong> (natuurorganisaties in Noord-Holland, met steun van de provincie): naam, lengte, beheerder, startpunt, parkeren, markering en de kenschets van één regel, voor alle {{ d.wegwijzer?.totaal ?? '' }} wandelroutes (geen fiets- en kanoroutes). Alleen die feiten; voor de beschrijving linkt de routepagina naar natuurwegwijzer.</li>
+          <li><strong>Omgeving</strong>: benoemde natuurgebieden, bossen, heides en parken (vanaf 5 ha) uit OSM. Bij een route zonder lijn: wat rond het startpunt ligt.</li>
           <li><strong>Wandelnet</strong> (LAW, streekpaden, NS-wandelingen): heeft geen open API. De etappes staan goed in OSM, met een link naar Wandelnet via de website-tag.</li>
           <li><strong>Toegang en honden</strong>: per gebied handmatig vastgelegd in <code class="code">data/gebieden.json</code>, met bron. AWD (Waternet) en NHD (PWN-duinkaart) zijn nagezocht; de rest is een indicatie.</li>
           <li><strong>Reviews</strong>: Komoot heeft geen open API en Google-reviews mag je niet opslaan. Daarom houd je je eigen ervaringen bij, en linkt de routepagina naar Google Maps.</li>

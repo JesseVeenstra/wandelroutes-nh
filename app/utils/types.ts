@@ -12,7 +12,7 @@ export type RouteSamenvatting = {
   soort: Soort
   ref: string | null
   km: number
-  rondje: boolean
+  rondje: boolean | null // null: onbekend (route zonder lijn)
   beheerder: string | null
   markering: Markering
   gecontroleerd: string | null
@@ -31,11 +31,13 @@ export type RouteSamenvatting = {
   knooppunten: number
   bbox: BBox
   start: Punt
+  omgeving?: { naam: string; soort: string }[] // benoemde natuurgebieden, bossen, parken uit OSM
+  kenschets?: string | null // één regel van de beheerder (natuurwegwijzer.nl)
   wegwijzer?: string | null // url op natuurwegwijzer.nl
   zonderLijn?: boolean // alleen startpunt bekend (route staat niet in OSM)
 }
 
-export type WegwijzerInfo = { id: number; url: string; naam: string; km: number | null; beheerder: string | null; startpunt: string | null; parkeren: string | null; markering: Markering | null }
+export type WegwijzerInfo = { id: number; url: string; naam: string; gebied: string | null; km: number | null; beheerder: string | null; startpunt: string | null; parkeren: string | null; kenschets: string | null; markering: Markering | null }
 
 export type Poi = { lat: number; lon: number; naam: string | null; osm: string; afstand: number; pos?: number; soort?: string; fee?: string | null; plekken?: number | null; open?: string | null; hond?: string | null; site?: string | null }
 

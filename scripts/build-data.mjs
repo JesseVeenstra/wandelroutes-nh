@@ -23,6 +23,7 @@ const knRaw = lees('data/raw/knooppunten.json').elements
 const gebRaw = lees('data/raw/gebieden.json').elements
 const gemRaw = lees('data/raw/gemeenten.json').elements
 const plRaw = lees('data/raw/plaatsen.json').elements
+const natuurRaw = existsSync(new URL('data/raw/natuur.json', root)) ? lees('data/raw/natuur.json').elements : []
 const gebiedRegels = lees('data/gebieden.json')
 const osmTijd = lees('data/raw/routes.json').osm3s?.timestamp_osm_base
 const wegwijzer = existsSync(new URL('data/natuurwegwijzer.json', root)) ? lees('data/natuurwegwijzer.json').routes : []
@@ -188,6 +189,50 @@ function plaatsenBij(samples, maxM = 1500) {
     .map((p) => p.naam)
 }
 
+// ---------- omgeving: benoemde natuurgebieden, bossen, heides en parken ----------
+function oppervlakteHa(ring) {
+  let a = 0
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) a += (ring[j][1] + ring[i][1]) * (ring[j][0] - ring[i][0])
+  const lat = ring[0][0] * Math.PI / 180
+  return Math.abs(a / 2) * 111320 * 111320 * Math.cos(lat) / 10000
+}
+function natuurSoort(t) {
+  if (t.leisure === 'park') return 'park'
+  if (t.landuse === 'forest' || t.natural === 'wood') return 'bos'
+  if (t.natural === 'heath') return 'heide'
+  if (t.natural === 'dune') return 'duinen'
+  if (t.natural === 'wetland') return 'moeras'
+  return 'natuurgebied'
+}
+const natuurPerNaam = new Map()
+for (const el of natuurRaw) {
+  const t = el.tags || {}
+  if (!t.name) continue
+  const rings = ringen(el).map((r) => vereenvoudig(r, 20))
+  const ha = rings.reduce((s, r) => s + oppervlakteHa(r), 0)
+  if (ha < 5) continue // plantsoentjes en bosjes overslaan
+  const soort = natuurSoort(t)
+  const bestaand = natuurPerNaam.get(t.name)
+  // dezelfde naam als natuurgebied én als bos: één keer, met de grootste vorm
+  if (bestaand && bestaand.ha >= ha) continue
+  natuurPerNaam.set(t.name, { naam: t.name, soort, ha, rings, bbox: bboxVan(rings.flat()) })
+}
+const natuur = [...natuurPerNaam.values()]
+// Gebieden waar minstens 10% van de punten in ligt (of, met weinig punten, minstens één), grootste aandeel eerst.
+function omgevingVan(punten, minAandeel = 0.1) {
+  const stap = Math.max(1, Math.floor(punten.length / 120))
+  const deel = punten.filter((_, i) => i % stap === 0)
+  const b = bboxVan(deel)
+  const tel = []
+  for (const g of natuur) {
+    const [s, w, n, e] = g.bbox
+    if (b[2] < s || b[0] > n || b[3] < w || b[1] > e) continue
+    const k = deel.filter((p) => p[0] >= s && p[0] <= n && p[1] >= w && p[1] <= e && binnen(p, g.rings)).length
+    if (k && k / deel.length >= minAandeel) tel.push({ g, k })
+  }
+  return tel.sort((a, b) => b.k - a.k || b.g.ha - a.g.ha).slice(0, 4).map(({ g }) => ({ naam: g.naam, soort: g.soort }))
+}
+
 // ---------- ondergrond ----------
 function ondergrond(t) {
   const s = t.surface
@@ -240,19 +285,25 @@ const normNaam = (s) => s.toLowerCase().replace(/^duinen bij [\p{L}-]+ - /u, '')
 const bevat = (a, b) => b.length > 3 && ` ${a} `.includes(` ${b} `)
 const zelfdeNaam = (a, b) => a === b || bevat(a, b) || bevat(b, a)
 const wwNaam = (w) => w.naam.replace(/^Duinen bij [\p{L}-]+ - /u, '')
-const wwInfo = (w) => ({ id: w.id, url: w.url, naam: w.naam, km: w.km, beheerder: w.beheerder, startpunt: w.startpunt, parkeren: w.parkeren, markering: markeringUitTekst(w.markering || '') })
+const wwInfo = (w) => ({ id: w.id, url: w.url, naam: w.naam, gebied: w.regio, km: w.km, beheerder: w.beheerder, startpunt: w.startpunt, parkeren: w.parkeren, kenschets: w.kenschets, markering: wwMarkering(w) })
+const wwMarkering = (w) => markeringUitTekst(w.markering || '')
 const gekoppeld = new Set()
 // Natuurwegwijzer-route met dezelfde naam waarvan het startpunt binnen 8 km van de lijn ligt.
-function wegwijzerVoor(naam, samples) {
+// De lengte moet ongeveer kloppen (OSM rekent aanlooproutes soms mee).
+function wegwijzerVoor(naam, samples, km) {
   const n = normNaam(naam)
   if (n.length < 3) return null
   let best = null
   for (const w of wegwijzer) {
-    if (!w.start || !zelfdeNaam(normNaam(w.naam), n)) continue
+    const wn = normNaam(w.naam)
+    if (!zelfdeNaam(wn, n)) continue
+    if (w.km && Math.abs(km - w.km) / w.km > 0.5) continue
+    // Zonder startpunt alleen bij precies dezelfde naam; een gedeeltelijke naam moet binnen 3 km beginnen.
+    if (!w.start) { if (wn === n && !best) best = { w, d: 9999 }; continue }
     const stap = Math.max(1, Math.floor(samples.length / 300))
     let d = Infinity
     for (let i = 0; i < samples.length; i += stap) d = Math.min(d, afstand(samples[i], w.start))
-    if (d < 8000 && (!best || d < best.d)) best = { w, d }
+    if (d < (wn === n ? 8000 : 3000) && (!best || d < best.d)) best = { w, d }
   }
   return best?.w ?? null
 }
@@ -292,6 +343,7 @@ const lijnen = {}
 await rm(new URL('public/data/route/', root), { recursive: true, force: true })
 await mkdir(new URL('public/data/route/', root), { recursive: true })
 
+const details = []
 const kort = (arr, n) => arr.sort((a, b) => a.afstand - b.afstand).slice(0, n)
 const zonder = ({ pos, ...rest }) => rest
 
@@ -361,10 +413,10 @@ for (const rel of rels.values()) {
   const naam = t.name || [t.ref, t.from && t.to ? `${t.from} – ${t.to}` : null].filter(Boolean).join(' ') || `Route ${rel.id}`
 
   // Natuurwegwijzer weet vaak de vorm als OSM alleen een kleur heeft (of het bulkpatroon).
-  const ww = srt === 'lokaal' || srt === 'overig' ? wegwijzerVoor(naam, samples) : null
-  if (ww) gekoppeld.add(ww.id)
-  const wwM = ww ? markeringUitTekst(ww.markering || '') : null
-  const vervangen = !!wwM && (mOsm.bron !== 'osmc' || isStandaardpatroon(mOsm))
+  const ww = srt === 'lokaal' || srt === 'overig' ? wegwijzerVoor(naam, samples, lengteM / 1000) : null
+  const wwM = ww ? wwMarkering(ww) : null
+  // alleen een echte markering (geen "?"), en alleen als OSM niet zelf iets specifieks heeft
+  const vervangen = !!wwM && !!wwM.lijnkleur && (mOsm.bron !== 'osmc' || isStandaardpatroon(mOsm))
   const m = vervangen ? wwM : mOsm
 
   const samenvatting = {
@@ -383,6 +435,8 @@ for (const rel of rels.values()) {
     gemeenten: gems.map((g) => g.naam),
     regios: [...new Set(gems.map((g) => g.regio).filter(Boolean))],
     plaatsen: plaatsenBij(samples),
+    omgeving: omgevingVan(samples),
+    kenschets: ww?.kenschets ?? null,
     toegang,
     hond,
     modder,
@@ -417,7 +471,7 @@ for (const rel of rels.values()) {
     markeringOsm: vervangen ? mOsm : null,
     wegwijzerInfo: ww ? wwInfo(ww) : null,
   }
-  await writeFile(new URL(`public/data/route/${id}.json`, root), JSON.stringify(detail))
+  details.push({ detail, samenvatting, mOsm, ww })
 
   // dekking
   dekking.totaal++
@@ -437,8 +491,27 @@ for (const rel of rels.values()) {
   dekking.route[t.route] = (dekking.route[t.route] || 0) + 1
 }
 
+// Eén natuurwegwijzer-route hoort bij één OSM-route: die met de best passende lengte.
+const winnaar = new Map()
+for (const x of details) {
+  if (!x.ww) continue
+  const score = Math.abs(x.samenvatting.km - (x.ww.km ?? x.samenvatting.km))
+  const w = winnaar.get(x.ww.id)
+  if (!w || score < w.score) winnaar.set(x.ww.id, { x, score })
+}
+for (const x of details) {
+  if (x.ww && winnaar.get(x.ww.id).x !== x) {
+    // verloren: terug naar alleen OSM
+    for (const o of [x.samenvatting, x.detail]) Object.assign(o, { markering: x.mOsm, standaard: isStandaardpatroon(x.mOsm), wegwijzer: null, kenschets: null })
+    Object.assign(x.detail, { markeringOsm: null, wegwijzerInfo: null })
+    x.ww = null
+  }
+  if (x.ww) gekoppeld.add(x.ww.id)
+  await writeFile(new URL(`public/data/route/${x.detail.id}.json`, root), JSON.stringify(x.detail))
+}
+
 // ---------- natuurwegwijzer-routes die niet in OSM staan: alleen een startpunt ----------
-dekking.wegwijzer = { totaal: wegwijzer.length, gekoppeld: gekoppeld.size, zonderLijn: 0 }
+dekking.wegwijzer = { totaal: wegwijzer.length, gekoppeld: gekoppeld.size, zonderLijn: 0, zonderStart: wegwijzer.filter((w) => !w.start).map((w) => w.naam), markering: 0 }
 for (const w of wegwijzer) {
   if (gekoppeld.has(w.id) || !w.start || !w.km) continue
   const start = [r5(w.start[0]), r5(w.start[1])]
@@ -455,10 +528,14 @@ for (const w of wegwijzer) {
   const halUniek = uniekeHaltes(nabij(idx.halte, samples, 800))
   const st = stationsBij(samples)
   const gems = gemeentenVan(samples)
-  const m = markeringUitTekst(w.markering || '') ?? { bron: 'geen', lijnkleur: null, achtergrond: null, voorgrond: [] }
+  const m = wwMarkering(w) ?? { bron: 'geen', raw: 'Natuurwegwijzer.nl noemt geen markering; misschien is de route niet bewegwijzerd.', lijnkleur: null, achtergrond: null, voorgrond: [] }
+  if (m.lijnkleur) dekking.wegwijzer.markering++
   // Zonder lijn weten we niet welke kant de route op gaat: een vak rond het startpunt, ongeveer zo groot als de lus.
   const r = Math.min(0.03, Math.max(0.005, (w.km * 1000) / 3 / 111000))
   const bbox = [start[0] - r, start[1] - r * 1.6, start[0] + r, start[1] + r * 1.6].map(r5)
+  // omgeving: het startpunt plus twee ringen eromheen (400 m en halverwege het vak)
+  const ring = (d) => Array.from({ length: 8 }, (_, i) => [start[0] + d * Math.cos((i * Math.PI) / 4), start[1] + d * 1.6 * Math.sin((i * Math.PI) / 4)])
+  const omgeving = omgevingVan([start, ...ring(0.0036), ...ring(r / 2)], 0.15)
   const id = `nww-${w.id}`
   const samenvatting = {
     id,
@@ -466,8 +543,8 @@ for (const w of wegwijzer) {
     soort: 'lokaal',
     ref: null,
     km: w.km,
-    // de PWN-paaltjesroutes beginnen en eindigen bij dezelfde duiningang
-    rondje: true,
+    // zonder lijn weten we het alleen als de naam het zegt
+    rondje: /\b(rondje|ronde|rondwandeling)\b/i.test(w.naam) ? true : null,
     beheerder: w.beheerder || null,
     markering: m,
     gecontroleerd: null,
@@ -479,6 +556,8 @@ for (const w of wegwijzer) {
     regios: [...new Set(gems.map((g) => g.regio).filter(Boolean))],
     // plaats uit de titel ("Duinen bij Bergen") voorop; zonder lijn verder zoeken dan 1,5 km
     plaatsen: [...new Set([/^Duinen bij ([\p{L}-]+) - /u.exec(w.naam)?.[1], ...plaatsenBij(samples, 3000)].filter(Boolean))].slice(0, 4),
+    omgeving,
+    kenschets: w.kenschets ?? null,
     toegang,
     hond,
     modder: null,

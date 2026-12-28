@@ -127,7 +127,15 @@ const NAAMKLEUREN: [RegExp, Kleur][] = [
   [/\b(wit|witte|white)\b/i, 'white'],
 ]
 
+// Veelgebruikte CSS-kleuren eerst: #FFA500 is oranje, ook al ligt het dichter bij ons geel.
+const CSS_KLEUREN: Record<string, Kleur> = {
+  ff0000: 'red', '0000ff': 'blue', '008000': 'green', '00ff00': 'green', ffff00: 'yellow', ffa500: 'orange',
+  ff8000: 'orange', '800080': 'purple', a52a2a: 'brown', '000000': 'black', ffffff: 'white', '808080': 'gray',
+}
+
 function hexNaarKleur(hex: string): Kleur | null {
+  const css = CSS_KLEUREN[hex.trim().replace(/^#/, '').toLowerCase()]
+  if (css) return css
   const m = /^#?([0-9a-f]{6})$/i.exec(hex.trim())
   if (!m) return kleurUit(hex)
   const n = parseInt(m[1]!, 16)
@@ -158,25 +166,37 @@ export function markeringUitTags(tags: Record<string, string>): Markering {
 
 // Markering uit een zin als "De route is gemarkeerd door paaltjes met een gele driehoek"
 // of "bruine routepaaltjes met het nummer 6". Kleuren in de volgorde waarin ze staan.
+// Een zin over markering zonder kleur of vorm ("met stickers") geeft een vraagteken;
+// een zin die niet over markering gaat ("Startpunt: ingang Oase") geeft null.
 export function markeringUitTekst(zin: string): Markering | null {
-  const t = zin.toLowerCase()
+  // samengestelde kleurwoorden splitsen: "zwartgroene" → "zwart groene"
+  // alleen de eerste zin: daarna gaat het vaak over andere routes ("loopt samen met de witte route")
+  const t = zin.toLowerCase().split(/\.\s/)[0]!.replace(/(zwart|rood|geel|groen|blauw|wit)(?=[a-z]{3,})/g, '$1 ')
+  const raw = zin.trim()
+  if (!/gemarkeerd|markering|bewegwijzer|pa{1,2}l|sticker|bord|pijl|plaatje/.test(t)) return null
   const kleuren = NAAMKLEUREN
     .map(([re, k]) => ({ k, i: t.search(new RegExp(re.source, 'i')) }))
     .filter((x) => x.i >= 0)
     .sort((a, b) => a.i - b.i)
     .map((x) => x.k)
-  const vorm = /driehoek/.test(t) ? 'triangle' : /pijl/.test(t) ? 'arrow' : /\b(stip|bol)/.test(t) ? 'dot' : /balk|streep/.test(t) ? 'bar' : /ruit/.test(t) ? 'diamond' : null
+  const vorm = /driehoek/.test(t) ? 'triangle' : /voet/.test(t) ? 'hiker' : /pijl/.test(t) ? 'arrow' : /\b(stip|bol)/.test(t) ? 'dot'
+    : /balk|stre{1,2}p/.test(t) ? 'bar' : /ruit/.test(t) ? 'diamond' : null
   const nummer = /nummer\s+(\w+)/.exec(t)?.[1]
-  if (!kleuren.length && !nummer) return null
-  const raw = zin.trim()
+  const paal = /pa{1,2}l/.test(t)
+  if (/niet gemarkeerd|geen markering/.test(t)) return { bron: 'wegwijzer', raw, lijnkleur: null, achtergrond: null, voorgrond: [] }
+  if (!kleuren.length && !nummer) return { bron: 'wegwijzer', raw, lijnkleur: null, achtergrond: null, voorgrond: [{ kleur: null, vorm: '?' }] }
   if (nummer && !vorm) {
     const k = kleuren[0] ?? 'brown'
     return { bron: 'wegwijzer', raw, lijnkleur: k, achtergrond: { kleur: k, vorm: 'vlak' }, voorgrond: [], tekst: nummer, tekstkleur: k === 'white' || k === 'yellow' ? 'black' : 'white' }
   }
-  if (!vorm) return { bron: 'wegwijzer', raw, lijnkleur: kleuren[0]!, achtergrond: { kleur: kleuren[0]!, vorm: 'vlak' }, voorgrond: [] }
+  if (!vorm) {
+    // twee kleuren zonder figuur ("zwart en groen"): twee helften
+    if (kleuren[1]) return { bron: 'wegwijzer', raw, lijnkleur: kleuren[0]!, achtergrond: { kleur: kleuren[0]!, vorm: 'vlak' }, voorgrond: [{ kleur: kleuren[1], vorm: 'lower' }] }
+    return { bron: 'wegwijzer', raw, lijnkleur: kleuren[0]!, achtergrond: { kleur: kleuren[0]!, vorm: 'vlak' }, voorgrond: [] }
+  }
   // Twee kleuren ("rood-gele pijlen"): figuur in de eerste kleur op een vlak in de tweede.
-  // Een paaltje met alleen een figuur: de figuur zit op het hout.
-  const ondergrond: Kleur | null = kleuren[1] ?? (/paal/.test(t) ? 'brown' : 'white')
+  // Een paal met alleen een figuur: de figuur zit op het hout.
+  const ondergrond: Kleur | null = kleuren[1] ?? (paal ? 'brown' : 'white')
   return { bron: 'wegwijzer', raw, lijnkleur: kleuren[0] ?? null, achtergrond: { kleur: ondergrond, vorm: 'vlak' }, voorgrond: [{ kleur: kleuren[0] ?? null, vorm }] }
 }
 
@@ -197,7 +217,7 @@ function bijv(k: Kleur | null | undefined) {
 
 // "Volg de …" — een korte zin voor op de routepagina.
 export function beschrijf(m: Markering): string {
-  if (m.bron === 'geen') return 'Geen markering bekend in OpenStreetMap.'
+  if (m.bron === 'geen') return m.raw ?? 'Geen markering bekend in OpenStreetMap.'
   if (m.bron === 'wegwijzer' && m.raw) {
     // de zin van de beheerder zelf, zonder het vaste begin
     const z = m.raw.replace(/^de route is gemarkeerd (door|met)\s+/i, '').replace(/\.?$/, '.')

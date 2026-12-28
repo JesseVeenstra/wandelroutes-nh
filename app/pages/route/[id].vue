@@ -15,10 +15,15 @@
         <p class="mt-1.5 space-x-1.5 text-sm leading-relaxed text-veen-600">
           <Badge :toon="route.soort === 'eigen' ? 'heide' : 'goed'">{{ SOORT_LABEL[route.soort] }}</Badge>
           <strong class="text-veen-900">{{ kmGetal(route.km) }} km</strong>
-          <span>{{ route.rondje ? 'rondwandeling' : route.tags.from && route.tags.to ? `van ${route.tags.from} naar ${route.tags.to}` : 'lijnroute' }}</span>
+          <span v-if="route.rondje !== null">{{ route.rondje ? 'rondwandeling' : route.tags.from && route.tags.to ? `van ${route.tags.from} naar ${route.tags.to}` : 'lijnroute' }}</span>
           <span v-if="route.beheerder">· {{ route.beheerder }}</span>
           <span v-if="route.plaatsen?.length">· bij {{ route.plaatsen.join(', ') }}</span>
           <span v-for="g in gebiedenVanRoute" :key="g.id">· {{ g.naam }}</span>
+        </p>
+        <p v-if="route.kenschets || omgevingTekst" class="mt-1 text-sm text-veen-800">
+          <template v-if="route.kenschets"><span class="italic">“{{ route.kenschets }}”</span><span class="text-xs text-veen-600"> (natuurwegwijzer)</span></template>
+          <template v-if="route.kenschets && omgevingTekst"> · </template>
+          <template v-if="omgevingTekst">{{ route.zonderLijn && !route.lijnVanJou ? 'Rond de start' : 'Door' }}: {{ omgevingTekst }}</template>
         </p>
       </div>
       <div class="flex flex-wrap gap-2">
@@ -35,10 +40,11 @@
         <Kaartje v-if="route.zonderLijn" :titel="route.lijnVanJou ? 'Lijn uit jouw GPX' : 'Alleen het startpunt is bekend'" icoon="📍">
           <template v-if="!route.lijnVanJou">
             <p class="text-sm leading-relaxed text-veen-800">
-              Deze route staat niet in OpenStreetMap. De beheerder publiceert geen lijn als open data,
+              Deze route staat niet in OpenStreetMap en er is geen lijn als open data,
               dus hier staan alleen het startpunt en de gegevens van
               <a :href="route.wegwijzerInfo?.url" target="_blank" rel="noopener" class="font-semibold text-den-600 underline">natuurwegwijzer.nl</a>.
-              Ter plekke volg je gewoon de paaltjes.
+              <template v-if="route.markering.lijnkleur">Ter plekke volg je de markering.</template>
+              <template v-else>Een markering wordt niet genoemd: neem de routebeschrijving van natuurwegwijzer mee.</template>
             </p>
           </template>
           <p v-else class="text-sm text-veen-800">Je hebt zelf een lijn toegevoegd<template v-if="notitie.lijnBestand"> ({{ notitie.lijnBestand }})</template>. Die staat alleen in deze browser.</p>
@@ -72,7 +78,7 @@
                   Bron: <a :href="route.wegwijzerInfo?.url ?? route.wegwijzer ?? ''" target="_blank" rel="noopener" class="text-den-600 underline">natuurwegwijzer.nl</a><template v-if="route.wegwijzerInfo?.beheerder">, gegevens van {{ route.wegwijzerInfo.beheerder }}</template>.
                   De tekening is uit die zin afgeleid.
                 </li>
-                <li v-else-if="route.markering.raw">Bron: <code class="rounded bg-duin-100 px-1">{{ route.markering.bron === 'osmc' ? 'osmc:symbol' : 'colour' }}={{ route.markering.raw }}</code></li>
+                <li v-else-if="route.markering.raw && (route.markering.bron === 'osmc' || route.markering.bron === 'colour')">Bron: <code class="rounded bg-duin-100 px-1">{{ route.markering.bron === 'osmc' ? 'osmc:symbol' : 'colour' }}={{ route.markering.raw }}</code></li>
                 <li v-if="route.markeringOsm">OSM zegt alleen: {{ beschrijf(route.markeringOsm) }}</li>
                 <li v-if="wegwijzerAnders" class="rounded-lg bg-let-100 p-2 text-let-700">
                   <strong>Bronnen verschillen.</strong> Natuurwegwijzer.nl:
@@ -356,6 +362,12 @@ async function wisLijn() {
   zetNotitie(id, (n) => { delete n.lijn; delete n.lijnBestand })
   route.value = await laadDetail(id)
 }
+
+// "Schoorlse Duinen (natuurgebied), Bergerbos (bos)"; de soort weglaten als de naam hem al zegt
+const omgevingTekst = computed(() => (route.value?.omgeving ?? [])
+  .filter((o) => !gebiedenVanRoute.value.some((g) => g.naam === o.naam))
+  .map((o) => (o.naam.toLowerCase().includes(o.soort.replace(/en$/, '')) ? o.naam : `${o.naam} (${o.soort})`))
+  .join(', '))
 
 const effToegang = computed<Toegang>(() => notitie.value.toegang ?? route.value!.toegang)
 const effHond = computed<Hond>(() => notitie.value.hond ?? route.value!.hond)

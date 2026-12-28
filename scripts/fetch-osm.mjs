@@ -1,5 +1,5 @@
 // Haalt ruwe OSM-data op via Overpass en bewaart die in data/raw/ (niet in git).
-// Gebruik: node scripts/fetch-osm.mjs [routes|pois|knooppunten|gebieden]
+// Gebruik: node scripts/fetch-osm.mjs [routes|pois|knooppunten|gemeenten|plaatsen|natuur|gebieden]
 import { mkdir, writeFile } from 'node:fs/promises'
 import { readFileSync } from 'node:fs'
 
@@ -45,6 +45,17 @@ const QUERIES = {
     rel["boundary"="administrative"]["admin_level"="8"](area.nh); out geom;`,
   plaatsen: `[out:json][timeout:300];${NH}
     node["place"~"^(city|town|village|hamlet)$"](area.nh); out;`,
+
+  // Benoemde natuurgebieden, bossen, heides en parken: "door welke omgeving gaat de route?"
+  natuur: `[out:json][timeout:600];${NH}
+    (
+      wr["leisure"="nature_reserve"]["name"](area.nh);
+      wr["boundary"~"^(protected_area|national_park)$"]["name"](area.nh);
+      wr["landuse"="forest"]["name"](area.nh);
+      wr["natural"~"^(wood|heath|dune|wetland)$"]["name"](area.nh);
+      wr["leisure"="park"]["name"](area.nh);
+    );
+    out geom;`,
 
   // Grenzen van gebieden met eigen regels (toegangskaart, honden).
   gebieden: `[out:json][timeout:300];

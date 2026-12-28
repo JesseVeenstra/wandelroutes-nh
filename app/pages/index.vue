@@ -197,7 +197,7 @@ const gefilterd = computed(() => {
   const lengtes = LENGTES.filter((l) => f.value.lengte.includes(l.id))
   const uit = alle.value.filter((r) => {
     if (q) {
-      const hooiberg = norm([r.naam, r.beheerder, r.ref, ...r.plaatsen, ...r.gemeenten, ...r.gebieden.map((g) => gebiedNaam.value[g])].filter(Boolean).join(' '))
+      const hooiberg = norm([r.naam, r.beheerder, r.ref, r.kenschets, ...r.plaatsen, ...r.gemeenten, ...(r.omgeving ?? []).map((o) => o.naam), ...r.gebieden.map((g) => gebiedNaam.value[g])].filter(Boolean).join(' '))
       if (!q.split(/\s+/).every((w) => hooiberg.includes(w))) return false
     }
     if (f.value.regios.length && !f.value.regios.some((x) => r.regios.includes(x))) return false
@@ -210,7 +210,7 @@ const gefilterd = computed(() => {
       const kleuren = [m.lijnkleur, ...m.voorgrond.map((v) => v.kleur), m.voorgrond.length ? null : m.achtergrond?.kleur]
       if (!f.value.kleuren.some((k) => kleuren.includes(k))) return false
     }
-    if (f.value.markering === 'vorm' && !['osmc', 'eigen', 'wegwijzer'].includes(r.markering.bron)) return false
+    if (f.value.markering === 'vorm' && !(['osmc', 'eigen', 'wegwijzer'].includes(r.markering.bron) && r.markering.lijnkleur)) return false
     if (f.value.markering === 'gecontroleerd' && !(r.gecontroleerd || data.value.notities[r.id]?.markering)) return false
     if (f.value.toegang === 'zonder' && r.toegang === 'kaart') return false
     if (f.value.hond && !['ja', 'aangelijnd', 'deels'].includes(r.hond)) return false

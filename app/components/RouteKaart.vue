@@ -50,7 +50,7 @@ function teken() {
   }
   const startTip = r.zonderLijn ? `Startpunt volgens natuurwegwijzer.nl${r.wegwijzerInfo?.startpunt ? `: ${esc(r.wegwijzerInfo.startpunt)}` : ''}`
     : r.rondje ? 'Begin- en eindpunt in OSM (bij een rondje kun je overal instappen)' : 'Begin'
-  L.marker(r.start, { icon: pin(r.rondje ? 'S' : 'A', '#24503d', 24), zIndexOffset: 1000 }).bindTooltip(startTip).addTo(lijn)
+  L.marker(r.start, { icon: pin(r.rondje || r.zonderLijn ? 'S' : 'A', '#24503d', 24), zIndexOffset: 1000 }).bindTooltip(startTip).addTo(lijn)
   if (!r.rondje && r.segmenten.length) L.marker(r.eind, { icon: pin('B', '#24503d', 24), zIndexOffset: 1000 }).bindTooltip('Eind').addTo(lijn)
   groepen.lijn = lijn
 
